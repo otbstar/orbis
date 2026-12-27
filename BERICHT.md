@@ -211,3 +211,9 @@ Figtree und Young Serif, SIL Open Font License 1.1, über Fontsource eingebettet
 - **Übernommen von temperwall** (dort nach mehreren Fehlläufen gefunden): fremde Actions auf festen Commit, nur das Token des Laufs mit `contents: write`, Werkzeug fest vorgegeben (Node 22 auf `ubuntu-24.04`), Fehler als Klartext auf der Übersichtsseite, vorher kompletter Probelauf mit frischem Stand.
 - **Paket:** `ORBIS.html`, `LIESMICH.txt`, `CHANGELOG.md`, `QUELLEN.md` (Abschnitt 4 plus Schriften und Flaggen); Abbruch, wenn die HTML fehlt, zu klein ist oder Dateien nachlädt. Prüfsumme liegt bei.
 - **Probelauf:** Build aus frischem Stand ist byte-gleich mit der `ORBIS.html` auf dem PC (reproduzierbar). Browser-Tests (`npm run smoke`) laufen auf GitHub nicht.
+
+## 13. Version 0.3.1 – Startseite ohne Profil (2026-12-27)
+- **Fehler:** Vor dem ersten Profil griffen Logo (`renderHome`), Ebenen (Tag-Nacht-Einstellung), Hell/Dunkel und Zahnrad auf das noch fehlende Profil zu und brachen still ab; der Profil-Chip war eine leere Pille und öffnete eine leere Profilliste, deren „Zurück“ wieder abbrach.
+- **Lösung:** Ohne Profil zeichnet `refreshOverlay()` mit Standardwerten (Palette „standard“, kein Wissensstand) und ersetzt `firstLook()`; Basiskarten wirken damit schon auf der Startseite. Design ohne Profil in `themePref`, beim Anlegen ins Profil übernommen. Ebenen ohne Wissens-Globus und Tag-Nacht. Zahnrad → `renderStartSettings()` (Design, Wiederherstellen, Über ORBIS). Chip bis zum ersten Profil ausgeblendet. Tasten M und D auch ohne Profil.
+- **Tests:** neu `tests/start.mjs` (jeder Knopf der Kopfzeile ohne Profil, keine Seitenfehler, Design-Übernahme); vor der Korrektur 7 Fehlschläge und 3 Seitenfehler, danach alles grün. `smoke`, `features`, `mitmach`, 251 Unit-Tests und Typprüfung grün.
+- Nebenbei: `package-lock.json` trug unter `packages[""]` noch Version 0.2.0.

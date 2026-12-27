@@ -1,4 +1,7 @@
 // Hauptanwendung: Oberfläche, Profile, Ebenen, Entdecker-Modus, Start von Runden.
+// Änderungen dieser Datei ab 0.3.1:
+// 0.3.1 (2026-12-27) Kopfzeile vor dem ersten Profil: Logo, Ebenen, Hell/Dunkel und Zahnrad funktionieren,
+//                    Profil-Chip erst mit Profil sichtbar; gewähltes Design wird ins neue Profil übernommen
 import { GlobeView, type BaseLayer, type LabelSpec, type PointMarker } from '../globe/renderer';
 import { bboxDegrees, centroidOf, countryById, neighborsSorted, rotateGeometry } from '../globe/geo';
 import { VOLCANOES } from '../globe/effects';
@@ -35,7 +38,7 @@ import texPhys from '../data/tex/physisch.webp';
 import texSat from '../data/tex/satellit.webp';
 import texNight from '../data/tex/nacht.webp';
 
-export const VERSION = '0.3.0';
+export const VERSION = '0.3.1';
 
 export interface PlayConfig {
   mode: ModeId; dirs: Direction[]; regions: RegionId[]; maxDifficulty: number; source: Source; count: number;
@@ -70,6 +73,8 @@ export class App {
   userLayers = { borders: true, graticule: false, labels: true, capitals: false, clouds: true, volcanoes: true, landmarks: true };
   cfg: PlayConfig = { mode: 'auswahl', dirs: ['c2k'], regions: ['welt'], maxDifficulty: 2, source: 'gemischt', count: 10 };
   private media = window.matchMedia('(prefers-color-scheme: dark)');
+  /** Design, solange es noch kein Profil gibt (wird beim Anlegen übernommen) */
+  private themePref: 'auto' | 'hell' | 'dunkel' = 'auto';
   private reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   async start(): Promise<void> {
@@ -88,6 +93,7 @@ export class App {
     this.globe.setLabels(this.buildLabels());
     this.media.addEventListener('change', () => this.applyTheme());
     this.buildTopbar();
+    this.applyTheme(); // Symbol für Hell/Dunkel schon vor dem ersten Profil
     this.profiles = await loadProfiles();
     const active = await getActiveId();
     const p = this.profiles.find(x => x.id === active) ?? this.profiles[0];
@@ -135,7 +141,7 @@ export class App {
   }
 
   applyTheme(): void {
-    const t = this.profile?.settings.theme ?? 'auto';
+    const t = this.profile?.settings.theme ?? this.themePref;
     const dark = t === 'dunkel' || (t === 'auto' && this.media.matches);
     document.documentElement.dataset.theme = dark ? 'dark' : 'light';
     const tb = document.getElementById('themeBtn');
@@ -145,7 +151,7 @@ export class App {
   }
 
   async toggleTheme(): Promise<void> {
-    if (!this.profile) return;
+    if (!this.profile) { this.themePref = this.dark ? 'hell' : 'dunkel'; this.applyTheme(); return; }
     this.profile.settings.theme = this.dark ? 'hell' : 'dunkel';
     await this.save();
     this.applyTheme();
@@ -164,15 +170,16 @@ export class App {
   }
 
   refreshOverlay(): void {
-    if (!this.globe || !this.profile) return;
+    if (!this.globe) return;
     if (this.mapStyle) { this.globe.drawOverlay({ fill: this.mapStyle.fill, lakes: this.dark ? '#1a4a58' : '#35808f' }, this.mapStyle.key); this.drawHighlights(); return; }
     const base = this.base;
     const pal = this.dark ? POLITICAL_DARK : POLITICAL;
-    const masteryCols = MASTERY[this.profile.settings.palette];
+    const palette = this.profile?.settings.palette ?? 'standard';
+    const masteryCols = MASTERY[palette];
     const ocean = this.dark ? '#1a4a58' : '#35808f';
     const mcache = new Map<string, number>();
-    if (base === 'wissen') for (const it of this.pack.items) mcache.set(it.geoId, this.itemMastery(it));
-    const key = [base, this.dark, this.profile.settings.palette, base === 'wissen' ? [...mcache.values()].join('') : ''].join('|');
+    if (base === 'wissen' && this.profile) for (const it of this.pack.items) mcache.set(it.geoId, this.itemMastery(it));
+    const key = [base, this.dark, palette, base === 'wissen' ? [...mcache.values()].join('') : ''].join('|');
     this.globe.drawOverlay({
       fill: (id, c) => {
         if (base === 'politisch') {
@@ -192,7 +199,7 @@ export class App {
 
   private drawHighlights(): void {
     const hl: Highlight[] = [...this.highlights];
-    if (this.profile.settings.includeSpecial && !this.play) {
+    if (this.profile?.settings.includeSpecial && !this.play) {
       hl.unshift({ ids: this.pack.items.filter(i => i.status !== 'un').map(i => i.geoId), outline: '#7a4fa3', dash: true, width: 2 });
     }
     this.globe.drawHighlights(hl);
@@ -337,9 +344,9 @@ export class App {
     flatBtn.id = 'flatBtn';
     const layerBtn = h('button', { class: 'btn ghost', id: 'layersBtn', 'aria-haspopup': 'true', title: 'Kartenebenen', onclick: () => this.toggleLayers() }, icon('layers'), h('span', { class: 'lbl-txt' }, 'Ebenen'));
     const themeBtn = h('button', { class: 'btn ghost icon-only', id: 'themeBtn', title: 'Hell/Dunkel umschalten (Taste D)', 'aria-label': 'Hell/Dunkel umschalten', onclick: () => void this.toggleTheme() });
-    const chip = h('button', { class: 'chip', id: 'chip', onclick: () => this.renderProfiles() });
+    const chip = h('button', { class: 'chip', id: 'chip', hidden: true, onclick: () => this.renderProfiles() });
     const settings = h('button', { class: 'btn ghost icon-only', title: 'Einstellungen', 'aria-label': 'Einstellungen', onclick: () => this.renderSettings() }, icon('gear'));
-    const brand = h('button', { class: 'brand', title: 'Übersicht', onclick: () => { if (!this.play) this.renderHome(); } }, icon('globe'), h('b', null, 'ORBIS'));
+    const brand = h('button', { class: 'brand', title: 'Übersicht', onclick: () => { if (this.play) return; if (this.profile) this.renderHome(); else this.renderOnboarding(); } }, icon('globe'), h('b', null, 'ORBIS'));
     clear(bar);
     bar.append(brand, regionSel, flatBtn, layerBtn, h('div', { class: 'grow' }), themeBtn, chip, settings);
   }
@@ -356,6 +363,7 @@ export class App {
     const chip = document.getElementById('chip');
     if (!chip || !this.profile) return;
     const lv = levelFromXp(this.profile.xp);
+    chip.hidden = false;
     clear(chip);
     chip.append(
       h('span', { class: 'avatar', style: `background:${this.profile.color}` }, this.profile.name.slice(0, 1).toUpperCase()),
@@ -368,19 +376,19 @@ export class App {
     const pop = document.getElementById('layers')!;
     if (!pop.hidden) { pop.hidden = true; return; }
     clear(pop);
-    const bases: [BaseLayer, string][] = [['politisch', 'Politisch'], ['physisch', 'Physisch (Relief)'], ['satellit', 'Satellit'], ['nacht', 'Nachtlichter (Besiedelung)'], ['wissen', 'Wissens-Globus']];
-    pop.append(
+    const bases: [BaseLayer, string][] = [['politisch', 'Politisch'], ['physisch', 'Physisch (Relief)'], ['satellit', 'Satellit'], ['nacht', 'Nachtlichter (Besiedelung)'], ...(this.profile ? [['wissen', 'Wissens-Globus'] as [BaseLayer, string]] : [])];
+    pop.append(...[
       h('h3', null, 'Basiskarte'),
       ...bases.map(([id, name]) => h('label', { class: 'row' }, h('input', { type: 'radio', name: 'base', checked: this.base === id, onchange: () => this.setBase(id) }), name)),
       h('h3', null, 'Überlagerungen'),
       ...([['borders', 'Ländergrenzen'], ['graticule', 'Gradnetz, Äquator, Wende- und Polarkreise'], ['labels', 'Ländernamen'], ['capitals', 'Hauptstädte'], ['clouds', 'Ziehende Wolken'], ['volcanoes', 'Aktive Vulkane'], ['landmarks', 'Wahrzeichen und Tiere']] as const).map(([k, name]) =>
         h('label', { class: 'row' }, h('input', { type: 'checkbox', checked: this.userLayers[k], onchange: (e: Event) => { this.userLayers[k] = (e.target as HTMLInputElement).checked; this.applyLayers(); } }), name)),
-      h('h3', null, 'Tag und Nacht'),
-      h('label', { class: 'row' }, h('input', { type: 'checkbox', checked: this.profile.settings.daynight, onchange: async (e: Event) => { this.profile.settings.daynight = (e.target as HTMLInputElement).checked; await this.save(); this.applyLayers(); this.globe.request(); this.renderSunControls(); } }), 'Tag-Nacht-Grenze (live)'),
+      this.profile ? h('h3', null, 'Tag und Nacht') : null,
+      this.profile ? h('label', { class: 'row' }, h('input', { type: 'checkbox', checked: this.profile.settings.daynight, onchange: async (e: Event) => { this.profile.settings.daynight = (e.target as HTMLInputElement).checked; await this.save(); this.applyLayers(); this.globe.request(); this.renderSunControls(); } }), 'Tag-Nacht-Grenze (live)') : null,
       h('div', { id: 'sunctl' }),
       h('p', { class: 'muted small' }, 'Weitere Ebenen (Topografie mit Meerestiefen, Bevölkerungsdichte, Landnutzung, Klima, Zeitzonen) folgen.'),
       h('button', { class: 'btn small', onclick: () => (pop.hidden = true) }, 'Schließen'),
-    );
+    ].filter((x): x is NonNullable<typeof x> => !!x));
     pop.hidden = false;
     this.renderSunControls();
   }
@@ -393,7 +401,7 @@ export class App {
     const box = document.getElementById('sunctl');
     if (!box) return;
     clear(box);
-    if (!this.profile.settings.daynight) return;
+    if (!this.profile?.settings.daynight) return;
     const dn = this.globe.dayNight;
     const label = h('p', { class: 'small' });
     const upd = () => {
@@ -424,7 +432,7 @@ export class App {
   renderLegend(): void {
     const el = document.getElementById('legend')!;
     clear(el);
-    const cols = MASTERY[this.profile.settings.palette];
+    const cols = MASTERY[this.profile?.settings.palette ?? 'standard'];
     const names = ['unbekannt', 'gesehen', 'lerne ich', 'wird besser', 'gut', 'sicher'];
     el.append(h('b', null, 'Wissens-Globus'), ...cols.map((c, i) => h('span', { class: 'lg' }, h('i', { style: `background:${c}` }), names[i])));
   }
@@ -890,6 +898,7 @@ export class App {
 
   renderSettings(): void {
     if (this.play) { this.toast('Einstellungen sind nach der Runde verfügbar.'); return; }
+    if (!this.profile) { this.renderStartSettings(); return; }
     const p = this.profile;
     const s = p.settings;
     const set = async (patch: Partial<typeof s>) => { Object.assign(s, patch); await this.save(); this.useProfileSettings(); };
@@ -920,6 +929,21 @@ export class App {
     );
   }
 
+  /** Einstellungen vor dem ersten Profil: nur was ohne Profil Sinn ergibt */
+  private renderStartSettings(): void {
+    this.showPanel(
+      this.panelHead('Einstellungen', () => this.renderOnboarding()),
+      h('h3', null, 'Darstellung'),
+      h('label', { class: 'row' }, h('span', { class: 'cap' }, 'Design'), h('select', { class: 'sel', onchange: (e: Event) => { this.themePref = (e.target as HTMLSelectElement).value as any; this.applyTheme(); } },
+        ([['auto', 'wie System'], ['hell', 'hell'], ['dunkel', 'dunkel']] as const).map(([v, n]) => h('option', { value: v, selected: this.themePref === v }, n)))),
+      h('h3', null, 'Daten'),
+      h('p', { class: 'small' }, 'Schon auf einem anderen Gerät gespielt? Die Sicherung von dort hier einspielen:'),
+      h('div', { class: 'btnrow' }, h('button', { class: 'btn', onclick: () => this.importFile() }, icon('upload'), ' Wiederherstellen (Import)')),
+      h('p', { class: 'muted small' }, 'Alle weiteren Einstellungen gibt es, sobald ein Profil angelegt ist.'),
+      h('button', { class: 'btn ghost', onclick: () => this.renderAbout() }, icon('info'), ' Über ORBIS, Datenquellen & Lizenzen'),
+    );
+  }
+
   private useProfileSettings(): void {
     const s = this.profile.settings;
     setSound(s.sound);
@@ -933,6 +957,7 @@ export class App {
 
   renderProfiles(): void {
     if (this.play) { this.toast('Profilwechsel nach der Runde.'); return; }
+    if (!this.profile) { this.renderOnboarding(); return; }
     this.showPanel(
       this.panelHead('Spielerprofile', () => this.renderHome()),
       h('ul', { class: 'plist' }, this.profiles.map(p => {
@@ -966,16 +991,10 @@ export class App {
     this.renderProfiles();
   }
 
-  /** Schöner erster Blick auf den Globus, bevor es ein Profil gibt */
-  private firstLook(): void {
-    const ocean = this.dark ? '#1a4a58' : '#35808f';
-    this.globe.drawOverlay({ fill: (id, c) => ({ color: id === 'ATA' ? '#f6f7f2' : this.byGeo.has(id) ? this.politicalColor(c) : '#e3dfcf', alpha: 1 }), lakes: ocean }, 'start' + this.dark);
-  }
-
   renderOnboarding(extra = false): void {
     let chosen: StufeId = 'entdecker';
     let mate: CompanionId = 'pip';
-    if (!this.profile) this.firstLook();
+    if (!this.profile) this.refreshOverlay(); // erster Blick auf den Globus, auch mit gewählter Basiskarte
     const name = h('input', { class: 'inp', type: 'text', maxlength: 24, placeholder: 'Dein Name', 'aria-label': 'Name' });
     const cards = h('div', { class: 'stufen' }, STUFEN.map(x => h('button', { class: 'stufe' + (x.id === chosen ? ' on' : ''), 'aria-pressed': String(x.id === chosen), onclick: (e: Event) => {
       chosen = x.id;
@@ -998,6 +1017,7 @@ export class App {
       busy = true;
       const p = createProfile((name as HTMLInputElement).value, chosen, this.profiles.length);
       p.companion = mate;
+      if (!this.profile) p.settings.theme = this.themePref;
       this.profiles.push(p);
       await saveProfile(p);
       this.useProfile(p);
@@ -1063,7 +1083,7 @@ export class App {
           const i = this.profiles.findIndex(x => x.id === p.id);
           if (i >= 0) this.profiles[i] = p; else this.profiles.push(p);
         }
-        this.useProfile(this.profiles.find(x => x.id === this.profile.id) ?? this.profiles[0]);
+        this.useProfile(this.profiles.find(x => x.id === this.profile?.id) ?? this.profiles[0]);
         this.toast('Import abgeschlossen.');
       } catch (e) {
         this.toast('Import fehlgeschlagen: ' + (e as Error).message);
@@ -1120,7 +1140,14 @@ export class App {
   }
 
   private onKey(e: KeyboardEvent): void {
-    if (document.querySelector('dialog[open]') || !this.profile) return;
+    if (document.querySelector('dialog[open]')) return;
+    if (!this.profile) { // vor dem ersten Profil nur Ansichtstasten
+      const t0 = e.target as HTMLElement;
+      if (t0.tagName === 'INPUT' || t0.tagName === 'SELECT' || t0.tagName === 'TEXTAREA') return;
+      if (e.key === 'm' || e.key === 'M') { this.toggleFlat(); e.preventDefault(); }
+      if (e.key === 'd' || e.key === 'D') { void this.toggleTheme(); e.preventDefault(); }
+      return;
+    }
     if (e.repeat && (e.key === 'Enter' || e.key === ' ' || /^[1-6]$/.test(e.key))) { e.preventDefault(); return; }
     const t = e.target as HTMLElement;
     const typing = t.tagName === 'INPUT' || t.tagName === 'SELECT' || t.tagName === 'TEXTAREA';

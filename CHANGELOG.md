@@ -2,9 +2,13 @@
 
 Format nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionierung nach SemVer.
 
-## [Unveröffentlicht]
+## [0.3.1] – 2026-12-27
+
+### Behoben
+- **Startseite vor dem ersten Profil:** Die Knöpfe oben taten teils nichts oder führten ins Leere. Jetzt führt das ORBIS-Logo zur Begrüßung, das Ebenen-Menü öffnet (ohne Wissens-Globus und Tag-Nacht, die ein Profil brauchen), Hell/Dunkel zeigt sein Symbol und schaltet um (auch Taste D), und das Zahnrad zeigt Design, „Wiederherstellen“ und „Über ORBIS“. Der leere Profil-Knopf erscheint erst mit einem Profil. Das gewählte Design wird ins neue Profil übernommen.
 
 ### Neu
+- Browser-Test `tests/start.mjs` für die Startseite ohne Profil (Teil von `npm run smoke`).
 - **Fertiges Paket auf GitHub:** Jeder Versions-Tag baut ORBIS, prüft es (Typprüfung, Unit-Tests) und legt `orbis-X.Y.Z.zip` mit Prüfsumme auf die Release-Seite (`.github/workflows/release.yml`, `tools/package.sh`).
 
 ## [0.3.0] – 2026-12-22
