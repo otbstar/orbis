@@ -1,0 +1,62 @@
+# ORBIS – Screenshots: erzeugt die Bilder für die README auf GitHub und committet sie nach docs/img
+# Version 1.0 – Änderungshistorie:
+# 1.0 (2026-12-27) Erstfassung: Browser-Tests mit Screenshots laufen lassen, tools/screenshots.mjs wählt aus und verkleinert
+#
+# Auslöser: Tag shots/<name> (z. B. shots/v0.4.0). Der Hilfs-Tag wird nach Erfolg gelöscht; bleibt er stehen, ist der Lauf
+# gescheitert (Fehler im Klartext auf der Übersichtsseite). Fremde Actions auf festem Commit, nur das Token des Laufs.
+name: Screenshots
+on:
+  push:
+    tags: ['shots/*']
+permissions:
+  contents: write
+concurrency:
+  group: screenshots
+jobs:
+  shots:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      NPM_CONFIG_AUDIT: 'false'
+      NPM_CONFIG_FUND: 'false'
+      NPM_CONFIG_UPDATE_NOTIFIER: 'false'
+    defaults:
+      run: { shell: bash }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { ref: main }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: '22' }
+      - name: Abhängigkeiten und Build
+        run: |
+          npm ci
+          npm run build
+      - name: Playwright (dieselbe Version wie bei den lokalen Tests)
+        run: |
+          npm i --no-save playwright@1.63.0
+          npx playwright install --with-deps chromium
+      - name: Browser-Tests mit Screenshots
+        # einzelne Prüfungen dürfen scheitern, solange die Bilder entstehen (tools/screenshots.mjs prüft, ob alle da sind)
+        run: |
+          for t in smoke features mitmach; do
+            node tests/$t.mjs /tmp/shots > /tmp/$t.log 2>&1 || echo "::warning::$t: $(tail -3 /tmp/$t.log | tr '\n' ' ' | sed 's/%/%25/g')"
+          done
+          echo "::notice::$(ls /tmp/shots | wc -l) Screenshots"
+      - name: Auswählen und verkleinern
+        run: node tools/screenshots.mjs /tmp/shots docs/img
+      - name: Committen
+        env: { REF: '${{ github.ref_name }}' }
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/img
+          if git diff --cached --quiet; then echo "::notice::Screenshots unverändert"; exit 0; fi
+          git commit -q -m "docs: screenshots for ${REF#shots/} (generated)"
+          git push -q origin HEAD:main || { echo "::error::Push nach main gescheitert (neuer Commit dazwischen?)"; exit 1; }
+          echo "::notice::Screenshots committed"
+      - name: Hilfs-Tag löschen
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REF: ${{ github.ref_name }}
+        run: |
+          o=$(gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/tags/$REF" 2>&1) || { echo "::error::Hilfs-Tag nicht gelöscht: $o"; exit 1; }

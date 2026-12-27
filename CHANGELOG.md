@@ -3,6 +3,11 @@
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versioning follows SemVer.
 The game itself is in German; German names of game features are given in quotes.
 
+## [Unreleased]
+
+### Added
+- README with screenshots of the current version. They are generated on GitHub from the browser tests (workflow `screenshots.yml`, triggered by a tag `shots/…`; `tools/screenshots.mjs` picks and compresses the images).
+
 ## [0.4.0] – 2026-12-27
 
 ### Added

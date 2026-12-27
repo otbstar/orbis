@@ -240,3 +240,10 @@ Figtree und Young Serif, SIL Open Font License 1.1, über Fontsource eingebettet
 - **Bedienung:** Start erst nach der ersten Bedienung (Autoplay-Regel der Browser); Lautsprecher-Knopf in der Kopfzeile; Schalter und Regler in den Einstellungen (auch ohne Profil, wird beim Anlegen übernommen); Einstellungen `ambient`/`ambientVol` (migrate: an, 50 %, unsinnige Werte → 50 %). Pause bei verborgenem Tab; nach der Pause wird nichts nachgeholt. Gemeinsamer AudioContext mit den Effekten (`audioCtx()` in `sound.ts`).
 - **Tests:** `tests/klimper.test.ts` (Raster, Harmonie, Streicher, Dichte, Reproduzierbarkeit), `tests/klang.mjs` (Browser: Start nach Klick, Knopf, Einstellungen, Stimmung, Pegel per OfflineAudioContext). 258 Unit-Tests, alle sieben Browser-Tests grün.
 - **Hinweis Nachholen alter Releases:** Der erweiterte `migrate`-Test lässt `release/v0.3.x` scheitern (siehe §15).
+
+## 17. Screenshots für die GitHub-Seite (2026-12-27)
+- **Warum auf GitHub erzeugt:** Der Git-Weg über vmctl (`file_write`) überträgt nur Text; Bilder als Base64 wären über eine Million Zeichen. Deshalb baut `.github/workflows/screenshots.yml` das Spiel, lässt `smoke`, `features` und `mitmach` laufen (die Screenshots entstehen dabei ohnehin) und committet die Auswahl nach `docs/img`.
+- **Auslöser:** Tag `shots/<name>` (z. B. `shots/v0.4.0`), löscht sich nach Erfolg selbst. Playwright fest auf 1.63.0 (wie lokal), Chromium mit SwiftShader.
+- **Auswahl:** `tools/screenshots.mjs` (1.0): neun Bilder (Startseite, Puzzle, Quiz-Rückmeldung, Flug, Wahre Größe, Länderwaage, Schatzsuche, Nachtlichter, Reisepass) auf 1280 px, JPEG 80 %, plus zwei Handy-Ansichten nebeneinander; zusammen etwa 1 MB. Bricht ab, wenn ein Bild fehlt.
+- **README:** Titelbild, Tabelle mit englischen Bildunterschriften, Handy-Bild; Abschnitt „Publishing a new version“ um das Auffrischen ergänzt.
+- Die Workflow-Commits laufen unter `github-actions[bot]`; vor dem nächsten Commit über git-sync immer `git pull --rebase`.
