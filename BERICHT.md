@@ -225,3 +225,9 @@ Figtree und Young Serif, SIL Open Font License 1.1, über Fontsource eingebettet
   - Schatzsuche: Auftrag `name` → Ländernamen und Hauptstädte aus; Auftrag `hauptstadt` → Hauptstädte aus.
 - **Nicht nötig:** Basiskarten (Satellit, Nacht, physisch, Wissens-Globus) enthalten keine Namen; Wahrzeichen und Vulkane sind in allen Übungen ohnehin ausgeblendet.
 - **Tests:** neu `tests/verdeckt.mjs` (Ebenenzustand je Fragetyp, Hinweis, Kleinstaaten-Tooltip, Wiederherstellung); vorher 7 Fehlschläge, danach grün. `smoke`, `features`, `mitmach`, `start`, 251 Unit-Tests, Typprüfung grün.
+
+## 15. Version 0.3.3 – Kartenmodus für die Schatzsuche, englische GitHub-Texte (2026-12-27)
+- **Kartenmodus:** Neue Einstellung `mapForSearch` („Suchaufgaben auf der flachen Karte“, Vorgabe an, `migrate()` ergänzt sie bei alten Profilen). Die Schatzsuche wechselt beim Start auf die flache Karte (Hinweis bei der ersten Aufgabe) und beim Beenden zurück – aber nur, wenn sie selbst gewechselt hat und der Spieler nicht schon selbst zurückgewechselt ist (Muster wie `FlightLab`). Weitere Übungen: siehe ROADMAP („Idee: Kartenmodus je Übung“).
+- **GitHub-Texte auf Englisch** (Vorgabe des Admins): README, CHANGELOG (daraus die Release-Texte, `tools/package.sh` 1.1), Commit-Nachrichten. Deutsch bleiben das Spiel, `LIESMICH.txt` im Paket und die internen Dokumente (BERICHT, ROADMAP, UEBERGABE). `release.yml` 1.1 nimmt beim Nachholen (`release/vX.Y.Z`) den Text aus dem aktuellen Changelog, damit ältere Releases englische Texte bekommen.
+- **Tests:** neu `tests/karte.mjs` (wechselt und kehrt zurück, bleibt flach wenn schon flach, kein Zurückspringen nach eigenem Wechsel, Einstellung aus); `migrate`-Test um die Einstellung ergänzt. Alle Browser-Tests, Unit-Tests und Typprüfung grün.
+- Nebenbei: In `package-lock.json` hat auch eine Abhängigkeit die Version 0.3.2 – beim Hochzählen nur die beiden ORBIS-Einträge ändern.

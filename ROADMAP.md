@@ -1,6 +1,6 @@
 # ORBIS – Roadmap
 
-Stand: 22.12.2026 (v0.3.0) · Ordner: `D:\workfolder\AI\cowork\orbis`
+Stand: 27.12.2026 (v0.3.3) · Repo: `otbstar/orbis` · Ordner: `<arbeitsordner>\orbis`
 
 ## Erledigt – v0.1.0
 - Globus ↔ Equal-Earth-Karte, Regionensprünge, Ebenen Politisch/Physisch/Satellit/Nachtlichter/Wissens-Globus, Grenzen, Gradnetz, Beschriftungen
@@ -14,6 +14,22 @@ Stand: 22.12.2026 (v0.3.0) · Ordner: `D:\workfolder\AI\cowork\orbis`
 
 ## Erledigt – v0.3.0
 - Neue Gestaltung, Begleiter, Weltreise (16 Etappen), Reisepass, Wochenziel, Puzzle, Länderreise, „Stimmt das?“, Schatzsuche, Weltlabor
+
+## Erledigt – v0.3.1–0.3.3
+- Startseite ohne Profil: alle Knöpfe oben funktionieren (0.3.1)
+- Übungen blenden je Frage verräterische Ebenen aus (Ländernamen, Hauptstädte) (0.3.2)
+- Schatzsuche auf der flachen Karte, abschaltbar (0.3.3) · Release-ZIP automatisch über GitHub Actions · GitHub-Texte auf Englisch
+
+## Als Nächstes – Klänge und Musik
+- sanfte Hintergrundmusik schon auf der Startseite, leises „Geklimper“ im Spiel, Erfolgs- und Fehlerklänge, Fanfare beim Bestehen
+- nur frei lizenzierte Quellen (bevorzugt CC0), einzeln abschaltbar und mit eigener Lautstärke
+
+## Idee: Kartenmodus je Übung (aus 0.3.3 weiterdenken)
+- Umgesetzt: Schatzsuche wechselt auf die flache Karte. Offen, jeweils erst ausprobieren:
+  - „Wo liegt …?“ und Detektiv mit Region *Welt* auf der flachen Karte (Kleinstaaten werden dort aber noch kleiner)
+  - Länderreise und Puzzle bleiben auf dem Globus (regionale Ansicht, Nachbarschaft ist dort klarer)
+  - Wahre Größe und Kürzester Weg brauchen den Globus (Flächen- bzw. Großkreis-Vergleich)
+- Gegenstück: Übungen, die Ländergrenzen brauchen, schalten sie ein, wenn der Spieler sie ausgeschaltet hat
 
 ## v0.4 – Lernmethoden & Karten
 - **Lernmethoden für Erwachsene**: Cluster-Lernen (Nachbarn gemeinsam), Interleaving, Speed-Drill, Schätzfragen, Eselsbrücken

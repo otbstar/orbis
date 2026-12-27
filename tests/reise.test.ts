@@ -58,6 +58,9 @@ describe('Weltreise', () => {
     const q = migrate({ id: 'a', name: 'b', stufe: 'profi', days: ['quatsch', '2026-01-01', 5], passport: { FRA: 'x', DEU: 3 }, journey: [], weekGoal: 99, companion: 'drache', stats: { labs: 'x' } } as any);
     expect(q.days).toEqual(['2026-01-01']); expect(q.passport).toEqual({ DEU: 3 }); expect(q.journey).toEqual({});
     expect(q.weekGoal).toBe(7); expect(q.companion).toBe('pip'); expect(q.stats.labs).toEqual([]);
+    expect(q.settings.mapForSearch).toBe(true); // 0.3.3: alte Profile ohne die Einstellung → an
+    expect(createProfile('y', 'entdecker').settings.mapForSearch).toBe(true);
+    expect(migrate({ ...createProfile('z', 'profi'), settings: { ...createProfile('z', 'profi').settings, mapForSearch: false } }).settings.mapForSearch).toBe(false);
   });
 });
 

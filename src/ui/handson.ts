@@ -1,6 +1,7 @@
 // Mitmach-Spiele (0.3): Umschauen, Puzzle, Länderreise, „Stimmt das?“, Schatzsuche.
 // Gemeinsam: ausprobieren statt abfragen, beliebig viele Versuche, jede Rückmeldung erklärt etwas.
 // 0.3.2 (2026-12-27) „Stimmt das?“ und Schatzsuche blenden je Frage verräterische Ebenen aus (Hauptstädte, Ländernamen)
+// 0.3.3 (2026-12-27) Schatzsuche wechselt (abschaltbar) auf die flache Karte und danach zurück
 import type { App } from './app';
 import type { PackItem } from '../game/types';
 import type { PointMarker } from '../globe/renderer';
@@ -466,10 +467,15 @@ export class Hunt extends Base {
   private tries = 0;
   private found: PackItem[] = [];
   private wait = false;
+  /** von uns auf die flache Karte gewechselt → beim Beenden zurück zum Globus */
+  private madeFlat = false;
   constructor(app: App, count = 6) { super(app); this.qs = quests(worldOf(app)).slice(0, count); }
   begin(): void {
     this.shell('Schatzsuche', '', 'froh');
-    this.app.globe.flyTo(this.app.globe.view.lon, 20, 1.05 * this.app.stageScale, 900);
+    // Gesucht wird auf der ganzen Welt: flach ist alles auf einmal zu sehen, ohne Drehen
+    if (this.p.settings.mapForSearch && !this.app.globe.isFlat) { this.app.toggleFlat(); this.madeFlat = true; }
+    if (this.app.globe.isFlat) this.app.globe.flyTo(10, 15, 1.15 * this.app.stageScale, 900);
+    else this.app.globe.flyTo(this.app.globe.view.lon, 20, 1.05 * this.app.stageScale, 900);
     this.ask();
   }
   private ask(): void {
@@ -485,10 +491,14 @@ export class Hunt extends Base {
     this.say([h('span', { class: 'claim' }, q.text)], 'denkt');
     this.clearBody(h('p', { class: 'muted' }, 'Dreh den Globus und tippe ein Land an. Raten ist erlaubt – jedes Land verrät dir etwas.'),
       hidden ? h('p', { class: 'muted small' }, hidden) : null,
+      this.madeFlat && this.n === 0 ? h('p', { class: 'muted small' }, 'Für die Suche ist die Karte flach – so siehst du die ganze Welt auf einmal. Zurück zum Globus: Knopf oben oder Taste M.') : null,
       h('ul', { class: 'log', 'aria-live': 'polite' }),
       h('button', { class: 'btn small', onclick: () => this.showOne() }, icon('bulb'), ' Zeig mir eins'));
   }
-  protected cleanup(): void { this.app.userGraticule(false); }
+  protected cleanup(): void {
+    this.app.userGraticule(false);
+    if (this.madeFlat && this.app.globe.isFlat) this.app.toggleFlat(); // selbst zurückgewechselt → nichts tun
+  }
   onGlobeClick(g: string | null): void {
     if (this.wait) return;
     const i = g ? this.app.byGeo.get(g) : null;

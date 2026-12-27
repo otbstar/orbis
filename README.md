@@ -1,89 +1,90 @@
-# ORBIS 0.3.2
+# ORBIS 0.3.3
 
-Geografie lernen mit einem 3D-Globus – auf Weltreise, mit Puzzle, Versuchen und Begleitern.
-Läuft komplett offline im Browser, ohne Konto, ohne Tracking.
+Learn geography with a 3D globe – on a world journey, with puzzles, experiments and companions.
+Runs fully offline in the browser, no account, no tracking. The game is in German.
 
 ## Download
 
-Fertiges Paket: **Releases → neueste Version → `orbis-X.Y.Z.zip`** (https://github.com/otbstar/orbis/releases/latest).
-Entpacken, `ORBIS.html` doppelklicken. Im ZIP liegen außerdem `LIESMICH.txt`, `CHANGELOG.md` und `QUELLEN.md`.
-Das Paket entsteht automatisch bei jedem Versions-Tag (siehe Abschnitt „Neue Version veröffentlichen“).
+Ready-made package: **Releases → latest version → `orbis-X.Y.Z.zip`** (https://github.com/otbstar/orbis/releases/latest).
+Unzip and double-click `ORBIS.html`. The ZIP also contains `LIESMICH.txt` (German read-me), `CHANGELOG.md` and `QUELLEN.md` (sources and licences).
+The package is built automatically for every version tag (see “Publishing a new version”).
 
-## Spielen
+## Playing
 
-**`ORBIS.html` doppelklicken** (identisch mit `dist/index.html`). Die `index.html` im Hauptordner ist nur die Quell-Vorlage für den Build und läuft nicht direkt. Das ist eine einzige Datei (≈ 6,7 MB) mit allem drin – Globus, Karten, Daten.
-Läuft in jedem aktuellen Browser mit WebGL (Chrome, Edge, Firefox, Safari), auch auf dem Tablet.
+**Double-click `ORBIS.html`** (identical to `dist/index.html`). The `index.html` in the root folder is only the source template for the build and does not run directly. It is a single file (≈ 6.7 MB) with everything inside – globe, maps, data.
+Runs in every current browser with WebGL (Chrome, Edge, Firefox, Safari), also on tablets.
 
-- Fortschritt wird im Browser gespeichert (IndexedDB) – pro Browser und pro Gerät.
-  Zum Sichern oder Umziehen: *Einstellungen → Sichern (Export)* / *Wiederherstellen (Import)*.
-- Mehrere Spieler: oben rechts auf das Profil klicken.
+- Progress is stored in the browser (IndexedDB) – per browser and per device.
+  To back up or move: *Einstellungen → Sichern (Export)* / *Wiederherstellen (Import)*.
+- Several players: click the profile at the top right.
 
-### Tastatur
+### Keyboard
 
-| Taste | Wirkung |
+| Key | Action |
 |---|---|
-| `M` | Globus ↔ flache Karte (Equal Earth) |
-| `D` | Hell ↔ Dunkel |
-| Pfeiltasten, `+`/`−` | Globus drehen/zoomen (Globus vorher mit Tab anwählen) |
-| `Enter` auf dem Globus | Mitte (Fadenkreuz) wählen – in Suchspielen, Puzzle und Weltlabor |
-| `1`–`6` | Antwort wählen (Auswahl) |
-| `Leertaste`, `1`/`2`/`3` | Karte umdrehen, selbst bewerten (Karteikarten) |
-| `Enter` | Prüfen / Weiter |
-| `Esc` | Runde beenden |
+| `M` | Globe ↔ flat map (Equal Earth) |
+| `D` | Light ↔ dark |
+| Arrow keys, `+`/`−` | Rotate/zoom the globe (select the globe with Tab first) |
+| `Enter` on the globe | Pick the centre (crosshair) – in search games, puzzle and world lab |
+| `1`–`6` | Choose an answer (multiple choice) |
+| `Space`, `1`/`2`/`3` | Flip the card, rate yourself (flashcards) |
+| `Enter` | Check / next |
+| `Esc` | End the round |
 
-## Entwickeln
+## Development
 
-Voraussetzung: Node.js 20+ (getestet mit 22).
+Requirement: Node.js 20+ (tested with 22).
 
 ```bash
 npm install
-npm run dev        # Entwicklungsserver mit Live-Reload
-npm run build      # erzeugt dist/index.html (eine Datei, offline)
-npm test           # Unit-Tests (Antwortprüfung, Lernkurve, Datenpaket, Projektionen)
+npm run dev        # development server with live reload
+npm run build      # creates dist/index.html (a single file, offline)
+npm test           # unit tests (answer checking, learning curve, data pack, projections)
 npm run typecheck
-npm run smoke      # Browser-Rauchtest mit Playwright + Screenshots (braucht Playwright/Chromium)
-node tests/features.mjs shots   # Browser-Test aller Spielmodi und Extras
-node tests/mitmach.mjs shots    # Browser-Test der Weltreise und Mitmach-Spiele
+npm run smoke      # browser tests with Playwright: smoke test, features, hands-on games,
+                   # start page, hidden layers, map mode (needs Playwright/Chromium)
+node tests/features.mjs shots   # single browser test, screenshots into shots/
 ```
 
-### Daten neu erzeugen (nur nötig bei Datenupdates)
+### Regenerating the data (only needed for data updates)
 
-Die Rohdaten liegen nicht im Repo. In einen Nachbarordner `../dl` laden:
+The raw data is not in the repo. Download into a sibling folder `../dl`:
 
-- Natural Earth 5.1.2 GeoJSON (`ne_10m_admin_0_countries_deu`, `ne_10m_populated_places`, `ne_50m_lakes`) von
+- Natural Earth 5.1.2 GeoJSON (`ne_10m_admin_0_countries_deu`, `ne_10m_populated_places`, `ne_50m_lakes`) from
   `https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2/geojson`
-- `earth-topology.png`, `earth-blue-marble.jpg`, `earth-night.jpg` aus `https://github.com/vasturiano/three-globe/tree/master/example/img`
+- `earth-topology.png`, `earth-blue-marble.jpg`, `earth-night.jpg` from `https://github.com/vasturiano/three-globe/tree/master/example/img`
 
 ```bash
-npm run data:geo   # TopoJSON in drei Detailstufen (mapshaper)
-npm run data:tex   # Rasterebenen (Python 3 + numpy, scipy, pillow)
-npm run data:check # Schema- und Faktenprüfung des Länderpakets
-node scripts/build-flags.mjs     # Flaggen aus flag-icons bündeln (nach npm install)
+npm run data:geo   # TopoJSON in three levels of detail (mapshaper)
+npm run data:tex   # raster layers (Python 3 + numpy, scipy, pillow)
+npm run data:check # schema and fact check of the country pack
+node scripts/build-flags.mjs     # bundle flags from flag-icons (after npm install)
 ```
 
-`npm run data:seed` hat das Länderpaket einmalig erzeugt. **Danach ist `data/packs/laender-hauptstaedte.json`
-die Quelle der Wahrheit** und wird von Hand gepflegt (nicht erneut seeden, sonst gehen Korrekturen verloren).
+`npm run data:seed` created the country pack once. **Since then `data/packs/laender-hauptstaedte.json`
+is the source of truth** and is maintained by hand (do not seed again, or corrections are lost).
 
-## Neue Version veröffentlichen
+## Publishing a new version
 
-1. Version in `package.json` erhöhen, Abschnitt `## [X.Y.Z]` im `CHANGELOG.md` anlegen.
-2. Committen und Tag `vX.Y.Z` pushen. GitHub baut, prüft und veröffentlicht `orbis-X.Y.Z.zip`.
-3. Paket für eine ältere Version nachholen (deren Tag älter ist als der Workflow): Tag `release/vX.Y.Z` auf den
-   aktuellen Stand setzen und pushen. Er löscht sich nach Erfolg selbst; bleibt er stehen, ist der Lauf gescheitert.
-   Fehler stehen im Klartext auf der Übersichtsseite des Laufs unter *Actions → Release*.
+1. Bump the version in `package.json`, add a section `## [X.Y.Z]` to `CHANGELOG.md`.
+2. Commit and push the tag `vX.Y.Z`. GitHub builds, checks and publishes `orbis-X.Y.Z.zip`.
+3. To (re)build the package for an older version: put the tag `release/vX.Y.Z` on the current state and push it.
+   The release notes are then taken from the current changelog. The tag deletes itself after success; if it stays,
+   the run failed. Errors are shown in plain text on the run's summary page under *Actions → Release*.
 
-Lokal packen (Linux/Git-Bash, nach `npm run build`): `tools/package.sh . vX.Y.Z out`
+Packaging locally (Linux/Git Bash, after `npm run build`): `tools/package.sh . vX.Y.Z out`
 
-## Aufbau
+## Structure
 
 ```
-data/packs/              Themenpakete (JSON, versioniert) – neue Pakete ohne Codeänderung, sofern Abfragetypen passen
-src/globe/               WebGL-Globus (Three.js): Kugel ↔ Equal Earth per Shader, Linien, Picking, Beschriftungen
-src/game/                Logik ohne Oberfläche: Antwortprüfung, Leitner, Karten/Ablenker, Runden, Profile/Speicher
-src/ui/                  Oberfläche (ohne Framework): App, Spielrunde, Dialoge, Klänge
-src/data/geo, src/data/tex  erzeugte Geo- und Rasterdaten
-scripts/                 Datenpipeline
-tests/                   Vitest + Playwright-Rauchtest
+data/packs/              topic packs (JSON, versioned) – new packs without code changes, as long as the question types fit
+src/globe/               WebGL globe (Three.js): sphere ↔ Equal Earth via shader, lines, picking, labels
+src/game/                logic without UI: answer checking, Leitner, cards/distractors, rounds, profiles/storage
+src/ui/                  user interface (no framework): app, quiz round, hands-on games, dialogs, sounds
+src/data/geo, src/data/tex  generated geo and raster data
+scripts/                 data pipeline
+tests/                   Vitest unit tests + Playwright browser tests
+tools/package.sh         release package (used by .github/workflows/release.yml)
 ```
 
-Lizenzen und Quellen: siehe `BERICHT.md`, Abschnitt 4.
+Licences and sources: see `BERICHT.md` (German project report), section 4, or `QUELLEN.md` in the download.

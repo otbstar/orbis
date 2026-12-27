@@ -96,6 +96,8 @@ export interface ProfileSettings {
   buddy: boolean;
   /** Tag-Nacht-Grenze live */
   daynight: boolean;
+  /** Weltweite Suchaufgaben (Schatzsuche) auf der flachen Karte (0.3.3) */
+  mapForSearch: boolean;
 }
 
 export interface SessionResult { t: number; mode: string; total: number; right: number }

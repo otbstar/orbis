@@ -86,7 +86,7 @@ export function createProfile(name: string, stufe: StufeId, idx = 0): Profile {
     created: Date.now(),
     xp: 0,
     streak: { count: 0, lastDay: '', freezes: 1, best: 0 },
-    settings: { palette: 'standard', sound: true, effects: true, theme: 'auto', includeSpecial: false, timer: true, speak: stufe === 'entdecker', daynight: false, buddy: true },
+    settings: { palette: 'standard', sound: true, effects: true, theme: 'auto', includeSpecial: false, timer: true, speak: stufe === 'entdecker', daynight: false, buddy: true, mapForSearch: true },
     progress: {},
     history: [],
     badges: {},
@@ -98,7 +98,7 @@ export function createProfile(name: string, stufe: StufeId, idx = 0): Profile {
 
 /** Ergänzt fehlende Felder älterer Speicherstände. */
 export function migrate(p: Profile): Profile {
-  p.settings = Object.assign({ palette: 'standard', sound: true, effects: true, theme: 'auto', includeSpecial: false, timer: true, speak: false, daynight: false, buddy: true }, p.settings ?? {});
+  p.settings = Object.assign({ palette: 'standard', sound: true, effects: true, theme: 'auto', includeSpecial: false, timer: true, speak: false, daynight: false, buddy: true, mapForSearch: true }, p.settings ?? {});
   p.streak = Object.assign({ count: 0, lastDay: '', freezes: 1, best: 0 }, p.streak ?? {});
   p.progress ??= {};
   for (const [k, st] of Object.entries(p.progress)) {

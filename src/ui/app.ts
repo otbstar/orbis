@@ -3,6 +3,7 @@
 // 0.3.1 (2026-12-27) Kopfzeile vor dem ersten Profil: Logo, Ebenen, Hell/Dunkel und Zahnrad funktionieren,
 //                    Profil-Chip erst mit Profil sichtbar; gewähltes Design wird ins neue Profil übernommen
 // 0.3.2 (2026-12-27) quizHide(): einzelne Fragen blenden verräterische Ebenen (Ländernamen, Hauptstädte) aus
+// 0.3.3 (2026-12-27) Einstellung „Suchaufgaben auf der flachen Karte“
 import { GlobeView, type BaseLayer, type LabelSpec, type PointMarker } from '../globe/renderer';
 import { bboxDegrees, centroidOf, countryById, neighborsSorted, rotateGeometry } from '../globe/geo';
 import { VOLCANOES } from '../globe/effects';
@@ -39,7 +40,7 @@ import texPhys from '../data/tex/physisch.webp';
 import texSat from '../data/tex/satellit.webp';
 import texNight from '../data/tex/nacht.webp';
 
-export const VERSION = '0.3.2';
+export const VERSION = '0.3.3';
 
 export interface PlayConfig {
   mode: ModeId; dirs: Direction[]; regions: RegionId[]; maxDifficulty: number; source: Source; count: number;
@@ -920,7 +921,7 @@ export class App {
     const p = this.profile;
     const s = p.settings;
     const set = async (patch: Partial<typeof s>) => { Object.assign(s, patch); await this.save(); this.useProfileSettings(); };
-    const toggle = (k: 'sound' | 'effects' | 'includeSpecial' | 'timer' | 'speak' | 'buddy', label: string, hint?: string) =>
+    const toggle = (k: 'sound' | 'effects' | 'includeSpecial' | 'timer' | 'speak' | 'buddy' | 'mapForSearch', label: string, hint?: string) =>
       h('label', { class: 'row' }, h('input', { type: 'checkbox', checked: s[k], onchange: (e: Event) => void set({ [k]: (e.target as HTMLInputElement).checked }) }), h('span', null, label, hint ? h('small', { class: 'muted block' }, hint) : null));
     this.showPanel(
       this.panelHead('Einstellungen', () => this.renderHome()),
@@ -936,6 +937,7 @@ export class App {
       toggle('effects', 'Animationen und Effekte', 'Aus = ruhiger Lernmodus ohne Kamerafahrten, Wolken, Wellen und Konfetti'),
       toggle('timer', 'Zeitlimit in der Stufe Weltmeister', 'Aus = ohne Zeitdruck, auch für Weltmeister'),
       toggle('speak', 'Fragen vorlesen', 'Nutzt die deutsche Stimme deines Geräts – praktisch für Leseanfänger'),
+      toggle('mapForSearch', 'Suchaufgaben auf der flachen Karte', 'Bei der Schatzsuche ist die ganze Welt auf einen Blick zu sehen, ohne den Globus zu drehen'),
       h('h3', null, 'Inhalte'),
       toggle('includeSpecial', 'Sonderfälle einbeziehen', 'Kosovo, Taiwan, Palästinensische Gebiete, Vatikanstadt, Westsahara – auf der Karte gestrichelt markiert, mit Erklärung'),
       h('h3', null, 'Daten'),
