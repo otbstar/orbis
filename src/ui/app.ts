@@ -4,6 +4,7 @@
 //                    Profil-Chip erst mit Profil sichtbar; gewähltes Design wird ins neue Profil übernommen
 // 0.3.2 (2026-12-27) quizHide(): einzelne Fragen blenden verräterische Ebenen (Ländernamen, Hauptstädte) aus
 // 0.3.3 (2026-12-27) Einstellung „Suchaufgaben auf der flachen Karte“
+// 0.4.0 (2026-12-27) Hintergrund-Geklimper: Knopf in der Kopfzeile, Schalter und Lautstärke in den Einstellungen
 import { GlobeView, type BaseLayer, type LabelSpec, type PointMarker } from '../globe/renderer';
 import { bboxDegrees, centroidOf, countryById, neighborsSorted, rotateGeometry } from '../globe/geo';
 import { VOLCANOES } from '../globe/effects';
@@ -26,6 +27,7 @@ import type { Card, CompanionId, Direction, Pack, PackItem, Profile, RegionId, S
 import { REGIONS, REGION_NAME } from './regions';
 import { clear, fmtPop, h, icon } from './dom';
 import { setSound } from './sound';
+import { initAmbient, setAmbient, setAmbientMood } from './ambient';
 import { Play } from './play';
 import { shape, type Activity, type JourneyRef } from './activity';
 import { Check, Explore, Hunt, Puzzle, Trip } from './handson';
@@ -40,7 +42,7 @@ import texPhys from '../data/tex/physisch.webp';
 import texSat from '../data/tex/satellit.webp';
 import texNight from '../data/tex/nacht.webp';
 
-export const VERSION = '0.3.3';
+export const VERSION = '0.4.0';
 
 export interface PlayConfig {
   mode: ModeId; dirs: Direction[]; regions: RegionId[]; maxDifficulty: number; source: Source; count: number;
@@ -79,6 +81,8 @@ export class App {
   private media = window.matchMedia('(prefers-color-scheme: dark)');
   /** Design, solange es noch kein Profil gibt (wird beim Anlegen übernommen) */
   private themePref: 'auto' | 'hell' | 'dunkel' = 'auto';
+  /** Geklimper, solange es noch kein Profil gibt (wird beim Anlegen übernommen) */
+  private ambientPref = { on: true, vol: 0.5 };
   private reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   async start(): Promise<void> {
@@ -98,6 +102,8 @@ export class App {
     this.media.addEventListener('change', () => this.applyTheme());
     this.buildTopbar();
     this.applyTheme(); // Symbol für Hell/Dunkel schon vor dem ersten Profil
+    initAmbient();
+    this.applyAmbient(); // spielt ab dem ersten Klick, auch schon auf der Startseite
     this.profiles = await loadProfiles();
     const active = await getActiveId();
     const p = this.profiles.find(x => x.id === active) ?? this.profiles[0];
@@ -130,6 +136,7 @@ export class App {
     this.globe.reducedMotion = !p.settings.effects || this.reduce.matches;
     this.applyLayers();
     this.applyTheme();
+    this.applyAmbient();
     this.updateChip();
     this.refreshOverlay();
     this.renderHome();
@@ -162,6 +169,41 @@ export class App {
   }
 
   get dark(): boolean { return document.documentElement.dataset.theme === 'dark'; }
+
+  // ---------- Geklimper ----------
+
+  get ambientOn(): boolean { return this.profile?.settings.ambient ?? this.ambientPref.on; }
+  get ambientVol(): number { return this.profile?.settings.ambientVol ?? this.ambientPref.vol; }
+
+  applyAmbient(): void {
+    setAmbient(this.ambientOn, this.ambientVol);
+    const b = document.getElementById('musicBtn');
+    if (b) {
+      clear(b);
+      b.append(icon(this.ambientOn ? 'speaker' : 'mute'));
+      b.setAttribute('aria-pressed', String(this.ambientOn));
+      b.title = this.ambientOn ? 'Geklimper ausschalten' : 'Geklimper einschalten';
+    }
+  }
+
+  async setAmbientOpts(on: boolean, vol: number): Promise<void> {
+    if (this.profile) { this.profile.settings.ambient = on; this.profile.settings.ambientVol = vol; await this.save(); }
+    else this.ambientPref = { on, vol };
+    this.applyAmbient();
+  }
+
+  /** Schalter und Lautstärkeregler (Einstellungen mit und ohne Profil) */
+  ambientControls(): HTMLElement[] {
+    const pct = h('span', { class: 'muted small' }, `${Math.round(this.ambientVol * 100)} %`);
+    return [
+      h('label', { class: 'row' }, h('input', { type: 'checkbox', id: 'ambientChk', checked: this.ambientOn, onchange: (e: Event) => void this.setAmbientOpts((e.target as HTMLInputElement).checked, this.ambientVol) }),
+        h('span', null, 'Sanftes Geklimper im Hintergrund', h('small', { class: 'muted block' }, 'Leise Glöckchen-Melodie, während Fragen noch leiser. Auch über den Lautsprecher-Knopf oben.'))),
+      h('label', { class: 'row' }, h('span', { class: 'cap' }, 'Lautstärke'),
+        h('input', { type: 'range', id: 'ambientVol', class: 'range', min: 0, max: 100, step: 5, value: String(Math.round(this.ambientVol * 100)), 'aria-label': 'Lautstärke des Geklimpers',
+          oninput: (e: Event) => { const v = +(e.target as HTMLInputElement).value / 100; pct.textContent = `${Math.round(v * 100)} %`; setAmbient(this.ambientOn, v); },
+          onchange: (e: Event) => void this.setAmbientOpts(this.ambientOn, +(e.target as HTMLInputElement).value / 100) }), pct),
+    ];
+  }
 
   // ---------- Globus-Darstellung ----------
 
@@ -226,6 +268,7 @@ export class App {
 
   applyLayers(): void {
     document.body.classList.toggle('spiel', !!this.play);
+    setAmbientMood(this.play ? 'spiel' : 'ruhig'); // während Fragen leiser und sparsamer
     this.globe.fx.clouds = this.userLayers.clouds && !!this.profile?.settings.effects && !(this.play && !(this.play instanceof Play));
     this.globe.fx.waves = !!this.profile?.settings.effects;
     this.globe.fx.idleSpin = !!this.profile?.settings.effects && !this.play;
@@ -348,11 +391,12 @@ export class App {
     flatBtn.id = 'flatBtn';
     const layerBtn = h('button', { class: 'btn ghost', id: 'layersBtn', 'aria-haspopup': 'true', title: 'Kartenebenen', onclick: () => this.toggleLayers() }, icon('layers'), h('span', { class: 'lbl-txt' }, 'Ebenen'));
     const themeBtn = h('button', { class: 'btn ghost icon-only', id: 'themeBtn', title: 'Hell/Dunkel umschalten (Taste D)', 'aria-label': 'Hell/Dunkel umschalten', onclick: () => void this.toggleTheme() });
+    const musicBtn = h('button', { class: 'btn ghost icon-only', id: 'musicBtn', 'aria-label': 'Geklimper an/aus', onclick: () => void this.setAmbientOpts(!this.ambientOn, this.ambientVol) });
     const chip = h('button', { class: 'chip', id: 'chip', hidden: true, onclick: () => this.renderProfiles() });
     const settings = h('button', { class: 'btn ghost icon-only', title: 'Einstellungen', 'aria-label': 'Einstellungen', onclick: () => this.renderSettings() }, icon('gear'));
     const brand = h('button', { class: 'brand', title: 'Übersicht', onclick: () => { if (this.play) return; if (this.profile) this.renderHome(); else this.renderOnboarding(); } }, icon('globe'), h('b', null, 'ORBIS'));
     clear(bar);
-    bar.append(brand, regionSel, flatBtn, layerBtn, h('div', { class: 'grow' }), themeBtn, chip, settings);
+    bar.append(brand, regionSel, flatBtn, layerBtn, h('div', { class: 'grow' }), musicBtn, themeBtn, chip, settings);
   }
 
   toggleFlat(): void {
@@ -933,7 +977,8 @@ export class App {
       h('label', { class: 'row' }, h('span', { class: 'cap' }, 'Farben Wissens-Globus'), h('select', { class: 'sel', onchange: (e: Event) => void set({ palette: (e.target as HTMLSelectElement).value as any }) },
         ([['standard', 'Standard'], ['farbenblind', 'farbenblind-sicher']] as const).map(([v, n]) => h('option', { value: v, selected: s.palette === v }, n)))),
       toggle('buddy', 'Begleiter zeigen', 'Aus = nur Text, ohne Figur'),
-      toggle('sound', 'Klänge'),
+      toggle('sound', 'Klänge', 'Kurze Töne bei richtigen und falschen Antworten'),
+      ...this.ambientControls(),
       toggle('effects', 'Animationen und Effekte', 'Aus = ruhiger Lernmodus ohne Kamerafahrten, Wolken, Wellen und Konfetti'),
       toggle('timer', 'Zeitlimit in der Stufe Weltmeister', 'Aus = ohne Zeitdruck, auch für Weltmeister'),
       toggle('speak', 'Fragen vorlesen', 'Nutzt die deutsche Stimme deines Geräts – praktisch für Leseanfänger'),
@@ -956,6 +1001,7 @@ export class App {
       h('h3', null, 'Darstellung'),
       h('label', { class: 'row' }, h('span', { class: 'cap' }, 'Design'), h('select', { class: 'sel', onchange: (e: Event) => { this.themePref = (e.target as HTMLSelectElement).value as any; this.applyTheme(); } },
         ([['auto', 'wie System'], ['hell', 'hell'], ['dunkel', 'dunkel']] as const).map(([v, n]) => h('option', { value: v, selected: this.themePref === v }, n)))),
+      ...this.ambientControls(),
       h('h3', null, 'Daten'),
       h('p', { class: 'small' }, 'Schon auf einem anderen Gerät gespielt? Die Sicherung von dort hier einspielen:'),
       h('div', { class: 'btnrow' }, h('button', { class: 'btn', onclick: () => this.importFile() }, icon('upload'), ' Wiederherstellen (Import)')),
@@ -972,6 +1018,7 @@ export class App {
     this.globe.reducedMotion = !s.effects || this.reduce.matches;
     this.applyLayers();
     this.applyTheme();
+    this.applyAmbient();
     this.renderLegend();
   }
 
@@ -1037,7 +1084,7 @@ export class App {
       busy = true;
       const p = createProfile((name as HTMLInputElement).value, chosen, this.profiles.length);
       p.companion = mate;
-      if (!this.profile) p.settings.theme = this.themePref;
+      if (!this.profile) { p.settings.theme = this.themePref; p.settings.ambient = this.ambientPref.on; p.settings.ambientVol = this.ambientPref.vol; }
       this.profiles.push(p);
       await saveProfile(p);
       this.useProfile(p);

@@ -98,6 +98,10 @@ export interface ProfileSettings {
   daynight: boolean;
   /** Weltweite Suchaufgaben (Schatzsuche) auf der flachen Karte (0.3.3) */
   mapForSearch: boolean;
+  /** Sanftes Hintergrund-Geklimper (0.4.0) */
+  ambient: boolean;
+  /** Lautstärke des Geklimpers 0..1 */
+  ambientVol: number;
 }
 
 export interface SessionResult { t: number; mode: string; total: number; right: number }

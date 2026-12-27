@@ -1,6 +1,6 @@
 # ORBIS – Roadmap
 
-Stand: 27.12.2026 (v0.3.3) · Repo: `otbstar/orbis` · Ordner: `<arbeitsordner>\orbis`
+Stand: 27.12.2026 (v0.4.0) · Repo: `otbstar/orbis` · Ordner: `<arbeitsordner>\orbis`
 
 ## Erledigt – v0.1.0
 - Globus ↔ Equal-Earth-Karte, Regionensprünge, Ebenen Politisch/Physisch/Satellit/Nachtlichter/Wissens-Globus, Grenzen, Gradnetz, Beschriftungen
@@ -20,9 +20,12 @@ Stand: 27.12.2026 (v0.3.3) · Repo: `otbstar/orbis` · Ordner: `<arbeitsordner>\
 - Übungen blenden je Frage verräterische Ebenen aus (Ländernamen, Hauptstädte) (0.3.2)
 - Schatzsuche auf der flachen Karte, abschaltbar (0.3.3) · Release-ZIP automatisch über GitHub Actions · GitHub-Texte auf Englisch
 
-## Als Nächstes – Klänge und Musik
-- sanfte Hintergrundmusik schon auf der Startseite, leises „Geklimper“ im Spiel, Erfolgs- und Fehlerklänge, Fanfare beim Bestehen
-- nur frei lizenzierte Quellen (bevorzugt CC0), einzeln abschaltbar und mit eigener Lautstärke
+## Erledigt – v0.4.0
+- Sanftes Geklimper mit Streichern, im Browser erzeugt, schon auf der Startseite; leiser während Fragen; Knopf oben, Schalter und Lautstärke
+
+## Als Nächstes – Klänge und Musik (Fortsetzung)
+- **Zwischenversion: Musikstücke vom Free Music Archive** (der Admin hat Titel ausgesucht): Lizenz je Stück prüfen (CC0/CC BY ok, NC/ND meiden), Nennung in `QUELLEN.md` und „Über ORBIS“, kompakt umwandeln, Lautstärke angleichen, sanft ein- und ausblenden; Geklimper bleibt als Alternative
+- Erfolgs- und Fehlerklänge und eine kurze Fanfare beim Bestehen: Kandidaten Kenney „Interface Sounds“ (liegen vor, CC0) und „Music Jingles“ (CC0, Download über kenney.nl nötig)
 
 ## Idee: Kartenmodus je Übung (aus 0.3.3 weiterdenken)
 - Umgesetzt: Schatzsuche wechselt auf die flache Karte. Offen, jeweils erst ausprobieren:

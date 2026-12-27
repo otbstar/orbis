@@ -1,4 +1,4 @@
-# ORBIS 0.3.3
+# ORBIS 0.4.0
 
 Learn geography with a 3D globe – on a world journey, with puzzles, experiments and companions.
 Runs fully offline in the browser, no account, no tracking. The game is in German.
@@ -17,6 +17,7 @@ Runs in every current browser with WebGL (Chrome, Edge, Firefox, Safari), also o
 - Progress is stored in the browser (IndexedDB) – per browser and per device.
   To back up or move: *Einstellungen → Sichern (Export)* / *Wiederherstellen (Import)*.
 - Several players: click the profile at the top right.
+- Soft background music (generated in the browser) starts with the first click; turn it off with the speaker button at the top, set the volume in *Einstellungen*.
 
 ### Keyboard
 
@@ -42,7 +43,7 @@ npm run build      # creates dist/index.html (a single file, offline)
 npm test           # unit tests (answer checking, learning curve, data pack, projections)
 npm run typecheck
 npm run smoke      # browser tests with Playwright: smoke test, features, hands-on games,
-                   # start page, hidden layers, map mode (needs Playwright/Chromium)
+                   # start page, hidden layers, map mode, background music (needs Playwright/Chromium)
 node tests/features.mjs shots   # single browser test, screenshots into shots/
 ```
 

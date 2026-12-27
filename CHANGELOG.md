@@ -3,6 +3,14 @@
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versioning follows SemVer.
 The game itself is in German; German names of game features are given in quotes.
 
+## [0.4.0] – 2026-12-27
+
+### Added
+- **Soft background music, generated in the browser** (no audio files, no licence questions): a gentle glockenspiel/kalimba melody over soft strings and a quiet bass, chord progression C – Am – F – G. The melody keeps a steady pulse (eighth-note grid, tempo 60) and follows the strings: chord tones on the strong beats, occasional passing tones in between. It never repeats exactly.
+- Plays already on the start page from the first click or key press (browsers do not allow sound earlier). During questions and hands-on games it gets quieter and sparser; it pauses while the tab is hidden.
+- Speaker button in the top bar (music on/off); switch and volume slider in the settings, also before the first profile. New settings carry over into a new profile; existing profiles get music on at 50 %.
+- Tests: unit tests for rhythm and harmony (`tests/klimper.test.ts`), browser test `tests/klang.mjs` (start after the first click, button, settings, quieter during exercises, levels without clipping).
+
 ## [0.3.3] – 2026-12-27
 
 ### Added
