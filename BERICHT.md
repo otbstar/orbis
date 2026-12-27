@@ -204,3 +204,10 @@ Die Umsetzungen sind aus den Befunden abgeleitet; ob ORBIS selbst so wirkt, hat 
 
 ### 11.6 Schriften
 Figtree und Young Serif, SIL Open Font License 1.1, über Fontsource eingebettet.
+
+## 12. Git und Release-Bau (2026-12-27)
+- **Repo:** `otbstar/orbis` (privat), Erstimport 0.3.0 als Commit `36d43a9`, Tag `v0.3.0`. Gepflegt über vmctl/git-sync.
+- **Release:** `.github/workflows/release.yml` startet bei jedem Tag `vX.Y.Z`: Version gegen `package.json` prüfen, `npm ci`, Typprüfung, Unit-Tests (bis zu drei Versuche), `npm run build`, `tools/package.sh`, Release anlegen. Ein Tag `release/vX.Y.Z` holt das Paket für ältere Versionen nach und löscht sich nach Erfolg selbst.
+- **Übernommen von temperwall** (dort nach mehreren Fehlläufen gefunden): fremde Actions auf festen Commit, nur das Token des Laufs mit `contents: write`, Werkzeug fest vorgegeben (Node 22 auf `ubuntu-24.04`), Fehler als Klartext auf der Übersichtsseite, vorher kompletter Probelauf mit frischem Stand.
+- **Paket:** `ORBIS.html`, `LIESMICH.txt`, `CHANGELOG.md`, `QUELLEN.md` (Abschnitt 4 plus Schriften und Flaggen); Abbruch, wenn die HTML fehlt, zu klein ist oder Dateien nachlädt. Prüfsumme liegt bei.
+- **Probelauf:** Build aus frischem Stand ist byte-gleich mit der `ORBIS.html` auf dem PC (reproduzierbar). Browser-Tests (`npm run smoke`) laufen auf GitHub nicht.

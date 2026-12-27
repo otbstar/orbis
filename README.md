@@ -3,6 +3,12 @@
 Geografie lernen mit einem 3D-Globus – auf Weltreise, mit Puzzle, Versuchen und Begleitern.
 Läuft komplett offline im Browser, ohne Konto, ohne Tracking.
 
+## Download
+
+Fertiges Paket: **Releases → neueste Version → `orbis-X.Y.Z.zip`** (https://github.com/otbstar/orbis/releases/latest).
+Entpacken, `ORBIS.html` doppelklicken. Im ZIP liegen außerdem `LIESMICH.txt`, `CHANGELOG.md` und `QUELLEN.md`.
+Das Paket entsteht automatisch bei jedem Versions-Tag (siehe Abschnitt „Neue Version veröffentlichen“).
+
 ## Spielen
 
 **`ORBIS.html` doppelklicken** (identisch mit `dist/index.html`). Die `index.html` im Hauptordner ist nur die Quell-Vorlage für den Build und läuft nicht direkt. Das ist eine einzige Datei (≈ 6,7 MB) mit allem drin – Globus, Karten, Daten.
@@ -57,6 +63,16 @@ node scripts/build-flags.mjs     # Flaggen aus flag-icons bündeln (nach npm ins
 
 `npm run data:seed` hat das Länderpaket einmalig erzeugt. **Danach ist `data/packs/laender-hauptstaedte.json`
 die Quelle der Wahrheit** und wird von Hand gepflegt (nicht erneut seeden, sonst gehen Korrekturen verloren).
+
+## Neue Version veröffentlichen
+
+1. Version in `package.json` erhöhen, Abschnitt `## [X.Y.Z]` im `CHANGELOG.md` anlegen.
+2. Committen und Tag `vX.Y.Z` pushen. GitHub baut, prüft und veröffentlicht `orbis-X.Y.Z.zip`.
+3. Paket für eine ältere Version nachholen (deren Tag älter ist als der Workflow): Tag `release/vX.Y.Z` auf den
+   aktuellen Stand setzen und pushen. Er löscht sich nach Erfolg selbst; bleibt er stehen, ist der Lauf gescheitert.
+   Fehler stehen im Klartext auf der Übersichtsseite des Laufs unter *Actions → Release*.
+
+Lokal packen (Linux/Git-Bash, nach `npm run build`): `tools/package.sh . vX.Y.Z out`
 
 ## Aufbau
 

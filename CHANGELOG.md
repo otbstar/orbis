@@ -2,6 +2,11 @@
 
 Format nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionierung nach SemVer.
 
+## [Unveröffentlicht]
+
+### Neu
+- **Fertiges Paket auf GitHub:** Jeder Versions-Tag baut ORBIS, prüft es (Typprüfung, Unit-Tests) und legt `orbis-X.Y.Z.zip` mit Prüfsumme auf die Release-Seite (`.github/workflows/release.yml`, `tools/package.sh`).
+
 ## [0.3.0] – 2026-12-22
 
 ### Neu
