@@ -1,14 +1,15 @@
 #!/usr/bin/env bash
 # ORBIS – Release-Paket: packt die gebaute ORBIS.html mit Liesmich, Changelog und Quellen in ein ZIP
-# Version 1.0 – Änderungshistorie:
+# Version 1.1 – Änderungshistorie:
+# 1.1 (2026-12-27) Release-Text auf Englisch; optional 4. Argument: Changelog für den Release-Text (beim Nachholen der aktuelle)
 # 1.0 (2026-12-27) Erstfassung (für .github/workflows/release.yml, läuft auch lokal unter Linux/Git-Bash)
 #
-# Aufruf:  tools/package.sh <quellordner> <tag vX.Y.Z> <ausgabeordner>
+# Aufruf:  tools/package.sh <quellordner> <tag vX.Y.Z> <ausgabeordner> [changelog für den Release-Text]
 #   <quellordner> muss gebaut sein (npm run build → dist/index.html).
 # Ergebnis in <ausgabeordner>: orbis-X.Y.Z.zip, orbis-X.Y.Z.zip.sha256, notes.md (Text der Release-Seite)
 set -euo pipefail
 
-src=${1:?Quellordner fehlt}; tag=${2:?Tag fehlt}; out=${3:?Ausgabeordner fehlt}
+src=${1:?Quellordner fehlt}; tag=${2:?Tag fehlt}; out=${3:?Ausgabeordner fehlt}; notesfrom=${4:-$1/CHANGELOG.md}
 fail() { echo "::error::Packen: $*"; exit 1; }
 
 [[ $tag =~ ^v([0-9]+\.[0-9]+\.[0-9]+)$ ]] || fail "kein Versions-Tag: $tag"
@@ -53,22 +54,22 @@ Neue Version: vorher sichern (Export), dann die alte ORBIS.html durch die neue e
 (gleicher Ordner, gleicher Name) und im selben Browser öffnen. Fehlt danach der
 Fortschritt, mit Wiederherstellen (Import) zurückholen.
 
-Neu in dieser Version: CHANGELOG.md
+Neu in dieser Version: CHANGELOG.md (auf Englisch)
 Quellen und Lizenzen: QUELLEN.md
 EOF
 
 (cd "$out" && TZ=UTC zip -qrX9 "$name.zip" "$name")
 (cd "$out" && sha256sum "$name.zip" > "$name.zip.sha256")
 
-# Text der Release-Seite: Abschnitt dieser Version aus dem Changelog
-notes=$(awk -v v="$ver" '$0 ~ "^## \\[" v "\\]"{f=1; next} f && /^## \[/{exit} f' "$src/CHANGELOG.md")
-[[ -n ${notes//[[:space:]]/} ]] || fail "kein Abschnitt [$ver] in CHANGELOG.md"
+# Text der Release-Seite (Englisch): Abschnitt dieser Version aus dem Changelog
+notes=$(awk -v v="$ver" '$0 ~ "^## \\[" v "\\]"{f=1; next} f && /^## \[/{exit} f' "$notesfrom")
+[[ -n ${notes//[[:space:]]/} ]] || fail "kein Abschnitt [$ver] in $notesfrom"
 {
-  echo "**Spielen:** ZIP entpacken, \`ORBIS.html\` doppelklicken – läuft offline im Browser."
+  echo "**How to play:** unzip and double-click \`ORBIS.html\` – runs offline in any current browser. The game is in German."
   echo
   echo "$notes"
   echo
-  echo "SHA-256 von \`$name.zip\`: \`$(cut -d' ' -f1 "$out/$name.zip.sha256")\`"
+  echo "SHA-256 of \`$name.zip\`: \`$(cut -d' ' -f1 "$out/$name.zip.sha256")\`"
 } > "$out/notes.md"
 rm -rf "${out:?}/$name"
 
