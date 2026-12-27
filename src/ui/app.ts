@@ -2,6 +2,7 @@
 // Änderungen dieser Datei ab 0.3.1:
 // 0.3.1 (2026-12-27) Kopfzeile vor dem ersten Profil: Logo, Ebenen, Hell/Dunkel und Zahnrad funktionieren,
 //                    Profil-Chip erst mit Profil sichtbar; gewähltes Design wird ins neue Profil übernommen
+// 0.3.2 (2026-12-27) quizHide(): einzelne Fragen blenden verräterische Ebenen (Ländernamen, Hauptstädte) aus
 import { GlobeView, type BaseLayer, type LabelSpec, type PointMarker } from '../globe/renderer';
 import { bboxDegrees, centroidOf, countryById, neighborsSorted, rotateGeometry } from '../globe/geo';
 import { VOLCANOES } from '../globe/effects';
@@ -38,7 +39,7 @@ import texPhys from '../data/tex/physisch.webp';
 import texSat from '../data/tex/satellit.webp';
 import texNight from '../data/tex/nacht.webp';
 
-export const VERSION = '0.3.1';
+export const VERSION = '0.3.2';
 
 export interface PlayConfig {
   mode: ModeId; dirs: Direction[]; regions: RegionId[]; maxDifficulty: number; source: Source; count: number;
@@ -69,6 +70,8 @@ export class App {
   highlights: Highlight[] = [];
   /** Beschriftungen während einer Abfrage ausblenden (sonst wäre die Antwort sichtbar). */
   suppressLabels = false;
+  /** Nur die Hauptstädte ausblenden (Fragen nach Hauptstädten), Ländernamen bleiben. */
+  suppressCapitals = false;
   base: BaseLayer = 'politisch';
   userLayers = { borders: true, graticule: false, labels: true, capitals: false, clouds: true, volcanoes: true, landmarks: true };
   cfg: PlayConfig = { mode: 'auswahl', dirs: ['c2k'], regions: ['welt'], maxDifficulty: 2, source: 'gemischt', count: 10 };
@@ -232,7 +235,7 @@ export class App {
       borders: this.userLayers.borders,
       graticule: this.userLayers.graticule || this.forceGrat,
       labels: this.userLayers.labels && !this.suppressLabels,
-      capitals: this.userLayers.capitals && !this.suppressLabels,
+      capitals: this.userLayers.capitals && !this.suppressLabels && !this.suppressCapitals,
     });
   }
 
@@ -477,10 +480,24 @@ export class App {
   private forceGrat = false;
   userGraticule(on: boolean): void { this.forceGrat = on; this.applyLayers(); }
 
+  /**
+   * Für die aktuelle Frage Ebenen ausblenden, die die Lösung verraten würden (die eigenen Einstellungen bleiben).
+   * Gibt einen kurzen Hinweis zurück, wenn dadurch etwas Eingeschaltetes verschwindet, sonst null.
+   */
+  quizHide(names: boolean, capitals: boolean, what = 'Frage'): string | null {
+    this.suppressLabels = names;
+    this.suppressCapitals = capitals;
+    this.applyLayers();
+    this.globe.setMarkers(this.smallMarkers()); // Kleinstaaten: Name im Tooltip nur, wenn Namen erlaubt
+    const gone = [names && this.userLayers.labels ? 'Ländernamen' : '', (names || capitals) && this.userLayers.capitals ? 'Hauptstädte' : ''].filter(Boolean);
+    return gone.length ? `${gone.join(' und ')} sind bei dieser ${what} ausgeblendet – sonst wäre die Lösung schon zu sehen.` : null;
+  }
+
   /** Mitmach-Spiel beendet: Globus wieder normal */
   endActivity(): void {
     this.play = null;
     this.suppressLabels = false;
+    this.suppressCapitals = false;
     this.globe.setVectors([]);
     this.setHighlights([]);
     this.applyLayers();
@@ -526,6 +543,7 @@ export class App {
     this.play = null;
     this.trueSize = null;
     this.suppressLabels = false;
+    this.suppressCapitals = false;
     this.applyLayers();
     this.setHighlights([]);
     this.globe.setVectors([]);

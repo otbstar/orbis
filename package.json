@@ -1,6 +1,6 @@
 {
   "name": "orbis",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "ORBIS – Geografie-Lernspiel mit 3D-Globus",
   "scripts": {
     "dev": "vite",
@@ -12,7 +12,7 @@
     "data:tex": "python3 scripts/build-textures.py ../dl",
     "data:seed": "node scripts/seed-countries.mjs ../dl",
     "data:check": "vitest run tests/pack.test.ts",
-    "smoke": "node tests/smoke.mjs && node tests/features.mjs && node tests/mitmach.mjs && node tests/start.mjs"
+    "smoke": "node tests/smoke.mjs && node tests/features.mjs && node tests/mitmach.mjs && node tests/start.mjs && node tests/verdeckt.mjs"
   },
   "license": "UNLICENSED",
   "dependencies": {

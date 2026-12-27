@@ -1,4 +1,4 @@
-# ORBIS 0.3.1
+# ORBIS 0.3.2
 
 Geografie lernen mit einem 3D-Globus – auf Weltreise, mit Puzzle, Versuchen und Begleitern.
 Läuft komplett offline im Browser, ohne Konto, ohne Tracking.

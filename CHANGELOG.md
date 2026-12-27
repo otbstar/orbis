@@ -2,6 +2,14 @@
 
 Format nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionierung nach SemVer.
 
+## [0.3.2] – 2026-12-27
+
+### Behoben
+- **Übungen verraten die Lösung nicht mehr über eingeschaltete Ebenen:** Bei „Stimmt das?“ werden für Behauptungen über Hauptstädte die Hauptstädte ausgeblendet. Bei der Schatzsuche verschwinden für „Land beginnt mit …“ die Ländernamen (auch im Tooltip der Kleinstaaten) und für „Hauptstadt beginnt mit …“ die Hauptstädte. Ein kurzer Hinweis sagt, was ausgeblendet ist; danach gelten wieder die eigenen Ebenen. Quizrunden, Puzzle und Länderreise blendeten Namen und Hauptstädte schon vorher aus.
+
+### Neu
+- Browser-Test `tests/verdeckt.mjs` (Teil von `npm run smoke`).
+
 ## [0.3.1] – 2026-12-27
 
 ### Behoben

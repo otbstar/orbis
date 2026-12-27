@@ -1,4 +1,5 @@
 // Gemeinsame Grundlage der Mitmach-Spiele (0.3)
+// 0.3.2 (2026-12-27) shell() setzt auch das Ausblenden der Hauptstädte zurück
 import type { App } from './app';
 import type { PackItem } from '../game/types';
 import type { World } from '../game/handson';
@@ -65,6 +66,7 @@ export abstract class Base implements Activity {
   /** Grundgerüst: Kopf mit Fortschrittspunkten, Begleiter, Inhalt */
   protected shell(title: string, text: string, mood: Mood = 'ruhig'): void {
     this.app.suppressLabels = false;
+    this.app.suppressCapitals = false;
     document.getElementById('layers')!.hidden = true;
     this.prog = h('span', { class: 'dots' });
     this.bubble = says(this.p, text, mood);

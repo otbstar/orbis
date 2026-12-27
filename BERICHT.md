@@ -217,3 +217,11 @@ Figtree und Young Serif, SIL Open Font License 1.1, über Fontsource eingebettet
 - **Lösung:** Ohne Profil zeichnet `refreshOverlay()` mit Standardwerten (Palette „standard“, kein Wissensstand) und ersetzt `firstLook()`; Basiskarten wirken damit schon auf der Startseite. Design ohne Profil in `themePref`, beim Anlegen ins Profil übernommen. Ebenen ohne Wissens-Globus und Tag-Nacht. Zahnrad → `renderStartSettings()` (Design, Wiederherstellen, Über ORBIS). Chip bis zum ersten Profil ausgeblendet. Tasten M und D auch ohne Profil.
 - **Tests:** neu `tests/start.mjs` (jeder Knopf der Kopfzeile ohne Profil, keine Seitenfehler, Design-Übernahme); vor der Korrektur 7 Fehlschläge und 3 Seitenfehler, danach alles grün. `smoke`, `features`, `mitmach`, 251 Unit-Tests und Typprüfung grün.
 - Nebenbei: `package-lock.json` trug unter `packages[""]` noch Version 0.2.0.
+
+## 14. Version 0.3.2 – Ebenen verraten keine Lösungen (2026-12-27)
+- **Bestand:** Quizrunden (`Play`), Puzzle und Länderreise setzen `suppressLabels` (Ländernamen und Hauptstädte aus, Kleinstaaten-Tooltip „Kleiner Staat“). „Stimmt das?“ und Schatzsuche lassen die Ebenen bewusst an („Auf dem Globus nachschauen ist erlaubt“) – auch bei Fragen, deren Lösung eine Ebene direkt zeigt.
+- **Lösung:** `App.quizHide(names, capitals)` blendet je Frage aus, was die Lösung verrät, und liefert einen Hinweis, wenn dadurch eine eingeschaltete Ebene verschwindet. Neues Flag `suppressCapitals` (nur Hauptstädte). Zurückgesetzt in `shell()`, `endActivity()` und `resetStage()`; `userLayers` bleibt unangetastet.
+  - „Stimmt das?“: Behauptung `hauptstadt` → Hauptstädte aus (Ländernamen bleiben, man muss das Land ja finden).
+  - Schatzsuche: Auftrag `name` → Ländernamen und Hauptstädte aus; Auftrag `hauptstadt` → Hauptstädte aus.
+- **Nicht nötig:** Basiskarten (Satellit, Nacht, physisch, Wissens-Globus) enthalten keine Namen; Wahrzeichen und Vulkane sind in allen Übungen ohnehin ausgeblendet.
+- **Tests:** neu `tests/verdeckt.mjs` (Ebenenzustand je Fragetyp, Hinweis, Kleinstaaten-Tooltip, Wiederherstellung); vorher 7 Fehlschläge, danach grün. `smoke`, `features`, `mitmach`, `start`, 251 Unit-Tests, Typprüfung grün.

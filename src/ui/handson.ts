@@ -1,5 +1,6 @@
 // Mitmach-Spiele (0.3): Umschauen, Puzzle, Länderreise, „Stimmt das?“, Schatzsuche.
 // Gemeinsam: ausprobieren statt abfragen, beliebig viele Versuche, jede Rückmeldung erklärt etwas.
+// 0.3.2 (2026-12-27) „Stimmt das?“ und Schatzsuche blenden je Frage verräterische Ebenen aus (Hauptstädte, Ländernamen)
 import type { App } from './app';
 import type { PackItem } from '../game/types';
 import type { PointMarker } from '../globe/renderer';
@@ -385,14 +386,15 @@ export class Check extends Base {
     this.phase = 'frage';
     this.dots(this.n, this.claims.length);
     this.app.setHighlights([]);
-    this.app.globe.setMarkers(this.app.smallMarkers());
+    const hidden = this.app.quizHide(false, c.kind === 'hauptstadt'); // Hauptstadt-Ebene wäre die Lösung
     this.say([h('span', { class: 'claim' }, `„${c.text}“`), h('small', null, this.n === 0 ? ` Ich lerne das alles gerade erst. Hab ich recht?` : '')], 'denkt');
     this.clearBody(
       c.kind === 'flagge' && c.item.iso2 ? h('div', { class: 'qflag', html: this.app.flagSvg(c.item.iso2), role: 'img', 'aria-label': 'Flagge' }) : null,
       h('div', { class: 'yesno' },
         h('button', { class: 'btn yes', id: 'ja', onclick: () => this.answer(true) }, h('span', { class: 'mk1' }, '✓'), 'Stimmt'),
         h('button', { class: 'btn no', id: 'nein', onclick: () => this.answer(false) }, h('span', { class: 'mk1' }, '✗'), 'Stimmt nicht')),
-      c.kind === 'hauptstadt' || c.kind === 'flagge' ? null : h('p', { class: 'muted' }, 'Auf dem Globus nachschauen ist erlaubt!'));
+      c.kind === 'hauptstadt' || c.kind === 'flagge' ? null : h('p', { class: 'muted' }, 'Auf dem Globus nachschauen ist erlaubt!'),
+      hidden ? h('p', { class: 'muted small' }, hidden) : null);
   }
   private answer(yes: boolean): void {
     if (this.phase !== 'frage') return;
@@ -477,10 +479,12 @@ export class Hunt extends Base {
     this.tries = 0;
     this.dots(this.n, this.qs.length);
     this.app.setHighlights([]);
-    this.app.globe.setMarkers(this.app.smallMarkers());
+    // Anfangsbuchstabe des Landes: Namen wären die Lösung; der Hauptstadt: die Hauptstadt-Ebene
+    const hidden = this.app.quizHide(q.id === 'name', q.id === 'hauptstadt', 'Aufgabe');
     this.app.userGraticule(q.id === 'aequator' || q.id === 'polarkreis');
     this.say([h('span', { class: 'claim' }, q.text)], 'denkt');
     this.clearBody(h('p', { class: 'muted' }, 'Dreh den Globus und tippe ein Land an. Raten ist erlaubt – jedes Land verrät dir etwas.'),
+      hidden ? h('p', { class: 'muted small' }, hidden) : null,
       h('ul', { class: 'log', 'aria-live': 'polite' }),
       h('button', { class: 'btn small', onclick: () => this.showOne() }, icon('bulb'), ' Zeig mir eins'));
   }
