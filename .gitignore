@@ -1,0 +1,8 @@
+node_modules/
+dist/
+Backup/
+shots/
+ORBIS.html
+*.zip
+test-results/
+playwright-report/

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="de" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="ORBIS – Geografie lernen mit einem 3D-Globus. Offline, ohne Konto.">
+  <meta name="color-scheme" content="light dark">
+  <title>ORBIS</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%232a7fd4'/%3E%3Cpath d='M14 26c8-6 14 2 20-2s10-8 16-2c-2 8-10 6-14 12s-12 14-20 8c-4-6 4-10-2-16z' fill='%2378c16d'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#panel">Zum Bedienfeld springen</a>
+  <header id="topbar" class="topbar"></header>
+  <main class="layout">
+    <section id="stage" class="stage" aria-label="Globus"></section>
+    <aside id="panel" class="panel" aria-label="Bedienfeld" tabindex="-1"><p id="boot">ORBIS lädt … Bleibt es bei dieser Zeile, ist das die Quell-Vorlage: Zum Spielen bitte <b>ORBIS.html</b> (bzw. <b>dist/index.html</b>) öffnen.</p></aside>
+  </main>
+  <div id="layers" class="popover" hidden role="dialog" aria-label="Kartenebenen"></div>
+  <div id="legend" class="legend" hidden></div>
+  <div id="sr" class="sr-only" role="status" aria-live="polite"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript>ORBIS braucht JavaScript.</noscript>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>

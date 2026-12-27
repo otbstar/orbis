@@ -1,0 +1,8403 @@
+{
+ "schema": 1,
+ "id": "laender-hauptstaedte",
+ "version": "2026.10.30",
+ "title": {
+  "de": "Länder & Hauptstädte",
+  "en": "Countries & Capitals"
+ },
+ "sources": [
+  "Natural Earth 5.1.2 (gemeinfrei), deutsche Sicht",
+  "Auswärtiges Amt: Verzeichnis der Staatennamen (Stand 28.07.2026)",
+  "Kuratierung ORBIS, geprüft 2026-10-29"
+ ],
+ "items": [
+  {
+   "id": "AFG",
+   "type": "country",
+   "geoId": "AFG",
+   "name": {
+    "de": "Afghanistan",
+    "en": "Afghanistan"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Kabul",
+      "en": "Kabul"
+     },
+     "alt": [],
+     "lat": 34.5186,
+     "lon": 69.1813
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 3,
+   "label": [
+    66.497,
+    34.164
+   ],
+   "facts": {
+    "population": 38041754,
+    "populationYear": 2019
+   },
+   "iso2": "AF",
+   "trivia": [
+    "Afghanistan hat keinen Zugang zum Meer – es ist ein Binnenland mit hohen Bergen.",
+    "In den Bergen Afghanistans wird der blaue Edelstein Lapislazuli schon seit über 6000 Jahren abgebaut."
+   ]
+  },
+  {
+   "id": "EGY",
+   "type": "country",
+   "geoId": "EGY",
+   "name": {
+    "de": "Ägypten",
+    "en": "Egypt"
+   },
+   "alt": [
+    "Egypt"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Kairo",
+      "en": "Cairo"
+     },
+     "alt": [
+      "Cairo"
+     ],
+     "lat": 30.0519,
+     "lon": 31.248
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika",
+    "nahost"
+   ],
+   "difficulty": 1,
+   "label": [
+    29.446,
+    26.186
+   ],
+   "facts": {
+    "population": 100388073,
+    "populationYear": 2019
+   },
+   "note": "Die Regierung arbeitet inzwischen überwiegend in der „Neuen Hauptstadt“ östlich von Kairo; offizielle Hauptstadt ist weiterhin Kairo (Stand Oktober 2026).",
+   "iso2": "EG",
+   "trivia": [
+    "Die Cheops-Pyramide war fast 4000 Jahre lang das höchste Bauwerk der Welt.",
+    "Durch Ägypten fließt der Nil, einer der längsten Flüsse der Erde."
+   ]
+  },
+  {
+   "id": "ALB",
+   "type": "country",
+   "geoId": "ALB",
+   "name": {
+    "de": "Albanien",
+    "en": "Albania"
+   },
+   "alt": [
+    "Albania"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Tirana",
+      "en": "Tirana"
+     },
+     "alt": [],
+     "lat": 41.3275,
+     "lon": 19.8189
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 4,
+   "label": [
+    20.114,
+    40.655
+   ],
+   "facts": {
+    "population": 2854191,
+    "populationYear": 2019
+   },
+   "iso2": "AL",
+   "trivia": [
+    "Albanien nennt sich selbst „Shqipëria“ – oft übersetzt als „Land der Adler“.",
+    "Die Stadt Berat in Albanien wird „Stadt der tausend Fenster“ genannt."
+   ]
+  },
+  {
+   "id": "DZA",
+   "type": "country",
+   "geoId": "DZA",
+   "name": {
+    "de": "Algerien",
+    "en": "Algeria"
+   },
+   "alt": [
+    "Algeria"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Algier",
+      "en": "Algiers"
+     },
+     "alt": [
+      "Algiers"
+     ],
+     "lat": 36.765,
+     "lon": 3.0486
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    2.808,
+    27.397
+   ],
+   "facts": {
+    "population": 43053054,
+    "populationYear": 2019
+   },
+   "iso2": "DZ",
+   "trivia": [
+    "Algerien ist das flächengrößte Land Afrikas.",
+    "Ein großer Teil Algeriens ist von der Sahara bedeckt, der größten heißen Wüste der Welt."
+   ]
+  },
+  {
+   "id": "AND",
+   "type": "country",
+   "geoId": "AND",
+   "name": {
+    "de": "Andorra",
+    "en": "Andorra"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Andorra la Vella",
+      "en": "Andorra la Vella"
+     },
+     "alt": [
+      "Andorra"
+     ],
+     "lat": 42.5,
+     "lon": 1.5165
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 4,
+   "label": [
+    1.539,
+    42.548
+   ],
+   "facts": {
+    "population": 77142,
+    "populationYear": 2019
+   },
+   "iso2": "AD",
+   "trivia": [
+    "Andorra liegt hoch in den Pyrenäen zwischen Frankreich und Spanien.",
+    "Andorra la Vella liegt über 1000 Meter hoch und ist die höchstgelegene Hauptstadt Europas."
+   ]
+  },
+  {
+   "id": "AGO",
+   "type": "country",
+   "geoId": "AGO",
+   "name": {
+    "de": "Angola",
+    "en": "Angola"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Luanda",
+      "en": "Luanda"
+     },
+     "alt": [],
+     "lat": -8.8363,
+     "lon": 13.2325
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    17.984,
+    -12.183
+   ],
+   "facts": {
+    "population": 31825295,
+    "populationYear": 2019
+   },
+   "iso2": "AO",
+   "trivia": [
+    "Die Kalandula-Wasserfälle in Angola gehören zu den größten Wasserfällen Afrikas.",
+    "In Angola lebt die seltene Riesen-Rappenantilope mit langen, gebogenen Hörnern."
+   ]
+  },
+  {
+   "id": "ATG",
+   "type": "country",
+   "geoId": "ATG",
+   "name": {
+    "de": "Antigua und Barbuda",
+    "en": "Antigua and Barbuda"
+   },
+   "alt": [
+    "Antigua and Barbuda",
+    "Antigua and Barb."
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Saint John’s",
+      "en": "Saint John’s"
+     },
+     "alt": [
+      "St. John’s",
+      "St. Johns",
+      "Saint Johns"
+     ],
+     "lat": 17.1274,
+     "lon": -61.8468
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "mittelamerika"
+   ],
+   "difficulty": 5,
+   "label": [
+    -61.791,
+    17.352
+   ],
+   "facts": {
+    "population": 97118,
+    "populationYear": 2019
+   },
+   "iso2": "AG",
+   "trivia": [
+    "Man sagt, Antigua habe 365 Strände – für jeden Tag des Jahres einen!",
+    "Auf Barbuda lebt eine große Kolonie von Fregattvögeln, deren Männchen rote Kehlsäcke aufblasen."
+   ]
+  },
+  {
+   "id": "GNQ",
+   "type": "country",
+   "geoId": "GNQ",
+   "name": {
+    "de": "Äquatorialguinea",
+    "en": "Equatorial Guinea"
+   },
+   "alt": [
+    "Equatorial Guinea",
+    "Eq. Guinea"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Ciudad de la Paz",
+      "en": "Ciudad de la Paz"
+     },
+     "alt": [
+      "Oyala"
+     ],
+     "lat": 1.5917,
+     "lon": 10.8236
+    }
+   ],
+   "hints": {
+    "Malabo": "Malabo war bis Januar 2026 Hauptstadt – seitdem ist es Ciudad de la Paz."
+   },
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    8.99,
+    2.333
+   ],
+   "facts": {
+    "population": 1355986,
+    "populationYear": 2019
+   },
+   "iso2": "GQ",
+   "trivia": [
+    "Äquatorialguinea ist das einzige Land Afrikas, in dem Spanisch Amtssprache ist.",
+    "Auf der Insel Bioko in Äquatorialguinea leben seltene Affen wie der Drill."
+   ]
+  },
+  {
+   "id": "ARG",
+   "type": "country",
+   "geoId": "ARG",
+   "name": {
+    "de": "Argentinien",
+    "en": "Argentina"
+   },
+   "alt": [
+    "Argentina"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Buenos Aires",
+      "en": "Buenos Aires"
+     },
+     "alt": [],
+     "lat": -34.6006,
+     "lon": -58.3995
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "suedamerika"
+   ],
+   "difficulty": 1,
+   "label": [
+    -64.173,
+    -33.501
+   ],
+   "facts": {
+    "population": 44938712,
+    "populationYear": 2019
+   },
+   "iso2": "AR",
+   "trivia": [
+    "Der Aconcagua in Argentinien ist fast 7000 Meter hoch – der höchste Berg Amerikas.",
+    "In Patagonien schiebt sich der Perito-Moreno-Gletscher langsam in einen See."
+   ]
+  },
+  {
+   "id": "ARM",
+   "type": "country",
+   "geoId": "ARM",
+   "name": {
+    "de": "Armenien",
+    "en": "Armenia"
+   },
+   "alt": [
+    "Armenia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Eriwan",
+      "en": "Yerevan"
+     },
+     "alt": [
+      "Jerewan",
+      "Yerevan"
+     ],
+     "lat": 40.1792,
+     "lon": 44.4991
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa",
+    "asien"
+   ],
+   "difficulty": 4,
+   "label": [
+    44.801,
+    40.459
+   ],
+   "facts": {
+    "population": 2957731,
+    "populationYear": 2019
+   },
+   "iso2": "AM",
+   "trivia": [
+    "In einer Höhle in Armenien wurde ein über 5000 Jahre alter Lederschuh gefunden.",
+    "Armenien hat ein eigenes Alphabet, das vor über 1600 Jahren erfunden wurde."
+   ]
+  },
+  {
+   "id": "AZE",
+   "type": "country",
+   "geoId": "AZE",
+   "name": {
+    "de": "Aserbaidschan",
+    "en": "Azerbaijan"
+   },
+   "alt": [
+    "Azerbaijan"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Baku",
+      "en": "Baku"
+     },
+     "alt": [],
+     "lat": 40.3972,
+     "lon": 49.8603
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa",
+    "asien"
+   ],
+   "difficulty": 4,
+   "label": [
+    47.211,
+    40.402
+   ],
+   "facts": {
+    "population": 10023318,
+    "populationYear": 2019
+   },
+   "iso2": "AZ",
+   "trivia": [
+    "Am Berg Yanar Dag in Aserbaidschan strömt Gas aus dem Boden und brennt ständig.",
+    "In Aserbaidschan gibt es sehr viele Schlammvulkane, die blubbernden Schlamm ausspucken."
+   ]
+  },
+  {
+   "id": "ETH",
+   "type": "country",
+   "geoId": "ETH",
+   "name": {
+    "de": "Äthiopien",
+    "en": "Ethiopia"
+   },
+   "alt": [
+    "Ethiopia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Addis Abeba",
+      "en": "Addis Ababa"
+     },
+     "alt": [
+      "Addis Ababa"
+     ],
+     "lat": 9.0353,
+     "lon": 38.6981
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    39.089,
+    8.033
+   ],
+   "facts": {
+    "population": 112078730,
+    "populationYear": 2019
+   },
+   "iso2": "ET",
+   "trivia": [
+    "Äthiopien gilt als Heimat des Kaffees – dort wuchs er zuerst wild.",
+    "Im äthiopischen Kalender hat das Jahr 13 Monate!"
+   ]
+  },
+  {
+   "id": "AUS",
+   "type": "country",
+   "geoId": "AUS",
+   "name": {
+    "de": "Australien",
+    "en": "Australia"
+   },
+   "alt": [
+    "Australia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Canberra",
+      "en": "Canberra"
+     },
+     "alt": [],
+     "lat": -35.283,
+     "lon": 149.129
+    }
+   ],
+   "hints": {
+    "Sydney": "Sydney ist die größte Stadt – Hauptstadt ist Canberra.",
+    "Melbourne": "Melbourne war bis 1927 Regierungssitz – Hauptstadt ist Canberra."
+   },
+   "status": "un",
+   "regions": [
+    "ozeanien"
+   ],
+   "difficulty": 1,
+   "label": [
+    134.05,
+    -24.13
+   ],
+   "facts": {
+    "population": 25364307,
+    "populationYear": 2019
+   },
+   "iso2": "AU",
+   "trivia": [
+    "Koalas leben in freier Natur nur in Australien.",
+    "Vor Australien liegt das Große Barriereriff, das größte Korallenriff der Erde."
+   ]
+  },
+  {
+   "id": "BHS",
+   "type": "country",
+   "geoId": "BHS",
+   "name": {
+    "de": "Bahamas",
+    "en": "The Bahamas"
+   },
+   "alt": [
+    "The Bahamas"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Nassau",
+      "en": "Nassau"
+     },
+     "alt": [],
+     "lat": 25.0834,
+     "lon": -77.35
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "mittelamerika"
+   ],
+   "difficulty": 5,
+   "label": [
+    -77.147,
+    26.402
+   ],
+   "facts": {
+    "population": 389482,
+    "populationYear": 2019
+   },
+   "iso2": "BS",
+   "trivia": [
+    "Auf einer Insel der Bahamas leben Schweine, die im türkisblauen Meer schwimmen.",
+    "Die Bahamas bestehen aus rund 700 Inseln im Atlantik."
+   ]
+  },
+  {
+   "id": "BHR",
+   "type": "country",
+   "geoId": "BHR",
+   "name": {
+    "de": "Bahrain",
+    "en": "Bahrain"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Manama",
+      "en": "Manama"
+     },
+     "alt": [],
+     "lat": 26.2361,
+     "lon": 50.5831
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien",
+    "nahost"
+   ],
+   "difficulty": 3,
+   "label": [
+    50.555,
+    26.056
+   ],
+   "facts": {
+    "population": 1641172,
+    "populationYear": 2019
+   },
+   "iso2": "BH",
+   "trivia": [
+    "Bahrain ist ein Inselstaat und besteht aus vielen Inseln.",
+    "In der Wüste von Bahrain steht der „Baum des Lebens“, der seit rund 400 Jahren fast ohne Wasser lebt."
+   ]
+  },
+  {
+   "id": "BGD",
+   "type": "country",
+   "geoId": "BGD",
+   "name": {
+    "de": "Bangladesch",
+    "en": "Bangladesh"
+   },
+   "alt": [
+    "Bangladesh"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Dhaka",
+      "en": "Dhaka"
+     },
+     "alt": [],
+     "lat": 23.725,
+     "lon": 90.4066
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 3,
+   "label": [
+    89.685,
+    24.215
+   ],
+   "facts": {
+    "population": 163046161,
+    "populationYear": 2019
+   },
+   "iso2": "BD",
+   "trivia": [
+    "In den Mangrovenwäldern der Sundarbans in Bangladesch leben Königstiger, die gut schwimmen.",
+    "Der Strand von Cox’s Bazar ist einer der längsten Naturstrände der Welt."
+   ]
+  },
+  {
+   "id": "BRB",
+   "type": "country",
+   "geoId": "BRB",
+   "name": {
+    "de": "Barbados",
+    "en": "Barbados"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Bridgetown",
+      "en": "Bridgetown"
+     },
+     "alt": [],
+     "lat": 13.102,
+     "lon": -59.6165
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "mittelamerika"
+   ],
+   "difficulty": 5,
+   "label": [
+    -59.569,
+    13.164
+   ],
+   "facts": {
+    "population": 287025,
+    "populationYear": 2019
+   },
+   "iso2": "BB",
+   "trivia": [
+    "Barbados liegt weiter östlich als alle anderen Karibikinseln.",
+    "Auf Barbados fährt man mit einer kleinen Bahn durch die Tropfsteinhöhle Harrison’s Cave."
+   ]
+  },
+  {
+   "id": "BLR",
+   "type": "country",
+   "geoId": "BLR",
+   "name": {
+    "de": "Belarus",
+    "en": "Belarus"
+   },
+   "alt": [
+    "Weißrussland"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Minsk",
+      "en": "Minsk"
+     },
+     "alt": [],
+     "lat": 53.9019,
+     "lon": 27.5647
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 2,
+   "label": [
+    28.418,
+    53.822
+   ],
+   "facts": {
+    "population": 9466856,
+    "populationYear": 2019
+   },
+   "iso2": "BY",
+   "trivia": [
+    "Im Urwald von Białowieża in Belarus leben Wisente, die schwersten Landtiere Europas.",
+    "Belarus hat so viele Seen, dass man es auch „Land der blauen Seen“ nennt."
+   ]
+  },
+  {
+   "id": "BEL",
+   "type": "country",
+   "geoId": "BEL",
+   "name": {
+    "de": "Belgien",
+    "en": "Belgium"
+   },
+   "alt": [
+    "Belgium"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Brüssel",
+      "en": "Brussels"
+     },
+     "alt": [
+      "Brussels"
+     ],
+     "lat": 50.8353,
+     "lon": 4.3314
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 1,
+   "label": [
+    4.8,
+    50.785
+   ],
+   "facts": {
+    "population": 11484055,
+    "populationYear": 2019
+   },
+   "iso2": "BE",
+   "trivia": [
+    "Belgien ist berühmt für Pommes, Waffeln und Schokolade.",
+    "In Brüssel steht das Manneken Pis, eine kleine Brunnenfigur, die oft verkleidet wird."
+   ]
+  },
+  {
+   "id": "BLZ",
+   "type": "country",
+   "geoId": "BLZ",
+   "name": {
+    "de": "Belize",
+    "en": "Belize"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Belmopan",
+      "en": "Belmopan"
+     },
+     "alt": [],
+     "lat": 17.252,
+     "lon": -88.7671
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "mittelamerika"
+   ],
+   "difficulty": 5,
+   "label": [
+    -88.713,
+    17.202
+   ],
+   "facts": {
+    "population": 390353,
+    "populationYear": 2019
+   },
+   "iso2": "BZ",
+   "trivia": [
+    "Vor Belize liegt das Great Blue Hole, ein riesiges rundes Loch im Meer.",
+    "In Belize gibt es ein Schutzgebiet, das extra für Jaguare eingerichtet wurde."
+   ]
+  },
+  {
+   "id": "BEN",
+   "type": "country",
+   "geoId": "BEN",
+   "name": {
+    "de": "Benin",
+    "en": "Benin"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Porto-Novo",
+      "en": "Porto-Novo"
+     },
+     "alt": [],
+     "lat": 6.4833,
+     "lon": 2.6167
+    }
+   ],
+   "hints": {
+    "Cotonou": "Cotonou ist Regierungssitz – offizielle Hauptstadt ist Porto-Novo."
+   },
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 4,
+   "label": [
+    2.352,
+    10.325
+   ],
+   "facts": {
+    "population": 11801151,
+    "populationYear": 2019
+   },
+   "iso2": "BJ",
+   "trivia": [
+    "In Benin steht das Dorf Ganvié auf Stelzen mitten in einem See.",
+    "Im Pendjari-Nationalpark in Benin leben Elefanten, Löwen und Flusspferde."
+   ]
+  },
+  {
+   "id": "BTN",
+   "type": "country",
+   "geoId": "BTN",
+   "name": {
+    "de": "Bhutan",
+    "en": "Bhutan"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Thimphu",
+      "en": "Thimphu"
+     },
+     "alt": [],
+     "lat": 27.473,
+     "lon": 89.639
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 5,
+   "label": [
+    90.04,
+    27.537
+   ],
+   "facts": {
+    "population": 763092,
+    "populationYear": 2019
+   },
+   "iso2": "BT",
+   "trivia": [
+    "In Bhutan ist der Takin, ein Tier zwischen Ziege und Rind, das Nationaltier.",
+    "Das Kloster Tigernest in Bhutan klebt hoch oben an einer steilen Felswand."
+   ]
+  },
+  {
+   "id": "BOL",
+   "type": "country",
+   "geoId": "BOL",
+   "name": {
+    "de": "Bolivien",
+    "en": "Bolivia"
+   },
+   "alt": [
+    "Bolivia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Sucre",
+      "en": "Sucre"
+     },
+     "alt": [],
+     "lat": -19.0333,
+     "lon": -65.2627,
+     "role": "konstitutionelle Hauptstadt"
+    },
+    {
+     "name": {
+      "de": "La Paz",
+      "en": "La Paz"
+     },
+     "alt": [],
+     "lat": -16.4897,
+     "lon": -68.1193,
+     "role": "Regierungssitz"
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "suedamerika"
+   ],
+   "difficulty": 3,
+   "label": [
+    -64.593,
+    -16.666
+   ],
+   "facts": {
+    "population": 11513100,
+    "populationYear": 2019
+   },
+   "iso2": "BO",
+   "trivia": [
+    "In Bolivien liegt der Salar de Uyuni, die größte Salzfläche der Welt.",
+    "Der Titicacasee an der Grenze zu Peru liegt über 3800 Meter hoch."
+   ]
+  },
+  {
+   "id": "BIH",
+   "type": "country",
+   "geoId": "BIH",
+   "name": {
+    "de": "Bosnien und Herzegowina",
+    "en": "Bosnia and Herzegovina"
+   },
+   "alt": [
+    "Bosnien-Herzegowina",
+    "Bosnien",
+    "Bosnia and Herzegovina",
+    "Bosnia and Herz."
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Sarajevo",
+      "en": "Sarajevo"
+     },
+     "alt": [],
+     "lat": 43.85,
+     "lon": 18.383
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 4,
+   "label": [
+    18.068,
+    44.091
+   ],
+   "facts": {
+    "population": 3301000,
+    "populationYear": 2019
+   },
+   "iso2": "BA",
+   "trivia": [
+    "In Mostar springen mutige Taucher von einer alten Steinbrücke in den Fluss Neretva.",
+    "Bosnien und Herzegowina hat nur einen ganz kurzen Küstenstreifen am Meer, bei Neum."
+   ]
+  },
+  {
+   "id": "BWA",
+   "type": "country",
+   "geoId": "BWA",
+   "name": {
+    "de": "Botswana",
+    "en": "Botswana"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Gaborone",
+      "en": "Gaborone"
+     },
+     "alt": [],
+     "lat": -24.6463,
+     "lon": 25.9119
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    24.179,
+    -22.103
+   ],
+   "facts": {
+    "population": 2303697,
+    "populationYear": 2019
+   },
+   "iso2": "BW",
+   "trivia": [
+    "Das Okavango-Delta in Botswana ist ein riesiges Feuchtgebiet mitten in einer trockenen Gegend.",
+    "Die Kalahari-Wüste bedeckt einen großen Teil Botswanas."
+   ]
+  },
+  {
+   "id": "BRA",
+   "type": "country",
+   "geoId": "BRA",
+   "name": {
+    "de": "Brasilien",
+    "en": "Brazil"
+   },
+   "alt": [
+    "Brazil"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Brasília",
+      "en": "Brasília"
+     },
+     "alt": [
+      "Brasilia"
+     ],
+     "lat": -15.7814,
+     "lon": -47.918
+    }
+   ],
+   "hints": {
+    "Rio de Janeiro": "Rio war bis 1960 Hauptstadt – seitdem Brasília.",
+    "São Paulo": "São Paulo ist die größte Stadt – Hauptstadt ist Brasília."
+   },
+   "status": "un",
+   "regions": [
+    "suedamerika"
+   ],
+   "difficulty": 1,
+   "label": [
+    -49.559,
+    -12.099
+   ],
+   "facts": {
+    "population": 211049527,
+    "populationYear": 2019
+   },
+   "iso2": "BR",
+   "trivia": [
+    "Der größte Teil des Amazonas-Regenwaldes liegt in Brasilien.",
+    "Brasilien ist das einzige Land Südamerikas, in dem Portugiesisch Amtssprache ist."
+   ]
+  },
+  {
+   "id": "BRN",
+   "type": "country",
+   "geoId": "BRN",
+   "name": {
+    "de": "Brunei",
+    "en": "Brunei"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Bandar Seri Begawan",
+      "en": "Bandar Seri Begawan"
+     },
+     "alt": [],
+     "lat": 4.8833,
+     "lon": 114.9333
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 5,
+   "label": [
+    114.552,
+    4.448
+   ],
+   "facts": {
+    "population": 433285,
+    "populationYear": 2019
+   },
+   "iso2": "BN",
+   "trivia": [
+    "In Brunei leben Nasenaffen mit langen, lustigen Nasen in den Mangrovenwäldern.",
+    "In Bandar Seri Begawan gibt es Kampong Ayer, ein ganzes Dorf auf Stelzen im Wasser."
+   ]
+  },
+  {
+   "id": "BGR",
+   "type": "country",
+   "geoId": "BGR",
+   "name": {
+    "de": "Bulgarien",
+    "en": "Bulgaria"
+   },
+   "alt": [
+    "Bulgaria"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Sofia",
+      "en": "Sofia"
+     },
+     "alt": [],
+     "lat": 42.6853,
+     "lon": 23.3147
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 2,
+   "label": [
+    25.157,
+    42.509
+   ],
+   "facts": {
+    "population": 6975761,
+    "populationYear": 2019
+   },
+   "iso2": "BG",
+   "trivia": [
+    "Im bulgarischen Rosental blühen riesige Rosenfelder, aus denen Rosenöl gemacht wird.",
+    "In Bulgarien bedeutet Kopfnicken oft „nein“ und Kopfschütteln „ja“."
+   ]
+  },
+  {
+   "id": "BFA",
+   "type": "country",
+   "geoId": "BFA",
+   "name": {
+    "de": "Burkina Faso",
+    "en": "Burkina Faso"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Ouagadougou",
+      "en": "Ouagadougou"
+     },
+     "alt": [],
+     "lat": 12.3723,
+     "lon": -1.5267
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    -1.364,
+    12.673
+   ],
+   "facts": {
+    "population": 20321378,
+    "populationYear": 2019
+   },
+   "iso2": "BF",
+   "trivia": [
+    "Der Name Burkina Faso bedeutet „Land der aufrichtigen Menschen“.",
+    "In Ouagadougou findet das FESPACO statt, eines der größten Filmfestivals Afrikas."
+   ]
+  },
+  {
+   "id": "BDI",
+   "type": "country",
+   "geoId": "BDI",
+   "name": {
+    "de": "Burundi",
+    "en": "Burundi"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Gitega",
+      "en": "Gitega"
+     },
+     "alt": [],
+     "lat": -3.4271,
+     "lon": 29.9246
+    }
+   ],
+   "hints": {
+    "Bujumbura": "Bujumbura war bis 2019 Hauptstadt und ist Wirtschaftszentrum – politische Hauptstadt ist Gitega."
+   },
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 4,
+   "label": [
+    29.917,
+    -3.333
+   ],
+   "facts": {
+    "population": 11530580,
+    "populationYear": 2019
+   },
+   "iso2": "BI",
+   "trivia": [
+    "Burundi liegt am Tanganjikasee, einem der tiefsten Seen der Welt.",
+    "In Burundi sind große Trommelgruppen berühmt, die beim Spielen tanzen und springen."
+   ]
+  },
+  {
+   "id": "CPV",
+   "type": "country",
+   "geoId": "CPV",
+   "name": {
+    "de": "Cabo Verde",
+    "en": "Cape Verde"
+   },
+   "alt": [
+    "Kap Verde",
+    "Cape Verde"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Praia",
+      "en": "Praia"
+     },
+     "alt": [],
+     "lat": 14.9167,
+     "lon": -23.5167
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 5,
+   "label": [
+    -23.639,
+    15.075
+   ],
+   "facts": {
+    "population": 549935,
+    "populationYear": 2019
+   },
+   "iso2": "CV",
+   "trivia": [
+    "Cabo Verde besteht aus zehn Inseln mitten im Atlantik.",
+    "Auf der Insel Fogo in Cabo Verde steht ein aktiver Vulkan."
+   ]
+  },
+  {
+   "id": "CHL",
+   "type": "country",
+   "geoId": "CHL",
+   "name": {
+    "de": "Chile",
+    "en": "Chile"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Santiago de Chile",
+      "en": "Santiago"
+     },
+     "alt": [
+      "Santiago"
+     ],
+     "lat": -33.4489,
+     "lon": -70.6693
+    }
+   ],
+   "hints": {
+    "Valparaíso": "In Valparaíso tagt das Parlament – Hauptstadt ist Santiago de Chile."
+   },
+   "status": "un",
+   "regions": [
+    "suedamerika"
+   ],
+   "difficulty": 2,
+   "label": [
+    -72.319,
+    -38.152
+   ],
+   "facts": {
+    "population": 18952038,
+    "populationYear": 2019
+   },
+   "iso2": "CL",
+   "trivia": [
+    "Chile ist über 4000 Kilometer lang, aber meist weniger als 200 Kilometer breit.",
+    "Zu Chile gehört die Osterinsel mit ihren riesigen Steinfiguren, den Moai."
+   ]
+  },
+  {
+   "id": "CHN",
+   "type": "country",
+   "geoId": "CHN",
+   "name": {
+    "de": "China",
+    "en": "People's Republic of China"
+   },
+   "alt": [
+    "Volksrepublik China",
+    "People's Republic of China"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Peking",
+      "en": "Beijing"
+     },
+     "alt": [
+      "Beijing"
+     ],
+     "lat": 39.9042,
+     "lon": 116.4074
+    }
+   ],
+   "hints": {
+    "Shanghai": "Shanghai ist die größte Stadt – Hauptstadt ist Peking."
+   },
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 1,
+   "label": [
+    106.337,
+    32.498
+   ],
+   "facts": {
+    "population": 1397715000,
+    "populationYear": 2019
+   },
+   "iso2": "CN",
+   "trivia": [
+    "Große Pandas leben in freier Natur nur in den Bergwäldern Chinas.",
+    "Die Chinesische Mauer ist mit allen ihren Abschnitten viele Tausend Kilometer lang."
+   ]
+  },
+  {
+   "id": "CRI",
+   "type": "country",
+   "geoId": "CRI",
+   "name": {
+    "de": "Costa Rica",
+    "en": "Costa Rica"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "San José",
+      "en": "San José"
+     },
+     "alt": [
+      "San Jose"
+     ],
+     "lat": 9.937,
+     "lon": -84.086
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "mittelamerika"
+   ],
+   "difficulty": 4,
+   "label": [
+    -84.078,
+    10.065
+   ],
+   "facts": {
+    "population": 5047561,
+    "populationYear": 2019
+   },
+   "iso2": "CR",
+   "trivia": [
+    "In den Regenwäldern Costa Ricas hängen Faultiere kopfüber in den Bäumen.",
+    "Costa Rica bedeutet auf Spanisch „reiche Küste“."
+   ]
+  },
+  {
+   "id": "CIV",
+   "type": "country",
+   "geoId": "CIV",
+   "name": {
+    "de": "Côte d’Ivoire",
+    "en": "Ivory Coast"
+   },
+   "alt": [
+    "Elfenbeinküste",
+    "Cote d Ivoire",
+    "Ivory Coast",
+    "Côte d'Ivoire"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Yamoussoukro",
+      "en": "Yamoussoukro"
+     },
+     "alt": [],
+     "lat": 6.8183,
+     "lon": -5.2755
+    }
+   ],
+   "hints": {
+    "Abidjan": "Abidjan ist Regierungssitz und größte Stadt – offizielle Hauptstadt ist Yamoussoukro."
+   },
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    -5.569,
+    7.491
+   ],
+   "facts": {
+    "population": 25716544,
+    "populationYear": 2019
+   },
+   "iso2": "CI",
+   "trivia": [
+    "Côte d’Ivoire ist Französisch und bedeutet „Elfenbeinküste“.",
+    "Aus Côte d’Ivoire kommt sehr viel Kakao, aus dem unsere Schokolade gemacht wird."
+   ]
+  },
+  {
+   "id": "DNK",
+   "type": "country",
+   "geoId": "DNK",
+   "name": {
+    "de": "Dänemark",
+    "en": "Denmark"
+   },
+   "alt": [
+    "Denmark"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Kopenhagen",
+      "en": "Copenhagen"
+     },
+     "alt": [
+      "København",
+      "Copenhagen"
+     ],
+     "lat": 55.6761,
+     "lon": 12.5683
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa",
+    "arktis"
+   ],
+   "difficulty": 1,
+   "label": [
+    9.018,
+    55.967
+   ],
+   "facts": {
+    "population": 5818553,
+    "populationYear": 2019
+   },
+   "iso2": "DK",
+   "trivia": [
+    "Die LEGO-Steine wurden in Dänemark erfunden.",
+    "Im Hafen von Kopenhagen sitzt die berühmte Statue der Kleinen Meerjungfrau."
+   ]
+  },
+  {
+   "id": "COD",
+   "type": "country",
+   "geoId": "COD",
+   "name": {
+    "de": "Demokratische Republik Kongo",
+    "en": "Democratic Republic of the Congo"
+   },
+   "alt": [
+    "DR Kongo",
+    "Kongo-Kinshasa",
+    "Democratic Republic of the Congo"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Kinshasa",
+      "en": "Kinshasa"
+     },
+     "alt": [],
+     "lat": -4.3278,
+     "lon": 15.313
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    23.459,
+    -1.858
+   ],
+   "facts": {
+    "population": 86790567,
+    "populationYear": 2019
+   },
+   "iso2": "CD",
+   "trivia": [
+    "Der Kongo ist der tiefste Fluss der Welt – an manchen Stellen über 200 Meter tief.",
+    "Bonobos und Okapis leben in freier Natur nur in der Demokratischen Republik Kongo."
+   ]
+  },
+  {
+   "id": "DEU",
+   "type": "country",
+   "geoId": "DEU",
+   "name": {
+    "de": "Deutschland",
+    "en": "Germany"
+   },
+   "alt": [
+    "Germany"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Berlin",
+      "en": "Berlin"
+     },
+     "alt": [],
+     "lat": 52.5238,
+     "lon": 13.3996
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 1,
+   "label": [
+    9.678,
+    50.962
+   ],
+   "facts": {
+    "population": 83132799,
+    "populationYear": 2019
+   },
+   "iso2": "DE",
+   "trivia": [
+    "Der Gummibär wurde in Deutschland erfunden.",
+    "Die Zugspitze ist mit 2962 Metern der höchste Berg Deutschlands."
+   ]
+  },
+  {
+   "id": "DMA",
+   "type": "country",
+   "geoId": "DMA",
+   "name": {
+    "de": "Dominica",
+    "en": "Dominica"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Roseau",
+      "en": "Roseau"
+     },
+     "alt": [],
+     "lat": 15.301,
+     "lon": -61.387
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "mittelamerika"
+   ],
+   "difficulty": 5,
+   "label": [
+    -61.345,
+    15.459
+   ],
+   "facts": {
+    "population": 71808,
+    "populationYear": 2019
+   },
+   "iso2": "DM",
+   "trivia": [
+    "Auf Dominica gibt es den Boiling Lake, einen See, dessen Wasser brodelt.",
+    "Man sagt, Dominica habe 365 Flüsse – einen für jeden Tag des Jahres."
+   ]
+  },
+  {
+   "id": "DOM",
+   "type": "country",
+   "geoId": "DOM",
+   "name": {
+    "de": "Dominikanische Republik",
+    "en": "Dominican Republic"
+   },
+   "alt": [
+    "Dominican Republic",
+    "Dominican Rep."
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Santo Domingo",
+      "en": "Santo Domingo"
+     },
+     "alt": [],
+     "lat": 18.472,
+     "lon": -69.902
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "mittelamerika"
+   ],
+   "difficulty": 4,
+   "label": [
+    -70.654,
+    19.104
+   ],
+   "facts": {
+    "population": 10738958,
+    "populationYear": 2019
+   },
+   "iso2": "DO",
+   "trivia": [
+    "Der Pico Duarte in der Dominikanischen Republik ist der höchste Berg der Karibik.",
+    "Im Winter kommen Buckelwale in die Bucht von Samaná, um ihre Jungen zu bekommen."
+   ]
+  },
+  {
+   "id": "DJI",
+   "type": "country",
+   "geoId": "DJI",
+   "name": {
+    "de": "Dschibuti",
+    "en": "Djibouti"
+   },
+   "alt": [
+    "Djibouti"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Dschibuti",
+      "en": "Djibouti"
+     },
+     "alt": [
+      "Djibouti"
+     ],
+     "lat": 11.595,
+     "lon": 43.148
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 5,
+   "label": [
+    42.499,
+    11.976
+   ],
+   "facts": {
+    "population": 973560,
+    "populationYear": 2019
+   },
+   "iso2": "DJ",
+   "trivia": [
+    "Der Assalsee in Dschibuti liegt etwa 155 Meter unter dem Meer – der tiefste Punkt Afrikas.",
+    "In den Gewässern vor Dschibuti kann man Walhaie sehen, die größten Fische der Welt."
+   ]
+  },
+  {
+   "id": "ECU",
+   "type": "country",
+   "geoId": "ECU",
+   "name": {
+    "de": "Ecuador",
+    "en": "Ecuador"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Quito",
+      "en": "Quito"
+     },
+     "alt": [],
+     "lat": -0.213,
+     "lon": -78.502
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "suedamerika"
+   ],
+   "difficulty": 3,
+   "label": [
+    -78.188,
+    -1.259
+   ],
+   "facts": {
+    "population": 17373662,
+    "populationYear": 2019
+   },
+   "iso2": "EC",
+   "trivia": [
+    "Zu Ecuador gehören die Galápagos-Inseln mit ihren Riesenschildkröten.",
+    "Ecuador ist nach dem Äquator benannt, der mitten durch das Land verläuft."
+   ]
+  },
+  {
+   "id": "SLV",
+   "type": "country",
+   "geoId": "SLV",
+   "name": {
+    "de": "El Salvador",
+    "en": "El Salvador"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "San Salvador",
+      "en": "San Salvador"
+     },
+     "alt": [],
+     "lat": 13.7119,
+     "lon": -89.205
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "mittelamerika"
+   ],
+   "difficulty": 4,
+   "label": [
+    -88.89,
+    13.685
+   ],
+   "facts": {
+    "population": 6453553,
+    "populationYear": 2019
+   },
+   "iso2": "SV",
+   "trivia": [
+    "El Salvador ist das kleinste Land Mittelamerikas.",
+    "Pupusas, gefüllte Maisfladen, sind ein Lieblingsessen in El Salvador."
+   ]
+  },
+  {
+   "id": "ERI",
+   "type": "country",
+   "geoId": "ERI",
+   "name": {
+    "de": "Eritrea",
+    "en": "Eritrea"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Asmara",
+      "en": "Asmara"
+     },
+     "alt": [],
+     "lat": 15.3333,
+     "lon": 38.9333
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    38.286,
+    15.787
+   ],
+   "facts": {
+    "population": 6081196,
+    "populationYear": 2020
+   },
+   "iso2": "ER",
+   "trivia": [
+    "In Asmara stehen viele Häuser im Stil der 1930er-Jahre, die zum Welterbe gehören.",
+    "Vor Eritreas Küste im Roten Meer liegen die vielen Dahlak-Inseln mit bunten Riffen."
+   ]
+  },
+  {
+   "id": "EST",
+   "type": "country",
+   "geoId": "EST",
+   "name": {
+    "de": "Estland",
+    "en": "Estonia"
+   },
+   "alt": [
+    "Estonia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Tallinn",
+      "en": "Tallinn"
+     },
+     "alt": [],
+     "lat": 59.4339,
+     "lon": 24.728
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 2,
+   "label": [
+    25.867,
+    58.725
+   ],
+   "facts": {
+    "population": 1326590,
+    "populationYear": 2019
+   },
+   "iso2": "EE",
+   "trivia": [
+    "Estland hat über 2000 Inseln in der Ostsee.",
+    "Ungefähr die Hälfte von Estland ist mit Wald bedeckt."
+   ]
+  },
+  {
+   "id": "SWZ",
+   "type": "country",
+   "geoId": "SWZ",
+   "name": {
+    "de": "Eswatini",
+    "en": "Eswatini"
+   },
+   "alt": [
+    "Swasiland",
+    "eSwatini"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Mbabane",
+      "en": "Mbabane"
+     },
+     "alt": [],
+     "lat": -26.3054,
+     "lon": 31.1367,
+     "role": "Verwaltung"
+    },
+    {
+     "name": {
+      "de": "Lobamba",
+      "en": "Lobamba"
+     },
+     "alt": [],
+     "lat": -26.4667,
+     "lon": 31.2,
+     "role": "königlich und Parlament"
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    31.467,
+    -26.534
+   ],
+   "facts": {
+    "population": 1148130,
+    "populationYear": 2019
+   },
+   "iso2": "SZ",
+   "trivia": [
+    "Eswatini ist eines der kleinsten Länder Afrikas.",
+    "Beim Umhlanga-Fest in Eswatini tanzen Tausende Mädchen mit langen Schilfrohren."
+   ]
+  },
+  {
+   "id": "FJI",
+   "type": "country",
+   "geoId": "FJI",
+   "name": {
+    "de": "Fidschi",
+    "en": "Fiji"
+   },
+   "alt": [
+    "Fiji"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Suva",
+      "en": "Suva"
+     },
+     "alt": [],
+     "lat": -18.133,
+     "lon": 178.4417
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "ozeanien"
+   ],
+   "difficulty": 5,
+   "label": [
+    177.975,
+    -17.826
+   ],
+   "facts": {
+    "population": 889953,
+    "populationYear": 2019
+   },
+   "iso2": "FJ",
+   "trivia": [
+    "Fidschi besteht aus über 300 Inseln im Pazifik.",
+    "In Fidschi begrüßt man sich mit einem fröhlichen „Bula!“."
+   ]
+  },
+  {
+   "id": "FIN",
+   "type": "country",
+   "geoId": "FIN",
+   "name": {
+    "de": "Finnland",
+    "en": "Finland"
+   },
+   "alt": [
+    "Finland"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Helsinki",
+      "en": "Helsinki"
+     },
+     "alt": [],
+     "lat": 60.1775,
+     "lon": 24.9322
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa",
+    "arktis"
+   ],
+   "difficulty": 1,
+   "label": [
+    27.276,
+    63.252
+   ],
+   "facts": {
+    "population": 5520314,
+    "populationYear": 2019
+   },
+   "iso2": "FI",
+   "trivia": [
+    "Finnland heißt „Land der tausend Seen“ – dabei hat es sogar viel mehr als tausend.",
+    "„Sauna“ ist ein finnisches Wort, und in Finnland gibt es sehr viele Saunas."
+   ]
+  },
+  {
+   "id": "FRA",
+   "type": "country",
+   "geoId": "FRA",
+   "name": {
+    "de": "Frankreich",
+    "en": "France"
+   },
+   "alt": [
+    "France"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Paris",
+      "en": "Paris"
+     },
+     "alt": [],
+     "lat": 48.8686,
+     "lon": 2.3314
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 1,
+   "label": [
+    2.552,
+    46.696
+   ],
+   "facts": {
+    "population": 67059887,
+    "populationYear": 2019
+   },
+   "iso2": "FR",
+   "trivia": [
+    "Der Eiffelturm in Paris war bei seiner Eröffnung 1889 das höchste Bauwerk der Welt.",
+    "In Frankreich gibt es Hunderte verschiedene Käsesorten."
+   ]
+  },
+  {
+   "id": "GAB",
+   "type": "country",
+   "geoId": "GAB",
+   "name": {
+    "de": "Gabun",
+    "en": "Gabon"
+   },
+   "alt": [
+    "Gabon"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Libreville",
+      "en": "Libreville"
+     },
+     "alt": [],
+     "lat": 0.3854,
+     "lon": 9.458
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    11.836,
+    -0.438
+   ],
+   "facts": {
+    "population": 2172579,
+    "populationYear": 2019
+   },
+   "iso2": "GA",
+   "trivia": [
+    "In Gabun kann man manchmal Flusspferde sehen, die am Strand im Meer baden.",
+    "Der größte Teil von Gabun ist mit dichtem Regenwald bedeckt."
+   ]
+  },
+  {
+   "id": "GMB",
+   "type": "country",
+   "geoId": "GMB",
+   "name": {
+    "de": "Gambia",
+    "en": "The Gambia"
+   },
+   "alt": [
+    "The Gambia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Banjul",
+      "en": "Banjul"
+     },
+     "alt": [],
+     "lat": 13.4539,
+     "lon": -16.5917
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 4,
+   "label": [
+    -14.998,
+    13.642
+   ],
+   "facts": {
+    "population": 2347706,
+    "populationYear": 2019
+   },
+   "iso2": "GM",
+   "trivia": [
+    "Gambia ist das kleinste Land auf dem afrikanischen Festland.",
+    "Gambia liegt als schmaler Streifen am Fluss Gambia und ist fast ganz von Senegal umgeben."
+   ]
+  },
+  {
+   "id": "GEO",
+   "type": "country",
+   "geoId": "GEO",
+   "name": {
+    "de": "Georgien",
+    "en": "Georgia"
+   },
+   "alt": [
+    "Georgia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Tiflis",
+      "en": "Tbilisi"
+     },
+     "alt": [
+      "Tbilissi",
+      "Tbilisi"
+     ],
+     "lat": 41.7151,
+     "lon": 44.8271
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa",
+    "asien"
+   ],
+   "difficulty": 4,
+   "label": [
+    43.736,
+    41.87
+   ],
+   "facts": {
+    "population": 3720382,
+    "populationYear": 2019
+   },
+   "iso2": "GE",
+   "trivia": [
+    "Georgien hat ein eigenes Alphabet mit runden, geschwungenen Buchstaben.",
+    "Chatschapuri, ein Käsebrot in Bootsform mit Ei, ist ein Lieblingsessen in Georgien."
+   ]
+  },
+  {
+   "id": "GHA",
+   "type": "country",
+   "geoId": "GHA",
+   "name": {
+    "de": "Ghana",
+    "en": "Ghana"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Accra",
+      "en": "Accra"
+     },
+     "alt": [],
+     "lat": 5.552,
+     "lon": -0.2187
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    -1.037,
+    7.718
+   ],
+   "facts": {
+    "population": 30417856,
+    "populationYear": 2019
+   },
+   "iso2": "GH",
+   "trivia": [
+    "Der Volta-Stausee in Ghana ist der flächengrößte künstliche See der Welt.",
+    "Bunte Kente-Stoffe aus Ghana werden aus vielen schmalen Streifen gewebt."
+   ]
+  },
+  {
+   "id": "GRD",
+   "type": "country",
+   "geoId": "GRD",
+   "name": {
+    "de": "Grenada",
+    "en": "Grenada"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "St. George’s",
+      "en": "St. George’s"
+     },
+     "alt": [
+      "Saint George’s",
+      "St. Georges"
+     ],
+     "lat": 12.0561,
+     "lon": -61.7488
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "mittelamerika"
+   ],
+   "difficulty": 5,
+   "label": [
+    -61.68,
+    12.113
+   ],
+   "facts": {
+    "population": 112003,
+    "populationYear": 2019
+   },
+   "iso2": "GD",
+   "trivia": [
+    "Grenada heißt „Gewürzinsel“, weil dort viel Muskatnuss wächst.",
+    "Vor Grenada gibt es einen Unterwasserpark mit Skulpturen auf dem Meeresgrund."
+   ]
+  },
+  {
+   "id": "GRC",
+   "type": "country",
+   "geoId": "GRC",
+   "name": {
+    "de": "Griechenland",
+    "en": "Greece"
+   },
+   "alt": [
+    "Greece"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Athen",
+      "en": "Athens"
+     },
+     "alt": [
+      "Athens"
+     ],
+     "lat": 37.9853,
+     "lon": 23.7314
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 1,
+   "label": [
+    21.726,
+    39.493
+   ],
+   "facts": {
+    "population": 10716322,
+    "populationYear": 2019
+   },
+   "iso2": "GR",
+   "trivia": [
+    "Die ersten Olympischen Spiele fanden vor rund 2800 Jahren im antiken Griechenland statt.",
+    "Auf der Akropolis in Athen stehen Tempel, die fast 2500 Jahre alt sind."
+   ]
+  },
+  {
+   "id": "GTM",
+   "type": "country",
+   "geoId": "GTM",
+   "name": {
+    "de": "Guatemala",
+    "en": "Guatemala"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Guatemala-Stadt",
+      "en": "Guatemala City"
+     },
+     "alt": [
+      "Guatemala",
+      "Guatemala City"
+     ],
+     "lat": 14.6349,
+     "lon": -90.5069
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "mittelamerika"
+   ],
+   "difficulty": 3,
+   "label": [
+    -90.497,
+    14.982
+   ],
+   "facts": {
+    "population": 16604026,
+    "populationYear": 2019
+   },
+   "iso2": "GT",
+   "trivia": [
+    "In Guatemala ragen die Pyramiden der Maya-Stadt Tikal aus dem Regenwald.",
+    "Der Quetzal, ein Vogel mit langen grünen Schwanzfedern, gab Guatemalas Geld seinen Namen."
+   ]
+  },
+  {
+   "id": "GIN",
+   "type": "country",
+   "geoId": "GIN",
+   "name": {
+    "de": "Guinea",
+    "en": "Guinea"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Conakry",
+      "en": "Conakry"
+     },
+     "alt": [],
+     "lat": 9.5335,
+     "lon": -13.6822
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    -10.016,
+    10.619
+   ],
+   "facts": {
+    "population": 12771246,
+    "populationYear": 2019
+   },
+   "iso2": "GN",
+   "trivia": [
+    "In Guinea entspringt der große Fluss Niger – das Land heißt „Wasserturm Westafrikas“.",
+    "In den Wäldern Guineas knacken Schimpansen Nüsse mit Steinen als Werkzeug."
+   ]
+  },
+  {
+   "id": "GNB",
+   "type": "country",
+   "geoId": "GNB",
+   "name": {
+    "de": "Guinea-Bissau",
+    "en": "Guinea-Bissau"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Bissau",
+      "en": "Bissau"
+     },
+     "alt": [],
+     "lat": 11.865,
+     "lon": -15.5984
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 4,
+   "label": [
+    -14.524,
+    12.164
+   ],
+   "facts": {
+    "population": 1920922,
+    "populationYear": 2019
+   },
+   "iso2": "GW",
+   "trivia": [
+    "Auf den Bijagós-Inseln von Guinea-Bissau schwimmen Flusspferde im Salzwasser des Meeres.",
+    "In Guinea-Bissau wachsen viele Cashew-Bäume, deren Nüsse in die ganze Welt gehen."
+   ]
+  },
+  {
+   "id": "GUY",
+   "type": "country",
+   "geoId": "GUY",
+   "name": {
+    "de": "Guyana",
+    "en": "Guyana"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Georgetown",
+      "en": "Georgetown"
+     },
+     "alt": [],
+     "lat": 6.802,
+     "lon": -58.167
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "suedamerika"
+   ],
+   "difficulty": 5,
+   "label": [
+    -58.943,
+    5.124
+   ],
+   "facts": {
+    "population": 782766,
+    "populationYear": 2019
+   },
+   "iso2": "GY",
+   "trivia": [
+    "Am Kaieteur-Wasserfall in Guyana stürzt das Wasser über 200 Meter tief in einem Sprung.",
+    "In den Flüssen Guyanas lebt der Riesenotter, der bis zu 1,7 Meter lang wird."
+   ]
+  },
+  {
+   "id": "HTI",
+   "type": "country",
+   "geoId": "HTI",
+   "name": {
+    "de": "Haiti",
+    "en": "Haiti"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Port-au-Prince",
+      "en": "Port-au-Prince"
+     },
+     "alt": [],
+     "lat": 18.543,
+     "lon": -72.338
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "mittelamerika"
+   ],
+   "difficulty": 4,
+   "label": [
+    -72.224,
+    19.264
+   ],
+   "facts": {
+    "population": 11263077,
+    "populationYear": 2019
+   },
+   "iso2": "HT",
+   "trivia": [
+    "Die Zitadelle La Ferrière in Haiti ist eine riesige Festung auf einem Berggipfel.",
+    "Haiti teilt sich die Insel Hispaniola mit der Dominikanischen Republik."
+   ]
+  },
+  {
+   "id": "HND",
+   "type": "country",
+   "geoId": "HND",
+   "name": {
+    "de": "Honduras",
+    "en": "Honduras"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Tegucigalpa",
+      "en": "Tegucigalpa"
+     },
+     "alt": [],
+     "lat": 14.104,
+     "lon": -87.2195
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "mittelamerika"
+   ],
+   "difficulty": 4,
+   "label": [
+    -86.888,
+    14.795
+   ],
+   "facts": {
+    "population": 9746117,
+    "populationYear": 2019
+   },
+   "iso2": "HN",
+   "trivia": [
+    "Die Maya-Stadt Copán in Honduras ist berühmt für ihre kunstvoll verzierten Steinsäulen.",
+    "Vor den Bay Islands von Honduras kann man mit Walhaien schnorcheln."
+   ]
+  },
+  {
+   "id": "IND",
+   "type": "country",
+   "geoId": "IND",
+   "name": {
+    "de": "Indien",
+    "en": "India"
+   },
+   "alt": [
+    "India"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Neu-Delhi",
+      "en": "New Delhi"
+     },
+     "alt": [
+      "New Delhi"
+     ],
+     "lat": 28.6139,
+     "lon": 77.209
+    }
+   ],
+   "hints": {
+    "Delhi": "Fast: Neu-Delhi ist ein Teil von Delhi.",
+    "Mumbai": "Mumbai ist Wirtschaftszentrum – Hauptstadt ist Neu-Delhi."
+   },
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 1,
+   "label": [
+    79.358,
+    22.687
+   ],
+   "facts": {
+    "population": 1366417754,
+    "populationYear": 2019
+   },
+   "iso2": "IN",
+   "trivia": [
+    "Das Taj Mahal in Indien ist aus weißem Marmor gebaut.",
+    "Das Schachspiel stammt ursprünglich aus Indien."
+   ]
+  },
+  {
+   "id": "IDN",
+   "type": "country",
+   "geoId": "IDN",
+   "name": {
+    "de": "Indonesien",
+    "en": "Indonesia"
+   },
+   "alt": [
+    "Indonesia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Jakarta",
+      "en": "Jakarta"
+     },
+     "alt": [],
+     "lat": -6.1725,
+     "lon": 106.8275
+    }
+   ],
+   "hints": {
+    "Nusantara": "Nusantara soll Hauptstadt werden, der Erlass fehlt noch – Hauptstadt ist (Stand Oktober 2026) Jakarta."
+   },
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 2,
+   "label": [
+    101.893,
+    -0.954
+   ],
+   "facts": {
+    "population": 270625568,
+    "populationYear": 2019
+   },
+   "note": "Die neue Hauptstadt Nusantara auf Borneo ist im Bau; bis zum Präsidialerlass bleibt Jakarta Hauptstadt (Stand Oktober 2026).",
+   "iso2": "ID",
+   "trivia": [
+    "Indonesien besteht aus über 17.000 Inseln.",
+    "Nur in Indonesien leben Komodowarane, die größten Echsen der Welt."
+   ]
+  },
+  {
+   "id": "IRQ",
+   "type": "country",
+   "geoId": "IRQ",
+   "name": {
+    "de": "Irak",
+    "en": "Iraq"
+   },
+   "alt": [
+    "Iraq"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Bagdad",
+      "en": "Baghdad"
+     },
+     "alt": [
+      "Baghdad"
+     ],
+     "lat": 33.3406,
+     "lon": 44.3919
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien",
+    "nahost"
+   ],
+   "difficulty": 3,
+   "label": [
+    43.262,
+    33.094
+   ],
+   "facts": {
+    "population": 39309783,
+    "populationYear": 2019
+   },
+   "iso2": "IQ",
+   "trivia": [
+    "Im Gebiet des heutigen Irak wurde vor über 5000 Jahren eine der ersten Schriften erfunden.",
+    "Durch den Irak fließen die beiden großen Flüsse Euphrat und Tigris."
+   ]
+  },
+  {
+   "id": "IRN",
+   "type": "country",
+   "geoId": "IRN",
+   "name": {
+    "de": "Iran",
+    "en": "Iran"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Teheran",
+      "en": "Tehran"
+     },
+     "alt": [
+      "Tehran"
+     ],
+     "lat": 35.6739,
+     "lon": 51.4224
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien",
+    "nahost"
+   ],
+   "difficulty": 2,
+   "label": [
+    54.931,
+    32.166
+   ],
+   "facts": {
+    "population": 82913906,
+    "populationYear": 2019
+   },
+   "iso2": "IR",
+   "trivia": [
+    "Aus dem Iran kommen berühmte, handgeknüpfte Teppiche.",
+    "Der meiste Safran der Welt wächst im Iran – er ist eines der teuersten Gewürze."
+   ]
+  },
+  {
+   "id": "IRL",
+   "type": "country",
+   "geoId": "IRL",
+   "name": {
+    "de": "Irland",
+    "en": "Ireland"
+   },
+   "alt": [
+    "Ireland"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Dublin",
+      "en": "Dublin"
+     },
+     "alt": [],
+     "lat": 53.335,
+     "lon": -6.2509
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 1,
+   "label": [
+    -7.799,
+    53.079
+   ],
+   "facts": {
+    "population": 4941444,
+    "populationYear": 2019
+   },
+   "iso2": "IE",
+   "trivia": [
+    "Irland wird wegen seiner grünen Wiesen „Grüne Insel“ genannt.",
+    "Auf Irland gibt es von Natur aus keine Schlangen."
+   ]
+  },
+  {
+   "id": "ISL",
+   "type": "country",
+   "geoId": "ISL",
+   "name": {
+    "de": "Island",
+    "en": "Iceland"
+   },
+   "alt": [
+    "Iceland"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Reykjavík",
+      "en": "Reykjavík"
+     },
+     "alt": [
+      "Reykjavik"
+     ],
+     "lat": 64.15,
+     "lon": -21.95
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa",
+    "arktis"
+   ],
+   "difficulty": 2,
+   "label": [
+    -18.674,
+    64.779
+   ],
+   "facts": {
+    "population": 361313,
+    "populationYear": 2019
+   },
+   "iso2": "IS",
+   "trivia": [
+    "Das Wort „Geysir“ kommt aus dem Isländischen – in Island gibt es viele heiße Quellen.",
+    "Im Sommer ist es in Island fast rund um die Uhr hell."
+   ]
+  },
+  {
+   "id": "ISR",
+   "type": "country",
+   "geoId": "ISR",
+   "name": {
+    "de": "Israel",
+    "en": "Israel"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Jerusalem",
+      "en": "Jerusalem"
+     },
+     "alt": [],
+     "lat": 31.7683,
+     "lon": 35.2137
+    }
+   ],
+   "hints": {
+    "Tel Aviv": "In Tel Aviv sind die meisten Botschaften – Israel selbst bezeichnet Jerusalem als Hauptstadt."
+   },
+   "status": "un",
+   "regions": [
+    "asien",
+    "nahost"
+   ],
+   "difficulty": 2,
+   "label": [
+    34.848,
+    30.911
+   ],
+   "facts": {
+    "population": 9053300,
+    "populationYear": 2019
+   },
+   "note": "Israel hat Jerusalem zur Hauptstadt erklärt. International ist der Status umstritten; die meisten Botschaften, auch die deutsche, sind in Tel Aviv.",
+   "iso2": "IL",
+   "trivia": [
+    "Im Toten Meer ist das Wasser so salzig, dass man ganz leicht darauf treibt.",
+    "Im Roten Meer bei Eilat gibt es bunte Korallenriffe mit vielen Fischen."
+   ]
+  },
+  {
+   "id": "ITA",
+   "type": "country",
+   "geoId": "ITA",
+   "name": {
+    "de": "Italien",
+    "en": "Italy"
+   },
+   "alt": [
+    "Italy"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Rom",
+      "en": "Rome"
+     },
+     "alt": [
+      "Rome"
+     ],
+     "lat": 41.8979,
+     "lon": 12.4813
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 1,
+   "label": [
+    11.077,
+    44.732
+   ],
+   "facts": {
+    "population": 60297396,
+    "populationYear": 2019
+   },
+   "iso2": "IT",
+   "trivia": [
+    "Die Pizza Margherita stammt aus Neapel in Italien.",
+    "Im Kolosseum in Rom sahen vor fast 2000 Jahren Zehntausende Menschen Spielen zu."
+   ]
+  },
+  {
+   "id": "JAM",
+   "type": "country",
+   "geoId": "JAM",
+   "name": {
+    "de": "Jamaika",
+    "en": "Jamaica"
+   },
+   "alt": [
+    "Jamaica"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Kingston",
+      "en": "Kingston"
+     },
+     "alt": [],
+     "lat": 17.9771,
+     "lon": -76.7674
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "mittelamerika"
+   ],
+   "difficulty": 3,
+   "label": [
+    -77.319,
+    18.137
+   ],
+   "facts": {
+    "population": 2948279,
+    "populationYear": 2019
+   },
+   "iso2": "JM",
+   "trivia": [
+    "In Jamaika lebt der Wimpelschwanz, ein Kolibri mit zwei langen Schwanzfedern.",
+    "Die Musikrichtung Reggae kommt aus Jamaika."
+   ]
+  },
+  {
+   "id": "JPN",
+   "type": "country",
+   "geoId": "JPN",
+   "name": {
+    "de": "Japan",
+    "en": "Japan"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Tokio",
+      "en": "Tokyo"
+     },
+     "alt": [
+      "Tokyo"
+     ],
+     "lat": 35.6762,
+     "lon": 139.6503
+    }
+   ],
+   "hints": {
+    "Kyoto": "Kyōto war über 1000 Jahre Kaiserstadt – Hauptstadt ist heute Tokio."
+   },
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 1,
+   "label": [
+    138.442,
+    36.143
+   ],
+   "facts": {
+    "population": 126264931,
+    "populationYear": 2019
+   },
+   "iso2": "JP",
+   "trivia": [
+    "In Japan baden Schneeaffen im Winter in heißen Quellen.",
+    "Der Fuji ist mit 3776 Metern der höchste Berg Japans."
+   ]
+  },
+  {
+   "id": "YEM",
+   "type": "country",
+   "geoId": "YEM",
+   "name": {
+    "de": "Jemen",
+    "en": "Yemen"
+   },
+   "alt": [
+    "Yemen"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Sanaa",
+      "en": "Sanaa"
+     },
+     "alt": [
+      "Sana’a",
+      "Sana"
+     ],
+     "lat": 15.3694,
+     "lon": 44.191
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien",
+    "nahost"
+   ],
+   "difficulty": 3,
+   "label": [
+    45.874,
+    15.328
+   ],
+   "facts": {
+    "population": 29161922,
+    "populationYear": 2019
+   },
+   "iso2": "YE",
+   "trivia": [
+    "Auf der Insel Sokotra im Jemen wachsen Drachenblutbäume, die wie Schirme aussehen.",
+    "In Shibam im Jemen stehen jahrhundertealte Hochhäuser aus Lehm."
+   ]
+  },
+  {
+   "id": "JOR",
+   "type": "country",
+   "geoId": "JOR",
+   "name": {
+    "de": "Jordanien",
+    "en": "Jordan"
+   },
+   "alt": [
+    "Jordan"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Amman",
+      "en": "Amman"
+     },
+     "alt": [],
+     "lat": 31.952,
+     "lon": 35.9314
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien",
+    "nahost"
+   ],
+   "difficulty": 3,
+   "label": [
+    36.376,
+    30.805
+   ],
+   "facts": {
+    "population": 10101694,
+    "populationYear": 2019
+   },
+   "iso2": "JO",
+   "trivia": [
+    "Die Felsenstadt Petra in Jordanien wurde direkt in rote Felswände gehauen.",
+    "Das Wadi Rum in Jordanien sieht mit seinem roten Sand fast aus wie der Mars."
+   ]
+  },
+  {
+   "id": "KHM",
+   "type": "country",
+   "geoId": "KHM",
+   "name": {
+    "de": "Kambodscha",
+    "en": "Cambodia"
+   },
+   "alt": [
+    "Cambodia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Phnom Penh",
+      "en": "Phnom Penh"
+     },
+     "alt": [],
+     "lat": 11.5564,
+     "lon": 104.9282
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 3,
+   "label": [
+    104.505,
+    12.648
+   ],
+   "facts": {
+    "population": 16486542,
+    "populationYear": 2019
+   },
+   "iso2": "KH",
+   "trivia": [
+    "Angkor Wat in Kambodscha ist die größte Tempelanlage der Welt.",
+    "Angkor Wat ist sogar auf der Flagge Kambodschas abgebildet."
+   ]
+  },
+  {
+   "id": "CMR",
+   "type": "country",
+   "geoId": "CMR",
+   "name": {
+    "de": "Kamerun",
+    "en": "Cameroon"
+   },
+   "alt": [
+    "Cameroon"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Yaoundé",
+      "en": "Yaoundé"
+     },
+     "alt": [
+      "Jaunde",
+      "Yaounde"
+     ],
+     "lat": 3.848,
+     "lon": 11.5021
+    }
+   ],
+   "hints": {
+    "Douala": "Douala ist die größte Stadt – Hauptstadt ist Yaoundé."
+   },
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    12.473,
+    4.585
+   ],
+   "facts": {
+    "population": 25876380,
+    "populationYear": 2019
+   },
+   "iso2": "CM",
+   "trivia": [
+    "Kamerun nennt man „Afrika im Kleinen“, weil es Wüste, Regenwald, Berge und Strände hat.",
+    "Der Kamerunberg ist ein aktiver Vulkan und über 4000 Meter hoch."
+   ]
+  },
+  {
+   "id": "CAN",
+   "type": "country",
+   "geoId": "CAN",
+   "name": {
+    "de": "Kanada",
+    "en": "Canada"
+   },
+   "alt": [
+    "Canada"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Ottawa",
+      "en": "Ottawa"
+     },
+     "alt": [],
+     "lat": 45.4186,
+     "lon": -75.702
+    }
+   ],
+   "hints": {
+    "Toronto": "Toronto ist die größte Stadt – Hauptstadt ist Ottawa.",
+    "Montreal": "Hauptstadt ist Ottawa."
+   },
+   "status": "un",
+   "regions": [
+    "nordamerika",
+    "arktis"
+   ],
+   "difficulty": 1,
+   "label": [
+    -101.911,
+    60.324
+   ],
+   "facts": {
+    "population": 37589262,
+    "populationYear": 2019
+   },
+   "iso2": "CA",
+   "trivia": [
+    "Kanada hat die längste Küste aller Länder der Welt.",
+    "Ahornsirup kommt vor allem aus Kanada – ein Ahornblatt ist sogar auf der Flagge."
+   ]
+  },
+  {
+   "id": "KAZ",
+   "type": "country",
+   "geoId": "KAZ",
+   "name": {
+    "de": "Kasachstan",
+    "en": "Kazakhstan"
+   },
+   "alt": [
+    "Kazakhstan"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Astana",
+      "en": "Astana"
+     },
+     "alt": [
+      "Nur-Sultan",
+      "Akmola"
+     ],
+     "lat": 51.1694,
+     "lon": 71.4491
+    }
+   ],
+   "hints": {
+    "Almaty": "Almaty war bis 1997 Hauptstadt und ist die größte Stadt – Hauptstadt ist Astana."
+   },
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 3,
+   "label": [
+    68.686,
+    49.054
+   ],
+   "facts": {
+    "population": 18513930,
+    "populationYear": 2019
+   },
+   "iso2": "KZ",
+   "trivia": [
+    "Kasachstan ist das größte Binnenland der Welt.",
+    "Wilde Äpfel aus Kasachstan gelten als Urahnen unserer heutigen Äpfel."
+   ]
+  },
+  {
+   "id": "QAT",
+   "type": "country",
+   "geoId": "QAT",
+   "name": {
+    "de": "Katar",
+    "en": "Qatar"
+   },
+   "alt": [
+    "Qatar"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Doha",
+      "en": "Doha"
+     },
+     "alt": [],
+     "lat": 25.2866,
+     "lon": 51.533
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien",
+    "nahost"
+   ],
+   "difficulty": 4,
+   "label": [
+    51.144,
+    25.237
+   ],
+   "facts": {
+    "population": 2832067,
+    "populationYear": 2019
+   },
+   "iso2": "QA",
+   "trivia": [
+    "Katar liegt auf einer Halbinsel, die fast ganz vom Meer umgeben ist.",
+    "In Katar reichen hohe Sanddünen bis direkt ans Meer."
+   ]
+  },
+  {
+   "id": "KEN",
+   "type": "country",
+   "geoId": "KEN",
+   "name": {
+    "de": "Kenia",
+    "en": "Kenya"
+   },
+   "alt": [
+    "Kenya"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Nairobi",
+      "en": "Nairobi"
+     },
+     "alt": [],
+     "lat": -1.2814,
+     "lon": 36.8147
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 2,
+   "label": [
+    37.908,
+    0.549
+   ],
+   "facts": {
+    "population": 52573973,
+    "populationYear": 2019
+   },
+   "iso2": "KE",
+   "trivia": [
+    "Der Mount Kenya, nach dem das Land benannt ist, ist der zweithöchste Berg Afrikas.",
+    "Der Turkanasee in Kenia ist der größte Wüstensee der Welt."
+   ]
+  },
+  {
+   "id": "KGZ",
+   "type": "country",
+   "geoId": "KGZ",
+   "name": {
+    "de": "Kirgisistan",
+    "en": "Kyrgyzstan"
+   },
+   "alt": [
+    "Kyrgyzstan"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Bischkek",
+      "en": "Bishkek"
+     },
+     "alt": [
+      "Bishkek"
+     ],
+     "lat": 42.875,
+     "lon": 74.5833
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 3,
+   "label": [
+    74.533,
+    41.669
+   ],
+   "facts": {
+    "population": 6456900,
+    "populationYear": 2019
+   },
+   "iso2": "KG",
+   "trivia": [
+    "Der Bergsee Issyk-Kul in Kirgisistan friert auch im kalten Winter nicht zu.",
+    "In Kirgisistan wohnen Hirten im Sommer in runden Zelten, den Jurten."
+   ]
+  },
+  {
+   "id": "KIR",
+   "type": "country",
+   "geoId": "KIR",
+   "name": {
+    "de": "Kiribati",
+    "en": "Kiribati"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Süd-Tarawa",
+      "en": "South Tarawa"
+     },
+     "alt": [
+      "South Tarawa",
+      "Tarawa"
+     ],
+     "lat": 1.329,
+     "lon": 172.979
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "ozeanien"
+   ],
+   "difficulty": 5,
+   "label": [
+    -157.385,
+    1.82
+   ],
+   "facts": {
+    "population": 117606,
+    "populationYear": 2019
+   },
+   "iso2": "KI",
+   "trivia": [
+    "Kiribati liegt auf allen vier Halbkugeln der Erde: Nord, Süd, Ost und West.",
+    "Auf der Kiritimati-Insel in Kiribati beginnt der neue Tag früher als fast überall sonst."
+   ]
+  },
+  {
+   "id": "COL",
+   "type": "country",
+   "geoId": "COL",
+   "name": {
+    "de": "Kolumbien",
+    "en": "Colombia"
+   },
+   "alt": [
+    "Colombia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Bogotá",
+      "en": "Bogotá"
+     },
+     "alt": [
+      "Bogota"
+     ],
+     "lat": 4.5984,
+     "lon": -74.0853
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "suedamerika"
+   ],
+   "difficulty": 2,
+   "label": [
+    -73.174,
+    3.373
+   ],
+   "facts": {
+    "population": 50339443,
+    "populationYear": 2019
+   },
+   "iso2": "CO",
+   "trivia": [
+    "In Kolumbien leben fast 2000 verschiedene Vogelarten – so viele wie in kaum einem anderen Land der Welt.",
+    "Der Fluss Caño Cristales in Kolumbien leuchtet rot, gelb und grün – der „Regenbogenfluss“."
+   ]
+  },
+  {
+   "id": "COM",
+   "type": "country",
+   "geoId": "COM",
+   "name": {
+    "de": "Komoren",
+    "en": "Comoros"
+   },
+   "alt": [
+    "Comoros"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Moroni",
+      "en": "Moroni"
+     },
+     "alt": [],
+     "lat": -11.7042,
+     "lon": 43.2402
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 5,
+   "label": [
+    43.318,
+    -11.728
+   ],
+   "facts": {
+    "population": 850886,
+    "populationYear": 2019
+   },
+   "iso2": "KM",
+   "trivia": [
+    "Auf den Komoren wächst viel Ylang-Ylang, eine duftende Blüte für Parfüms.",
+    "Vor den Komoren lebt der Quastenflosser, ein Fisch, den man lange für ausgestorben hielt."
+   ]
+  },
+  {
+   "id": "KOS",
+   "type": "country",
+   "geoId": "KOS",
+   "name": {
+    "de": "Kosovo",
+    "en": "Kosovo"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Pristina",
+      "en": "Pristina"
+     },
+     "alt": [
+      "Prishtina",
+      "Priština"
+     ],
+     "lat": 42.6629,
+     "lon": 21.1655
+    }
+   ],
+   "status": "disputed",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 4,
+   "label": [
+    20.861,
+    42.594
+   ],
+   "facts": {
+    "population": 1794248,
+    "populationYear": 2019
+   },
+   "note": "Kosovo erklärte 2008 die Unabhängigkeit; Deutschland erkennt es an, Serbien und einige andere Staaten nicht. Kein UN-Mitglied.",
+   "iso2": "XK",
+   "trivia": [
+    "Im Kosovo wird gern Flija gegessen, ein Gericht aus vielen dünnen Teigschichten.",
+    "Bei den Mirusha-Wasserfällen im Kosovo fließt das Wasser von einem kleinen See in den nächsten."
+   ]
+  },
+  {
+   "id": "HRV",
+   "type": "country",
+   "geoId": "HRV",
+   "name": {
+    "de": "Kroatien",
+    "en": "Croatia"
+   },
+   "alt": [
+    "Croatia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Zagreb",
+      "en": "Zagreb"
+     },
+     "alt": [],
+     "lat": 45.8,
+     "lon": 16
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 2,
+   "label": [
+    16.372,
+    45.806
+   ],
+   "facts": {
+    "population": 4067500,
+    "populationYear": 2019
+   },
+   "iso2": "HR",
+   "trivia": [
+    "Die Plitvicer Seen in Kroatien sind 16 Seen, die durch Wasserfälle verbunden sind.",
+    "Die Krawatte kommt ursprünglich aus Kroatien – ihr Name erinnert an die Kroaten."
+   ]
+  },
+  {
+   "id": "CUB",
+   "type": "country",
+   "geoId": "CUB",
+   "name": {
+    "de": "Kuba",
+    "en": "Cuba"
+   },
+   "alt": [
+    "Cuba"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Havanna",
+      "en": "Havana"
+     },
+     "alt": [
+      "Havana"
+     ],
+     "lat": 23.1339,
+     "lon": -82.3661
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "mittelamerika"
+   ],
+   "difficulty": 2,
+   "label": [
+    -77.976,
+    21.334
+   ],
+   "facts": {
+    "population": 11333483,
+    "populationYear": 2019
+   },
+   "iso2": "CU",
+   "trivia": [
+    "Auf Kuba lebt die Bienenelfe, der kleinste Vogel der Welt.",
+    "Kuba ist die größte Insel der Karibik."
+   ]
+  },
+  {
+   "id": "KWT",
+   "type": "country",
+   "geoId": "KWT",
+   "name": {
+    "de": "Kuwait",
+    "en": "Kuwait"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Kuwait",
+      "en": "Kuwait City"
+     },
+     "alt": [
+      "Kuwait-Stadt",
+      "Kuwait City"
+     ],
+     "lat": 29.3759,
+     "lon": 47.9774
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien",
+    "nahost"
+   ],
+   "difficulty": 4,
+   "label": [
+    47.314,
+    29.414
+   ],
+   "facts": {
+    "population": 4207083,
+    "populationYear": 2019
+   },
+   "iso2": "KW",
+   "trivia": [
+    "In Kuwait gibt es keinen einzigen dauerhaft fließenden Fluss.",
+    "Die Kuwait Towers mit ihren blauen Kugeln sind das Wahrzeichen von Kuwait."
+   ]
+  },
+  {
+   "id": "LAO",
+   "type": "country",
+   "geoId": "LAO",
+   "name": {
+    "de": "Laos",
+    "en": "Laos"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Vientiane",
+      "en": "Vientiane"
+     },
+     "alt": [],
+     "lat": 17.9667,
+     "lon": 102.6
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 3,
+   "label": [
+    102.534,
+    19.432
+   ],
+   "facts": {
+    "population": 7169455,
+    "populationYear": 2019
+   },
+   "iso2": "LA",
+   "trivia": [
+    "Laos ist das einzige Land in Südostasien ohne Zugang zum Meer.",
+    "Auf der Ebene der Tonkrüge in Laos liegen Tausende riesige, uralte Steinkrüge."
+   ]
+  },
+  {
+   "id": "LSO",
+   "type": "country",
+   "geoId": "LSO",
+   "name": {
+    "de": "Lesotho",
+    "en": "Lesotho"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Maseru",
+      "en": "Maseru"
+     },
+     "alt": [],
+     "lat": -29.3167,
+     "lon": 27.4833
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 4,
+   "label": [
+    28.247,
+    -29.48
+   ],
+   "facts": {
+    "population": 2125268,
+    "populationYear": 2019
+   },
+   "iso2": "LS",
+   "trivia": [
+    "Lesotho liegt ganz im Inneren von Südafrika.",
+    "Lesotho ist das einzige Land, das komplett über 1000 Meter hoch liegt."
+   ]
+  },
+  {
+   "id": "LVA",
+   "type": "country",
+   "geoId": "LVA",
+   "name": {
+    "de": "Lettland",
+    "en": "Latvia"
+   },
+   "alt": [
+    "Latvia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Riga",
+      "en": "Riga"
+     },
+     "alt": [],
+     "lat": 56.95,
+     "lon": 24.1
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 2,
+   "label": [
+    25.459,
+    57.067
+   ],
+   "facts": {
+    "population": 1912789,
+    "populationYear": 2019
+   },
+   "iso2": "LV",
+   "trivia": [
+    "Der Ventas Rumba in Lettland gilt als breitester Wasserfall Europas.",
+    "Lettland hat lange, helle Sandstrände an der Ostsee."
+   ]
+  },
+  {
+   "id": "LBN",
+   "type": "country",
+   "geoId": "LBN",
+   "name": {
+    "de": "Libanon",
+    "en": "Lebanon"
+   },
+   "alt": [
+    "Lebanon"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Beirut",
+      "en": "Beirut"
+     },
+     "alt": [],
+     "lat": 33.8739,
+     "lon": 35.5078
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien",
+    "nahost"
+   ],
+   "difficulty": 3,
+   "label": [
+    35.993,
+    34.133
+   ],
+   "facts": {
+    "population": 6855713,
+    "populationYear": 2019
+   },
+   "iso2": "LB",
+   "trivia": [
+    "Die Libanon-Zeder ist der Nationalbaum und sogar auf der Flagge zu sehen.",
+    "Byblos im Libanon ist eine der ältesten Städte der Welt."
+   ]
+  },
+  {
+   "id": "LBR",
+   "type": "country",
+   "geoId": "LBR",
+   "name": {
+    "de": "Liberia",
+    "en": "Liberia"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Monrovia",
+      "en": "Monrovia"
+     },
+     "alt": [],
+     "lat": 6.3146,
+     "lon": -10.7997
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    -9.46,
+    6.447
+   ],
+   "facts": {
+    "population": 4937374,
+    "populationYear": 2019
+   },
+   "iso2": "LR",
+   "trivia": [
+    "In den Wäldern Liberias leben Zwergflusspferde, nur so groß wie ein Schwein.",
+    "Monrovia ist eine der regenreichsten Hauptstädte der Welt."
+   ]
+  },
+  {
+   "id": "LBY",
+   "type": "country",
+   "geoId": "LBY",
+   "name": {
+    "de": "Libyen",
+    "en": "Libya"
+   },
+   "alt": [
+    "Libya"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Tripolis",
+      "en": "Tripoli"
+     },
+     "alt": [
+      "Tripoli"
+     ],
+     "lat": 32.8925,
+     "lon": 13.18
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    18.011,
+    26.639
+   ],
+   "facts": {
+    "population": 6777452,
+    "populationYear": 2019
+   },
+   "iso2": "LY",
+   "trivia": [
+    "Über 90 Prozent von Libyen sind Wüste.",
+    "In Leptis Magna in Libyen stehen Ruinen einer prächtigen römischen Stadt."
+   ]
+  },
+  {
+   "id": "LIE",
+   "type": "country",
+   "geoId": "LIE",
+   "name": {
+    "de": "Liechtenstein",
+    "en": "Liechtenstein"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Vaduz",
+      "en": "Vaduz"
+     },
+     "alt": [],
+     "lat": 47.1337,
+     "lon": 9.5167
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 4,
+   "label": [
+    9.559,
+    47.111
+   ],
+   "facts": {
+    "population": 38019,
+    "populationYear": 2019
+   },
+   "iso2": "LI",
+   "trivia": [
+    "Liechtenstein ist nur von Ländern ohne Meer umgeben – wie sonst nur Usbekistan.",
+    "Liechtenstein ist so klein, dass man es an einem Tag durchwandern kann."
+   ]
+  },
+  {
+   "id": "LTU",
+   "type": "country",
+   "geoId": "LTU",
+   "name": {
+    "de": "Litauen",
+    "en": "Lithuania"
+   },
+   "alt": [
+    "Lithuania"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Vilnius",
+      "en": "Vilnius"
+     },
+     "alt": [],
+     "lat": 54.6834,
+     "lon": 25.3166
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 2,
+   "label": [
+    24.09,
+    55.104
+   ],
+   "facts": {
+    "population": 2786844,
+    "populationYear": 2019
+   },
+   "iso2": "LT",
+   "trivia": [
+    "Auf der Kurischen Nehrung in Litauen gibt es riesige Wanderdünen.",
+    "An der Ostseeküste Litauens wird oft Bernstein an den Strand gespült."
+   ]
+  },
+  {
+   "id": "LUX",
+   "type": "country",
+   "geoId": "LUX",
+   "name": {
+    "de": "Luxemburg",
+    "en": "Luxembourg"
+   },
+   "alt": [
+    "Luxembourg"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Luxemburg",
+      "en": "Luxembourg"
+     },
+     "alt": [
+      "Luxembourg"
+     ],
+     "lat": 49.6117,
+     "lon": 6.13
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 2,
+   "label": [
+    6.078,
+    49.734
+   ],
+   "facts": {
+    "population": 619896,
+    "populationYear": 2019
+   },
+   "iso2": "LU",
+   "trivia": [
+    "Luxemburg ist das einzige Großherzogtum der Welt.",
+    "In Luxemburg spricht man Luxemburgisch, Französisch und Deutsch."
+   ]
+  },
+  {
+   "id": "MDG",
+   "type": "country",
+   "geoId": "MDG",
+   "name": {
+    "de": "Madagaskar",
+    "en": "Madagascar"
+   },
+   "alt": [
+    "Madagascar"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Antananarivo",
+      "en": "Antananarivo"
+     },
+     "alt": [],
+     "lat": -18.9147,
+     "lon": 47.5147
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    46.704,
+    -18.628
+   ],
+   "facts": {
+    "population": 26969307,
+    "populationYear": 2019
+   },
+   "iso2": "MG",
+   "trivia": [
+    "Lemuren gibt es in freier Natur fast nur auf Madagaskar.",
+    "In Madagaskar steht die Allee der Baobabs mit riesigen Affenbrotbäumen."
+   ]
+  },
+  {
+   "id": "MWI",
+   "type": "country",
+   "geoId": "MWI",
+   "name": {
+    "de": "Malawi",
+    "en": "Malawi"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Lilongwe",
+      "en": "Lilongwe"
+     },
+     "alt": [],
+     "lat": -13.9833,
+     "lon": 33.7833
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 4,
+   "label": [
+    33.608,
+    -13.387
+   ],
+   "facts": {
+    "population": 18628747,
+    "populationYear": 2019
+   },
+   "iso2": "MW",
+   "trivia": [
+    "Im Malawisee leben Hunderte bunte Buntbarsch-Arten, die es sonst nirgends gibt.",
+    "Malawi wird auch „das warme Herz Afrikas“ genannt."
+   ]
+  },
+  {
+   "id": "MYS",
+   "type": "country",
+   "geoId": "MYS",
+   "name": {
+    "de": "Malaysia",
+    "en": "Malaysia"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Kuala Lumpur",
+      "en": "Kuala Lumpur"
+     },
+     "alt": [],
+     "lat": 3.139,
+     "lon": 101.6869
+    }
+   ],
+   "hints": {
+    "Putrajaya": "Putrajaya ist Verwaltungssitz – Hauptstadt ist Kuala Lumpur."
+   },
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 3,
+   "label": [
+    113.837,
+    2.529
+   ],
+   "facts": {
+    "population": 31949777,
+    "populationYear": 2019
+   },
+   "iso2": "MY",
+   "trivia": [
+    "Die Petronas Towers in Kuala Lumpur waren einige Jahre die höchsten Gebäude der Welt.",
+    "In Malaysia wächst die Rafflesia, die größte Einzelblüte der Welt."
+   ]
+  },
+  {
+   "id": "MDV",
+   "type": "country",
+   "geoId": "MDV",
+   "name": {
+    "de": "Malediven",
+    "en": "Maldives"
+   },
+   "alt": [
+    "Maldives"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Malé",
+      "en": "Malé"
+     },
+     "alt": [
+      "Male"
+     ],
+     "lat": 4.1667,
+     "lon": 73.4999
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 4,
+   "label": [
+    73.508,
+    4.174
+   ],
+   "facts": {
+    "population": 530953,
+    "populationYear": 2019
+   },
+   "iso2": "MV",
+   "trivia": [
+    "Die Malediven sind das flachste Land der Welt – kaum ein Ort liegt über 2 Meter hoch.",
+    "Die Malediven bestehen aus rund 1200 kleinen Koralleninseln."
+   ]
+  },
+  {
+   "id": "MLI",
+   "type": "country",
+   "geoId": "MLI",
+   "name": {
+    "de": "Mali",
+    "en": "Mali"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Bamako",
+      "en": "Bamako"
+     },
+     "alt": [],
+     "lat": 12.652,
+     "lon": -8.002
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    -2.038,
+    18.693
+   ],
+   "facts": {
+    "population": 19658031,
+    "populationYear": 2019
+   },
+   "iso2": "ML",
+   "trivia": [
+    "Die große Lehm-Moschee von Djenné in Mali gilt als größtes Lehmgebäude der Welt.",
+    "Timbuktu in Mali war früher eine berühmte Stadt der Bücher und Gelehrten."
+   ]
+  },
+  {
+   "id": "MLT",
+   "type": "country",
+   "geoId": "MLT",
+   "name": {
+    "de": "Malta",
+    "en": "Malta"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Valletta",
+      "en": "Valletta"
+     },
+     "alt": [],
+     "lat": 35.8997,
+     "lon": 14.5147
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 4,
+   "label": [
+    14.433,
+    35.893
+   ],
+   "facts": {
+    "population": 502653,
+    "populationYear": 2019
+   },
+   "iso2": "MT",
+   "trivia": [
+    "Auf Malta stehen Steintempel, die älter sind als die Pyramiden von Gizeh.",
+    "Malta ist der kleinste Staat der Europäischen Union."
+   ]
+  },
+  {
+   "id": "MAR",
+   "type": "country",
+   "geoId": "MAR",
+   "name": {
+    "de": "Marokko",
+    "en": "Morocco"
+   },
+   "alt": [
+    "Morocco"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Rabat",
+      "en": "Rabat"
+     },
+     "alt": [],
+     "lat": 34.0209,
+     "lon": -6.8416
+    }
+   ],
+   "hints": {
+    "Casablanca": "Casablanca ist die größte Stadt – Hauptstadt ist Rabat."
+   },
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 2,
+   "label": [
+    -7.187,
+    31.651
+   ],
+   "facts": {
+    "population": 36471769,
+    "populationYear": 2019
+   },
+   "iso2": "MA",
+   "trivia": [
+    "In Chefchaouen in Marokko sind fast alle Häuser blau angemalt.",
+    "In Marokko klettern Ziegen auf Arganbäume, um die Früchte zu fressen."
+   ]
+  },
+  {
+   "id": "MHL",
+   "type": "country",
+   "geoId": "MHL",
+   "name": {
+    "de": "Marshallinseln",
+    "en": "Marshall Islands"
+   },
+   "alt": [
+    "Marshall Islands",
+    "Marshall Is."
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Majuro",
+      "en": "Majuro"
+     },
+     "alt": [],
+     "lat": 7.103,
+     "lon": 171.38
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "ozeanien"
+   ],
+   "difficulty": 5,
+   "label": [
+    171.194,
+    7.083
+   ],
+   "facts": {
+    "population": 58791,
+    "populationYear": 2019
+   },
+   "iso2": "MH",
+   "trivia": [
+    "Die Marshallinseln bestehen aus 29 Atollen und 5 einzelnen Inseln.",
+    "Seefahrer der Marshallinseln navigierten früher mit Stabkarten aus Holz und Muscheln."
+   ]
+  },
+  {
+   "id": "MRT",
+   "type": "country",
+   "geoId": "MRT",
+   "name": {
+    "de": "Mauretanien",
+    "en": "Mauritania"
+   },
+   "alt": [
+    "Mauritania"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Nouakchott",
+      "en": "Nouakchott"
+     },
+     "alt": [],
+     "lat": 18.0864,
+     "lon": -15.9753
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    -9.74,
+    19.587
+   ],
+   "facts": {
+    "population": 4525696,
+    "populationYear": 2019
+   },
+   "iso2": "MR",
+   "trivia": [
+    "In Mauretanien liegt das „Auge der Sahara“, ein riesiger runder Felskreis.",
+    "In Mauretanien fährt einer der längsten Züge der Welt, beladen mit Eisenerz."
+   ]
+  },
+  {
+   "id": "MUS",
+   "type": "country",
+   "geoId": "MUS",
+   "name": {
+    "de": "Mauritius",
+    "en": "Mauritius"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Port Louis",
+      "en": "Port Louis"
+     },
+     "alt": [],
+     "lat": -20.1666,
+     "lon": 57.5
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 4,
+   "label": [
+    57.566,
+    -20.3
+   ],
+   "facts": {
+    "population": 1265711,
+    "populationYear": 2019
+   },
+   "iso2": "MU",
+   "trivia": [
+    "Auf Mauritius lebte früher der Dodo, ein Vogel, der nicht fliegen konnte.",
+    "Auf Mauritius gibt es die „Siebenfarbige Erde“, Sandhügel in vielen Farben."
+   ]
+  },
+  {
+   "id": "MEX",
+   "type": "country",
+   "geoId": "MEX",
+   "name": {
+    "de": "Mexiko",
+    "en": "Mexico"
+   },
+   "alt": [
+    "Mexico"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Mexiko-Stadt",
+      "en": "Mexico City"
+     },
+     "alt": [
+      "Mexico City",
+      "Mexiko City",
+      "Ciudad de México"
+     ],
+     "lat": 19.4326,
+     "lon": -99.1332
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "nordamerika"
+   ],
+   "difficulty": 1,
+   "label": [
+    -102.289,
+    23.92
+   ],
+   "facts": {
+    "population": 127575529,
+    "populationYear": 2019
+   },
+   "iso2": "MX",
+   "trivia": [
+    "Mais wurde vor rund 9000 Jahren in Mexiko aus einem wilden Gras gezüchtet.",
+    "Jedes Jahr fliegen Millionen Monarchfalter nach Mexiko, um dort zu überwintern."
+   ]
+  },
+  {
+   "id": "FSM",
+   "type": "country",
+   "geoId": "FSM",
+   "name": {
+    "de": "Mikronesien",
+    "en": "Federated States of Micronesia"
+   },
+   "alt": [
+    "Föderierte Staaten von Mikronesien",
+    "Federated States of Micronesia",
+    "Micronesia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Palikir",
+      "en": "Palikir"
+     },
+     "alt": [],
+     "lat": 6.9166,
+     "lon": 158.15
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "ozeanien"
+   ],
+   "difficulty": 5,
+   "label": [
+    158.234,
+    6.888
+   ],
+   "facts": {
+    "population": 113815,
+    "populationYear": 2019
+   },
+   "iso2": "FM",
+   "trivia": [
+    "Auf der Insel Yap in Mikronesien benutzte man riesige Steinscheiben als Geld.",
+    "Auf Pohnpei liegt Nan Madol, eine alte Stadt aus Steinen auf kleinen Inseln im Meer."
+   ]
+  },
+  {
+   "id": "MCO",
+   "type": "country",
+   "geoId": "MCO",
+   "name": {
+    "de": "Monaco",
+    "en": "Monaco"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Monaco",
+      "en": "Monaco"
+     },
+     "alt": [],
+     "lat": 43.7396,
+     "lon": 7.4069
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 4,
+   "label": [
+    7.398,
+    43.74
+   ],
+   "facts": {
+    "population": 38964,
+    "populationYear": 2019
+   },
+   "iso2": "MC",
+   "trivia": [
+    "Monaco ist das zweitkleinste Land der Welt.",
+    "In Monaco steht ein großes Meeresmuseum mit Aquarium direkt auf einer Klippe."
+   ]
+  },
+  {
+   "id": "MNG",
+   "type": "country",
+   "geoId": "MNG",
+   "name": {
+    "de": "Mongolei",
+    "en": "Mongolia"
+   },
+   "alt": [
+    "Mongolia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Ulan Bator",
+      "en": "Ulaanbaatar"
+     },
+     "alt": [
+      "Ulaanbaatar",
+      "Ulan-Bator"
+     ],
+     "lat": 47.8864,
+     "lon": 106.9057
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 3,
+   "label": [
+    104.15,
+    45.997
+   ],
+   "facts": {
+    "population": 3225167,
+    "populationYear": 2019
+   },
+   "iso2": "MN",
+   "trivia": [
+    "In der Mongolei leben wieder Przewalski-Pferde – kleine, kräftige Wildpferde mit einer Stehmähne.",
+    "Ulan Bator ist die kälteste Hauptstadt der Welt."
+   ]
+  },
+  {
+   "id": "MNE",
+   "type": "country",
+   "geoId": "MNE",
+   "name": {
+    "de": "Montenegro",
+    "en": "Montenegro"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Podgorica",
+      "en": "Podgorica"
+     },
+     "alt": [],
+     "lat": 42.466,
+     "lon": 19.2663
+    }
+   ],
+   "hints": {
+    "Cetinje": "Cetinje ist die alte Königsstadt – Hauptstadt ist Podgorica."
+   },
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 5,
+   "label": [
+    19.144,
+    42.803
+   ],
+   "facts": {
+    "population": 622137,
+    "populationYear": 2019
+   },
+   "iso2": "ME",
+   "trivia": [
+    "Montenegro bedeutet „Schwarzer Berg“.",
+    "Die Bucht von Kotor in Montenegro liegt wie ein Fjord zwischen hohen Bergen."
+   ]
+  },
+  {
+   "id": "MOZ",
+   "type": "country",
+   "geoId": "MOZ",
+   "name": {
+    "de": "Mosambik",
+    "en": "Mozambique"
+   },
+   "alt": [
+    "Mozambique"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Maputo",
+      "en": "Maputo"
+     },
+     "alt": [],
+     "lat": -25.9533,
+     "lon": 32.5872
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    37.838,
+    -13.943
+   ],
+   "facts": {
+    "population": 30366036,
+    "populationYear": 2019
+   },
+   "iso2": "MZ",
+   "trivia": [
+    "Vor Mosambik leben Dugongs, Seekühe, die Seegras fressen.",
+    "Mosambik hat eine sehr lange Küste am Indischen Ozean."
+   ]
+  },
+  {
+   "id": "MMR",
+   "type": "country",
+   "geoId": "MMR",
+   "name": {
+    "de": "Myanmar",
+    "en": "Myanmar"
+   },
+   "alt": [
+    "Birma",
+    "Burma"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Naypyidaw",
+      "en": "Naypyidaw"
+     },
+     "alt": [],
+     "lat": 19.7685,
+     "lon": 96.1167
+    }
+   ],
+   "hints": {
+    "Rangun": "Rangun (Yangon) war bis 2005 Hauptstadt – seitdem Naypyidaw.",
+    "Yangon": "Yangon (Rangun) war bis 2005 Hauptstadt – seitdem Naypyidaw."
+   },
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 3,
+   "label": [
+    95.804,
+    21.574
+   ],
+   "facts": {
+    "population": 54045420,
+    "populationYear": 2019
+   },
+   "iso2": "MM",
+   "trivia": [
+    "In Bagan in Myanmar stehen Tausende alte Tempel und Pagoden auf einer Ebene.",
+    "Auf dem Inle-See in Myanmar rudern Fischer ihr Boot mit einem Bein."
+   ]
+  },
+  {
+   "id": "NAM",
+   "type": "country",
+   "geoId": "NAM",
+   "name": {
+    "de": "Namibia",
+    "en": "Namibia"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Windhoek",
+      "en": "Windhoek"
+     },
+     "alt": [],
+     "lat": -22.57,
+     "lon": 17.0835
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    17.108,
+    -20.575
+   ],
+   "facts": {
+    "population": 2494530,
+    "populationYear": 2019
+   },
+   "iso2": "NA",
+   "trivia": [
+    "Die Namib in Namibia gilt als älteste Wüste der Welt.",
+    "Im Sossusvlei in Namibia stehen einige der höchsten Sanddünen der Welt."
+   ]
+  },
+  {
+   "id": "NRU",
+   "type": "country",
+   "geoId": "NRU",
+   "name": {
+    "de": "Naoero",
+    "en": "Nauru"
+   },
+   "alt": [
+    "Nauru"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Yaren",
+      "en": "Yaren"
+     },
+     "alt": [],
+     "lat": -0.5477,
+     "lon": 166.9209
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "ozeanien"
+   ],
+   "difficulty": 5,
+   "label": [
+    166.933,
+    -0.52
+   ],
+   "facts": {
+    "population": 12581,
+    "populationYear": 2019
+   },
+   "note": "Naoero (bis 2026: Nauru) hat keine offizielle Hauptstadt; Regierungssitz ist Yaren.",
+   "iso2": "NR",
+   "trivia": [
+    "Naoero ist der kleinste Inselstaat der Welt.",
+    "Naoero ist eine kleine Koralleninsel im Pazifik, ganz nah am Äquator."
+   ]
+  },
+  {
+   "id": "NPL",
+   "type": "country",
+   "geoId": "NPL",
+   "name": {
+    "de": "Nepal",
+    "en": "Nepal"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Kathmandu",
+      "en": "Kathmandu"
+     },
+     "alt": [],
+     "lat": 27.7186,
+     "lon": 85.3147
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 3,
+   "label": [
+    83.64,
+    28.298
+   ],
+   "facts": {
+    "population": 28608710,
+    "populationYear": 2019
+   },
+   "iso2": "NP",
+   "trivia": [
+    "Der Mount Everest an der Grenze Nepals ist mit 8849 Metern der höchste Berg der Welt.",
+    "Die Flagge Nepals ist die einzige Nationalflagge, die nicht rechteckig ist."
+   ]
+  },
+  {
+   "id": "NZL",
+   "type": "country",
+   "geoId": "NZL",
+   "name": {
+    "de": "Neuseeland",
+    "en": "New Zealand"
+   },
+   "alt": [
+    "New Zealand"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Wellington",
+      "en": "Wellington"
+     },
+     "alt": [],
+     "lat": -41.3,
+     "lon": 174.7833
+    }
+   ],
+   "hints": {
+    "Auckland": "Auckland ist die größte Stadt – Hauptstadt ist Wellington."
+   },
+   "status": "un",
+   "regions": [
+    "ozeanien"
+   ],
+   "difficulty": 2,
+   "label": [
+    172.787,
+    -39.759
+   ],
+   "facts": {
+    "population": 4917000,
+    "populationYear": 2019
+   },
+   "iso2": "NZ",
+   "trivia": [
+    "Der Kiwi ist ein Vogel, der nicht fliegen kann, und lebt nur in Neuseeland.",
+    "In den Waitomo-Höhlen in Neuseeland leuchten Tausende winzige Mückenlarven wie ein Sternenhimmel."
+   ]
+  },
+  {
+   "id": "NIC",
+   "type": "country",
+   "geoId": "NIC",
+   "name": {
+    "de": "Nicaragua",
+    "en": "Nicaragua"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Managua",
+      "en": "Managua"
+     },
+     "alt": [],
+     "lat": 12.155,
+     "lon": -86.2704
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "mittelamerika"
+   ],
+   "difficulty": 4,
+   "label": [
+    -85.069,
+    12.671
+   ],
+   "facts": {
+    "population": 6545502,
+    "populationYear": 2019
+   },
+   "iso2": "NI",
+   "trivia": [
+    "Im Nicaraguasee leben Haie, die über einen Fluss vom Meer hineinschwimmen.",
+    "Nicaragua wird „Land der Seen und Vulkane“ genannt."
+   ]
+  },
+  {
+   "id": "NLD",
+   "type": "country",
+   "geoId": "NLD",
+   "name": {
+    "de": "Niederlande",
+    "en": "Netherlands"
+   },
+   "alt": [
+    "Holland",
+    "Netherlands"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Amsterdam",
+      "en": "Amsterdam"
+     },
+     "alt": [],
+     "lat": 52.3676,
+     "lon": 4.9041
+    }
+   ],
+   "hints": {
+    "Den Haag": "Den Haag ist Regierungssitz – Hauptstadt laut Verfassung ist Amsterdam."
+   },
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 1,
+   "label": [
+    5.611,
+    52.422
+   ],
+   "facts": {
+    "population": 17332850,
+    "populationYear": 2019
+   },
+   "iso2": "NL",
+   "trivia": [
+    "Ein großer Teil der Niederlande liegt unter dem Meeresspiegel.",
+    "Im Frühling blühen in den Niederlanden riesige bunte Tulpenfelder."
+   ]
+  },
+  {
+   "id": "NER",
+   "type": "country",
+   "geoId": "NER",
+   "name": {
+    "de": "Niger",
+    "en": "Niger"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Niamey",
+      "en": "Niamey"
+     },
+     "alt": [],
+     "lat": 13.5187,
+     "lon": 2.1147
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    9.504,
+    17.446
+   ],
+   "facts": {
+    "population": 23310715,
+    "populationYear": 2019
+   },
+   "iso2": "NE",
+   "trivia": [
+    "Das Land Niger ist nach dem großen Fluss Niger benannt, der hindurchfließt.",
+    "Im Niger wurden Knochen vieler Dinosaurier gefunden, zum Beispiel vom Nigersaurus."
+   ]
+  },
+  {
+   "id": "NGA",
+   "type": "country",
+   "geoId": "NGA",
+   "name": {
+    "de": "Nigeria",
+    "en": "Nigeria"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Abuja",
+      "en": "Abuja"
+     },
+     "alt": [],
+     "lat": 9.0853,
+     "lon": 7.5314
+    }
+   ],
+   "hints": {
+    "Lagos": "Lagos war bis 1991 Hauptstadt und ist die größte Stadt – Hauptstadt ist Abuja."
+   },
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 2,
+   "label": [
+    7.503,
+    9.44
+   ],
+   "facts": {
+    "population": 200963599,
+    "populationYear": 2019
+   },
+   "iso2": "NG",
+   "trivia": [
+    "Nigeria hat eine riesige Filmindustrie, die „Nollywood“ genannt wird.",
+    "Der Zuma Rock in Nigeria ist ein riesiger Felsen, auf dem man ein Gesicht erkennen kann."
+   ]
+  },
+  {
+   "id": "PRK",
+   "type": "country",
+   "geoId": "PRK",
+   "name": {
+    "de": "Nordkorea",
+    "en": "North Korea"
+   },
+   "alt": [
+    "Demokratische Volksrepublik Korea",
+    "North Korea",
+    "Dem. Rep. Korea"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Pjöngjang",
+      "en": "Pyongyang"
+     },
+     "alt": [
+      "Pyongyang"
+     ],
+     "lat": 39.0392,
+     "lon": 125.7625
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 3,
+   "label": [
+    126.445,
+    39.885
+   ],
+   "facts": {
+    "population": 25666161,
+    "populationYear": 2019
+   },
+   "iso2": "KP",
+   "trivia": [
+    "Der Paektusan an der Grenze zu China ist ein Vulkan mit einem Kratersee.",
+    "Nordkorea liegt im Norden der Koreanischen Halbinsel und ist sehr bergig."
+   ]
+  },
+  {
+   "id": "MKD",
+   "type": "country",
+   "geoId": "MKD",
+   "name": {
+    "de": "Nordmazedonien",
+    "en": "North Macedonia"
+   },
+   "alt": [
+    "Mazedonien",
+    "North Macedonia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Skopje",
+      "en": "Skopje"
+     },
+     "alt": [],
+     "lat": 42,
+     "lon": 21.4335
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 4,
+   "label": [
+    21.556,
+    41.558
+   ],
+   "facts": {
+    "population": 2083459,
+    "populationYear": 2019
+   },
+   "iso2": "MK",
+   "trivia": [
+    "Der Ohridsee in Nordmazedonien ist über eine Million Jahre alt – einer der ältesten Seen Europas.",
+    "In der Matka-Schlucht bei Skopje kann man Boot fahren und Tropfsteinhöhlen besuchen."
+   ]
+  },
+  {
+   "id": "NOR",
+   "type": "country",
+   "geoId": "NOR",
+   "name": {
+    "de": "Norwegen",
+    "en": "Norway"
+   },
+   "alt": [
+    "Norway"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Oslo",
+      "en": "Oslo"
+     },
+     "alt": [],
+     "lat": 59.9186,
+     "lon": 10.748
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa",
+    "arktis"
+   ],
+   "difficulty": 1,
+   "label": [
+    9.68,
+    61.357
+   ],
+   "facts": {
+    "population": 5347896,
+    "populationYear": 2019
+   },
+   "iso2": "NO",
+   "trivia": [
+    "In Norwegen gibt es tiefe, schmale Meeresbuchten zwischen Bergen, die Fjorde heißen.",
+    "Im Norden Norwegens scheint im Sommer die Mitternachtssonne."
+   ]
+  },
+  {
+   "id": "OMN",
+   "type": "country",
+   "geoId": "OMN",
+   "name": {
+    "de": "Oman",
+    "en": "Oman"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Maskat",
+      "en": "Muscat"
+     },
+     "alt": [
+      "Muscat"
+     ],
+     "lat": 23.588,
+     "lon": 58.3829
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien",
+    "nahost"
+   ],
+   "difficulty": 3,
+   "label": [
+    57.337,
+    22.12
+   ],
+   "facts": {
+    "population": 4974986,
+    "populationYear": 2019
+   },
+   "iso2": "OM",
+   "trivia": [
+    "Im Oman wächst Weihrauch, ein duftendes Harz, das schon vor Jahrtausenden gehandelt wurde.",
+    "An den Stränden des Oman legen Meeresschildkröten ihre Eier ab."
+   ]
+  },
+  {
+   "id": "AUT",
+   "type": "country",
+   "geoId": "AUT",
+   "name": {
+    "de": "Österreich",
+    "en": "Austria"
+   },
+   "alt": [
+    "Austria"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Wien",
+      "en": "Vienna"
+     },
+     "alt": [
+      "Vienna"
+     ],
+     "lat": 48.202,
+     "lon": 16.3647
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 1,
+   "label": [
+    14.131,
+    47.519
+   ],
+   "facts": {
+    "population": 8877067,
+    "populationYear": 2019
+   },
+   "iso2": "AT",
+   "trivia": [
+    "Der Großglockner ist mit 3798 Metern der höchste Berg Österreichs.",
+    "Der Tiergarten Schönbrunn in Wien ist der älteste noch bestehende Zoo der Welt."
+   ]
+  },
+  {
+   "id": "PAK",
+   "type": "country",
+   "geoId": "PAK",
+   "name": {
+    "de": "Pakistan",
+    "en": "Pakistan"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Islamabad",
+      "en": "Islamabad"
+     },
+     "alt": [],
+     "lat": 33.7019,
+     "lon": 73.1647
+    }
+   ],
+   "hints": {
+    "Karachi": "Karachi war bis 1959 Hauptstadt – heute ist es Islamabad.",
+    "Karatschi": "Karatschi war bis 1959 Hauptstadt – heute ist es Islamabad."
+   },
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 2,
+   "label": [
+    68.546,
+    29.328
+   ],
+   "facts": {
+    "population": 216565318,
+    "populationYear": 2019
+   },
+   "iso2": "PK",
+   "trivia": [
+    "Der K2 in Pakistan ist mit 8611 Metern der zweithöchste Berg der Welt.",
+    "Der Karakorum Highway in Pakistan ist eine der höchstgelegenen Straßen der Welt."
+   ]
+  },
+  {
+   "id": "PSE",
+   "type": "country",
+   "geoId": "PSX",
+   "name": {
+    "de": "Palästinensische Gebiete",
+    "en": "Palestine"
+   },
+   "alt": [
+    "Palästina",
+    "Palestine"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Ramallah",
+      "en": "Ramallah"
+     },
+     "alt": [],
+     "lat": 31.9038,
+     "lon": 35.2034,
+     "role": "Verwaltungssitz"
+    },
+    {
+     "name": {
+      "de": "Ost-Jerusalem",
+      "en": "East Jerusalem"
+     },
+     "alt": [
+      "Jerusalem"
+     ],
+     "lat": 31.7834,
+     "lon": 35.2339,
+     "role": "beansprucht"
+    }
+   ],
+   "status": "observer",
+   "regions": [
+    "asien",
+    "nahost"
+   ],
+   "difficulty": 4,
+   "label": [
+    35.291,
+    32.047
+   ],
+   "facts": {
+    "population": 4685306,
+    "populationYear": 2019
+   },
+   "note": "Die Palästinensischen Gebiete beanspruchen Ost-Jerusalem als Hauptstadt; Verwaltungssitz ist Ramallah. Beobachterstaat der Vereinten Nationen.",
+   "iso2": "PS",
+   "trivia": [
+    "Jericho gilt als eine der ältesten Städte der Welt und liegt tief unter dem Meeresspiegel.",
+    "Maqluba heißt „umgedreht“: Reis mit Gemüse wird im Topf gekocht und dann auf einen Teller gestürzt."
+   ]
+  },
+  {
+   "id": "PLW",
+   "type": "country",
+   "geoId": "PLW",
+   "name": {
+    "de": "Palau",
+    "en": "Palau"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Ngerulmud",
+      "en": "Ngerulmud"
+     },
+     "alt": [],
+     "lat": 7.5006,
+     "lon": 134.6242
+    }
+   ],
+   "hints": {
+    "Melekeok": "Ngerulmud liegt im Bundesstaat Melekeok – gefragt ist Ngerulmud.",
+    "Koror": "Koror war bis 2006 Hauptstadt."
+   },
+   "status": "un",
+   "regions": [
+    "ozeanien"
+   ],
+   "difficulty": 5,
+   "label": [
+    134.58,
+    7.518
+   ],
+   "facts": {
+    "population": 18008,
+    "populationYear": 2019
+   },
+   "iso2": "PW",
+   "trivia": [
+    "In Palau gibt es einen Quallensee, in dem harmlose goldene Quallen schwimmen.",
+    "Palau richtete eines der ersten Haischutzgebiete der Welt ein."
+   ]
+  },
+  {
+   "id": "PAN",
+   "type": "country",
+   "geoId": "PAN",
+   "name": {
+    "de": "Panama",
+    "en": "Panama"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Panama-Stadt",
+      "en": "Panama City"
+     },
+     "alt": [
+      "Panama",
+      "Panama City"
+     ],
+     "lat": 8.9824,
+     "lon": -79.5199
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "mittelamerika"
+   ],
+   "difficulty": 3,
+   "label": [
+    -80.352,
+    8.722
+   ],
+   "facts": {
+    "population": 4246439,
+    "populationYear": 2019
+   },
+   "iso2": "PA",
+   "trivia": [
+    "Der Panamakanal verbindet den Atlantik mit dem Pazifik.",
+    "Der Panamahut kommt eigentlich aus Ecuador, wurde aber durch Panama berühmt."
+   ]
+  },
+  {
+   "id": "PNG",
+   "type": "country",
+   "geoId": "PNG",
+   "name": {
+    "de": "Papua-Neuguinea",
+    "en": "Papua New Guinea"
+   },
+   "alt": [
+    "Papua New Guinea"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Port Moresby",
+      "en": "Port Moresby"
+     },
+     "alt": [],
+     "lat": -9.4647,
+     "lon": 147.1925
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "ozeanien"
+   ],
+   "difficulty": 3,
+   "label": [
+    143.91,
+    -5.695
+   ],
+   "facts": {
+    "population": 8776109,
+    "populationYear": 2019
+   },
+   "iso2": "PG",
+   "trivia": [
+    "In Papua-Neuguinea werden über 800 Sprachen gesprochen – mehr als in jedem anderen Land.",
+    "In den Wäldern Papua-Neuguineas leben farbenprächtige Paradiesvögel."
+   ]
+  },
+  {
+   "id": "PRY",
+   "type": "country",
+   "geoId": "PRY",
+   "name": {
+    "de": "Paraguay",
+    "en": "Paraguay"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Asunción",
+      "en": "Asunción"
+     },
+     "alt": [
+      "Asuncion"
+     ],
+     "lat": -25.2945,
+     "lon": -57.6435
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "suedamerika"
+   ],
+   "difficulty": 3,
+   "label": [
+    -60.146,
+    -21.675
+   ],
+   "facts": {
+    "population": 7044636,
+    "populationYear": 2019
+   },
+   "iso2": "PY",
+   "trivia": [
+    "In Paraguay sprechen die meisten Menschen Spanisch und die alte Sprache Guaraní.",
+    "Der Itaipú-Staudamm an der Grenze zu Brasilien ist eines der größten Wasserkraftwerke der Welt."
+   ]
+  },
+  {
+   "id": "PER",
+   "type": "country",
+   "geoId": "PER",
+   "name": {
+    "de": "Peru",
+    "en": "Peru"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Lima",
+      "en": "Lima"
+     },
+     "alt": [],
+     "lat": -12.0461,
+     "lon": -77.052
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "suedamerika"
+   ],
+   "difficulty": 2,
+   "label": [
+    -72.9,
+    -12.977
+   ],
+   "facts": {
+    "population": 32510453,
+    "populationYear": 2019
+   },
+   "iso2": "PE",
+   "trivia": [
+    "Machu Picchu ist eine alte Inka-Stadt hoch oben in den Bergen Perus.",
+    "In Peru gibt es Tausende verschiedene Kartoffelsorten."
+   ]
+  },
+  {
+   "id": "PHL",
+   "type": "country",
+   "geoId": "PHL",
+   "name": {
+    "de": "Philippinen",
+    "en": "Philippines"
+   },
+   "alt": [
+    "Philippines"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Manila",
+      "en": "Manila"
+     },
+     "alt": [],
+     "lat": 14.5995,
+     "lon": 120.9842
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 2,
+   "label": [
+    122.465,
+    11.198
+   ],
+   "facts": {
+    "population": 108116615,
+    "populationYear": 2019
+   },
+   "iso2": "PH",
+   "trivia": [
+    "Die Philippinen bestehen aus über 7000 Inseln.",
+    "Auf den Philippinen lebt der winzige Koboldmaki – jedes seiner Augen ist so groß wie sein Gehirn."
+   ]
+  },
+  {
+   "id": "POL",
+   "type": "country",
+   "geoId": "POL",
+   "name": {
+    "de": "Polen",
+    "en": "Poland"
+   },
+   "alt": [
+    "Poland"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Warschau",
+      "en": "Warsaw"
+     },
+     "alt": [
+      "Warsaw"
+     ],
+     "lat": 52.2519,
+     "lon": 20.9981
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 1,
+   "label": [
+    19.49,
+    51.99
+   ],
+   "facts": {
+    "population": 37970874,
+    "populationYear": 2019
+   },
+   "iso2": "PL",
+   "trivia": [
+    "Im Salzbergwerk Wieliczka in Polen gibt es ganze Säle und Figuren aus Salz.",
+    "Im Białowieża-Urwald in Polen leben Wisente frei in der Natur."
+   ]
+  },
+  {
+   "id": "PRT",
+   "type": "country",
+   "geoId": "PRT",
+   "name": {
+    "de": "Portugal",
+    "en": "Portugal"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Lissabon",
+      "en": "Lisbon"
+     },
+     "alt": [
+      "Lisbon"
+     ],
+     "lat": 38.7247,
+     "lon": -9.1468
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 1,
+   "label": [
+    -8.272,
+    39.607
+   ],
+   "facts": {
+    "population": 10269417,
+    "populationYear": 2019
+   },
+   "iso2": "PT",
+   "trivia": [
+    "In Nazaré in Portugal gibt es einige der höchsten Surfwellen der Welt.",
+    "Ein großer Teil des Korks für Flaschenkorken kommt aus Portugal."
+   ]
+  },
+  {
+   "id": "COG",
+   "type": "country",
+   "geoId": "COG",
+   "name": {
+    "de": "Republik Kongo",
+    "en": "Republic of the Congo"
+   },
+   "alt": [
+    "Kongo",
+    "Kongo-Brazzaville",
+    "Republic of the Congo"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Brazzaville",
+      "en": "Brazzaville"
+     },
+     "alt": [],
+     "lat": -4.2572,
+     "lon": 15.2827
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    15.9,
+    0.142
+   ],
+   "facts": {
+    "population": 5380508,
+    "populationYear": 2019
+   },
+   "iso2": "CG",
+   "trivia": [
+    "Brazzaville und Kinshasa liegen sich am Kongo gegenüber – fast keine Hauptstädte sind sich näher.",
+    "In den Regenwäldern der Republik Kongo leben Westliche Flachlandgorillas."
+   ]
+  },
+  {
+   "id": "MDA",
+   "type": "country",
+   "geoId": "MDA",
+   "name": {
+    "de": "Republik Moldau",
+    "en": "Moldova"
+   },
+   "alt": [
+    "Moldau",
+    "Moldawien",
+    "Moldova"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Chisinau",
+      "en": "Chișinău"
+     },
+     "alt": [
+      "Chișinău",
+      "Kischinau",
+      "Kischinjow"
+     ],
+     "lat": 47.0105,
+     "lon": 28.8638
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 4,
+   "label": [
+    28.488,
+    47.435
+   ],
+   "facts": {
+    "population": 2657637,
+    "populationYear": 2019
+   },
+   "iso2": "MD",
+   "trivia": [
+    "In der Republik Moldau gibt es riesige Keller mit kilometerlangen unterirdischen Straßen.",
+    "Die Republik Moldau liegt zwischen Rumänien und der Ukraine und hat kein Meer."
+   ]
+  },
+  {
+   "id": "RWA",
+   "type": "country",
+   "geoId": "RWA",
+   "name": {
+    "de": "Ruanda",
+    "en": "Rwanda"
+   },
+   "alt": [
+    "Rwanda"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Kigali",
+      "en": "Kigali"
+     },
+     "alt": [],
+     "lat": -1.9516,
+     "lon": 30.0586
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    30.104,
+    -1.897
+   ],
+   "facts": {
+    "population": 12626950,
+    "populationYear": 2019
+   },
+   "iso2": "RW",
+   "trivia": [
+    "Ruanda wird „Land der tausend Hügel“ genannt.",
+    "In den Vulkanbergen Ruandas leben Berggorillas."
+   ]
+  },
+  {
+   "id": "ROU",
+   "type": "country",
+   "geoId": "ROU",
+   "name": {
+    "de": "Rumänien",
+    "en": "Romania"
+   },
+   "alt": [
+    "Romania"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Bukarest",
+      "en": "Bucharest"
+     },
+     "alt": [
+      "Bucharest"
+     ],
+     "lat": 44.4353,
+     "lon": 26.098
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 2,
+   "label": [
+    24.973,
+    45.733
+   ],
+   "facts": {
+    "population": 19356544,
+    "populationYear": 2019
+   },
+   "iso2": "RO",
+   "trivia": [
+    "Im Donaudelta in Rumänien leben riesige Schwärme von Pelikanen und anderen Vögeln.",
+    "Die Törzburg in Rumänien wird oft „Draculas Schloss“ genannt."
+   ]
+  },
+  {
+   "id": "RUS",
+   "type": "country",
+   "geoId": "RUS",
+   "name": {
+    "de": "Russland",
+    "en": "Russia"
+   },
+   "alt": [
+    "Russische Föderation",
+    "Russia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Moskau",
+      "en": "Moscow"
+     },
+     "alt": [
+      "Moscow"
+     ],
+     "lat": 55.7541,
+     "lon": 37.6136
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa",
+    "asien",
+    "arktis"
+   ],
+   "difficulty": 1,
+   "label": [
+    44.686,
+    58.249
+   ],
+   "facts": {
+    "population": 144373535,
+    "populationYear": 2019
+   },
+   "iso2": "RU",
+   "trivia": [
+    "Russland ist das flächengrößte Land der Erde.",
+    "Der Baikalsee in Russland ist der tiefste See der Welt."
+   ]
+  },
+  {
+   "id": "SLB",
+   "type": "country",
+   "geoId": "SLB",
+   "name": {
+    "de": "Salomonen",
+    "en": "Solomon Islands"
+   },
+   "alt": [
+    "Solomon Islands",
+    "Solomon Is."
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Honiara",
+      "en": "Honiara"
+     },
+     "alt": [],
+     "lat": -9.438,
+     "lon": 159.9498
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "ozeanien"
+   ],
+   "difficulty": 5,
+   "label": [
+    159.17,
+    -8.03
+   ],
+   "facts": {
+    "population": 669823,
+    "populationYear": 2019
+   },
+   "iso2": "SB",
+   "trivia": [
+    "Die Salomonen bestehen aus fast 1000 Inseln im Pazifik.",
+    "Auf den Salomonen wurde früher mit Ketten aus Muschelgeld bezahlt."
+   ]
+  },
+  {
+   "id": "ZMB",
+   "type": "country",
+   "geoId": "ZMB",
+   "name": {
+    "de": "Sambia",
+    "en": "Zambia"
+   },
+   "alt": [
+    "Zambia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Lusaka",
+      "en": "Lusaka"
+     },
+     "alt": [],
+     "lat": -15.4147,
+     "lon": 28.2814
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    26.395,
+    -14.661
+   ],
+   "facts": {
+    "population": 17861030,
+    "populationYear": 2019
+   },
+   "iso2": "ZM",
+   "trivia": [
+    "Die Victoriafälle heißen in der Landessprache „Rauch, der donnert“.",
+    "Jedes Jahr kommen Millionen Flughunde in den Kasanka-Nationalpark in Sambia."
+   ]
+  },
+  {
+   "id": "WSM",
+   "type": "country",
+   "geoId": "WSM",
+   "name": {
+    "de": "Samoa",
+    "en": "Samoa"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Apia",
+      "en": "Apia"
+     },
+     "alt": [],
+     "lat": -13.8415,
+     "lon": -171.7386
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "ozeanien"
+   ],
+   "difficulty": 5,
+   "label": [
+    -172.438,
+    -13.639
+   ],
+   "facts": {
+    "population": 197097,
+    "populationYear": 2019
+   },
+   "iso2": "WS",
+   "trivia": [
+    "Das traditionelle Haus in Samoa, das Fale, hat keine Wände, damit der Wind durchweht.",
+    "In Samoa gibt es Lavafelsen, aus denen Meerwasser wie Fontänen hochschießt."
+   ]
+  },
+  {
+   "id": "SMR",
+   "type": "country",
+   "geoId": "SMR",
+   "name": {
+    "de": "San Marino",
+    "en": "San Marino"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "San Marino",
+      "en": "San Marino"
+     },
+     "alt": [],
+     "lat": 43.9361,
+     "lon": 12.4418
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 4,
+   "label": [
+    12.441,
+    43.934
+   ],
+   "facts": {
+    "population": 33860,
+    "populationYear": 2019
+   },
+   "iso2": "SM",
+   "trivia": [
+    "San Marino ist eine der ältesten Republiken der Welt.",
+    "San Marino liegt auf dem Berg Titano und ist ganz von Italien umgeben."
+   ]
+  },
+  {
+   "id": "STP",
+   "type": "country",
+   "geoId": "STP",
+   "name": {
+    "de": "São Tomé und Príncipe",
+    "en": "São Tomé and Príncipe"
+   },
+   "alt": [
+    "Sao Tome und Principe",
+    "São Tomé and Príncipe",
+    "Sao Tome and Principe"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "São Tomé",
+      "en": "São Tomé"
+     },
+     "alt": [
+      "Sao Tome"
+     ],
+     "lat": 0.3334,
+     "lon": 6.7333
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 5,
+   "label": [
+    7.021,
+    0.971
+   ],
+   "facts": {
+    "population": 215056,
+    "populationYear": 2019
+   },
+   "iso2": "ST",
+   "trivia": [
+    "São Tomé und Príncipe liegt fast genau auf dem Äquator im Golf von Guinea.",
+    "Auf São Tomé ragt der Felsen Pico Cão Grande wie eine riesige Nadel aus dem Regenwald."
+   ]
+  },
+  {
+   "id": "SAU",
+   "type": "country",
+   "geoId": "SAU",
+   "name": {
+    "de": "Saudi-Arabien",
+    "en": "Saudi Arabia"
+   },
+   "alt": [
+    "Saudi Arabien",
+    "Saudi Arabia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Riad",
+      "en": "Riyadh"
+     },
+     "alt": [
+      "Riyadh",
+      "Er-Riad"
+     ],
+     "lat": 24.7136,
+     "lon": 46.6753
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien",
+    "nahost"
+   ],
+   "difficulty": 2,
+   "label": [
+    44.7,
+    23.807
+   ],
+   "facts": {
+    "population": 34268528,
+    "populationYear": 2019
+   },
+   "iso2": "SA",
+   "trivia": [
+    "In Saudi-Arabien liegt die Rub al-Chali, eine der größten Sandwüsten der Welt.",
+    "In Saudi-Arabien gibt es keinen einzigen dauerhaft fließenden Fluss."
+   ]
+  },
+  {
+   "id": "SWE",
+   "type": "country",
+   "geoId": "SWE",
+   "name": {
+    "de": "Schweden",
+    "en": "Sweden"
+   },
+   "alt": [
+    "Sweden"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Stockholm",
+      "en": "Stockholm"
+     },
+     "alt": [],
+     "lat": 59.3527,
+     "lon": 18.0954
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa",
+    "arktis"
+   ],
+   "difficulty": 1,
+   "label": [
+    19.017,
+    65.859
+   ],
+   "facts": {
+    "population": 10285453,
+    "populationYear": 2019
+   },
+   "iso2": "SE",
+   "trivia": [
+    "In Schweden wird jeden Winter ein Hotel ganz aus Eis und Schnee neu gebaut.",
+    "In Schweden darf man dank des Jedermannsrechts fast überall in der Natur wandern und zelten."
+   ]
+  },
+  {
+   "id": "CHE",
+   "type": "country",
+   "geoId": "CHE",
+   "name": {
+    "de": "Schweiz",
+    "en": "Switzerland"
+   },
+   "alt": [
+    "Switzerland"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Bern",
+      "en": "Bern"
+     },
+     "alt": [],
+     "lat": 46.948,
+     "lon": 7.4474
+    }
+   ],
+   "hints": {
+    "Zürich": "Zürich ist die größte Stadt – Bundesstadt ist Bern.",
+    "Genf": "Genf ist Sitz vieler internationaler Organisationen – Bundesstadt ist Bern."
+   },
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 1,
+   "label": [
+    7.464,
+    46.719
+   ],
+   "facts": {
+    "population": 8574832,
+    "populationYear": 2019
+   },
+   "note": "Die Schweiz hat offiziell keine Hauptstadt; Bern ist die „Bundesstadt“.",
+   "iso2": "CH",
+   "trivia": [
+    "Die Schweiz hat vier Landessprachen: Deutsch, Französisch, Italienisch und Rätoromanisch.",
+    "Das Matterhorn in der Schweiz ist einer der bekanntesten Berge der Welt."
+   ]
+  },
+  {
+   "id": "SEN",
+   "type": "country",
+   "geoId": "SEN",
+   "name": {
+    "de": "Senegal",
+    "en": "Senegal"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Dakar",
+      "en": "Dakar"
+     },
+     "alt": [],
+     "lat": 14.7178,
+     "lon": -17.4751
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    -14.779,
+    15.138
+   ],
+   "facts": {
+    "population": 16296364,
+    "populationYear": 2019
+   },
+   "iso2": "SN",
+   "trivia": [
+    "Der Lac Rose im Senegal schimmert wegen winziger Algen rosa.",
+    "In Dakar liegt der westlichste Punkt des afrikanischen Festlands."
+   ]
+  },
+  {
+   "id": "SRB",
+   "type": "country",
+   "geoId": "SRB",
+   "name": {
+    "de": "Serbien",
+    "en": "Serbia"
+   },
+   "alt": [
+    "Serbia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Belgrad",
+      "en": "Belgrade"
+     },
+     "alt": [
+      "Belgrade"
+     ],
+     "lat": 44.8206,
+     "lon": 20.466
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 2,
+   "label": [
+    20.788,
+    44.19
+   ],
+   "facts": {
+    "population": 6944975,
+    "populationYear": 2019
+   },
+   "iso2": "RS",
+   "trivia": [
+    "In Belgrad fließen die Save und die Donau zusammen.",
+    "In der „Teufelsstadt“ in Serbien stehen über 200 Erdsäulen mit Steinhüten."
+   ]
+  },
+  {
+   "id": "SYC",
+   "type": "country",
+   "geoId": "SYC",
+   "name": {
+    "de": "Seychellen",
+    "en": "Seychelles"
+   },
+   "alt": [
+    "Seychelles"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Victoria",
+      "en": "Victoria"
+     },
+     "alt": [],
+     "lat": -4.6166,
+     "lon": 55.45
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 5,
+   "label": [
+    55.48,
+    -4.677
+   ],
+   "facts": {
+    "population": 97625,
+    "populationYear": 2019
+   },
+   "iso2": "SC",
+   "trivia": [
+    "Auf den Seychellen wächst die Seychellennuss, der größte Samen der Welt.",
+    "Auf dem Aldabra-Atoll der Seychellen leben Zehntausende Riesenschildkröten."
+   ]
+  },
+  {
+   "id": "SLE",
+   "type": "country",
+   "geoId": "SLE",
+   "name": {
+    "de": "Sierra Leone",
+    "en": "Sierra Leone"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Freetown",
+      "en": "Freetown"
+     },
+     "alt": [],
+     "lat": 8.472,
+     "lon": -13.2362
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    -11.764,
+    8.617
+   ],
+   "facts": {
+    "population": 7813215,
+    "populationYear": 2019
+   },
+   "iso2": "SL",
+   "trivia": [
+    "Sierra Leone bedeutet „Löwenberge“.",
+    "Auf der Insel Tiwai in Sierra Leone leben viele Affenarten und Zwergflusspferde."
+   ]
+  },
+  {
+   "id": "ZWE",
+   "type": "country",
+   "geoId": "ZWE",
+   "name": {
+    "de": "Simbabwe",
+    "en": "Zimbabwe"
+   },
+   "alt": [
+    "Zimbabwe"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Harare",
+      "en": "Harare"
+     },
+     "alt": [],
+     "lat": -17.8158,
+     "lon": 31.0428
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    29.925,
+    -18.912
+   ],
+   "facts": {
+    "population": 14645468,
+    "populationYear": 2019
+   },
+   "iso2": "ZW",
+   "trivia": [
+    "Simbabwe ist nach Great Zimbabwe benannt, einer alten Stadt aus Mauern ohne Mörtel.",
+    "Der Karibasee an der Grenze zu Sambia ist einer der größten Stauseen der Welt."
+   ]
+  },
+  {
+   "id": "SGP",
+   "type": "country",
+   "geoId": "SGP",
+   "name": {
+    "de": "Singapur",
+    "en": "Singapore"
+   },
+   "alt": [
+    "Singapore"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Singapur",
+      "en": "Singapore"
+     },
+     "alt": [
+      "Singapore"
+     ],
+     "lat": 1.295,
+     "lon": 103.8539
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 3,
+   "label": [
+    103.817,
+    1.367
+   ],
+   "facts": {
+    "population": 5703569,
+    "populationYear": 2019
+   },
+   "iso2": "SG",
+   "trivia": [
+    "Singapur ist eine Stadt, eine Insel und ein Land zugleich.",
+    "In Singapur stehen in einem Garten riesige künstliche „Superbäume“, die nachts leuchten."
+   ]
+  },
+  {
+   "id": "SVK",
+   "type": "country",
+   "geoId": "SVK",
+   "name": {
+    "de": "Slowakei",
+    "en": "Slovakia"
+   },
+   "alt": [
+    "Slovakia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Bratislava",
+      "en": "Bratislava"
+     },
+     "alt": [],
+     "lat": 48.15,
+     "lon": 17.117
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 2,
+   "label": [
+    19.05,
+    48.734
+   ],
+   "facts": {
+    "population": 5454073,
+    "populationYear": 2019
+   },
+   "iso2": "SK",
+   "trivia": [
+    "Die Zipser Burg in der Slowakei ist eine der größten Burganlagen Europas.",
+    "In der Hohen Tatra in der Slowakei leben Gämsen, Bären und Murmeltiere."
+   ]
+  },
+  {
+   "id": "SVN",
+   "type": "country",
+   "geoId": "SVN",
+   "name": {
+    "de": "Slowenien",
+    "en": "Slovenia"
+   },
+   "alt": [
+    "Slovenia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Ljubljana",
+      "en": "Ljubljana"
+     },
+     "alt": [],
+     "lat": 46.0553,
+     "lon": 14.515
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 2,
+   "label": [
+    14.915,
+    46.061
+   ],
+   "facts": {
+    "population": 2087946,
+    "populationYear": 2019
+   },
+   "iso2": "SI",
+   "trivia": [
+    "In der Höhle von Postojna in Slowenien fährt man mit einem kleinen Zug unter die Erde.",
+    "In Sloweniens Höhlen lebt der Grottenolm, ein blasser, blinder Lurch."
+   ]
+  },
+  {
+   "id": "SOM",
+   "type": "country",
+   "geoId": "SOM",
+   "name": {
+    "de": "Somalia",
+    "en": "Somalia"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Mogadischu",
+      "en": "Mogadishu"
+     },
+     "alt": [
+      "Mogadishu"
+     ],
+     "lat": 2.0686,
+     "lon": 45.3647
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 4,
+   "label": [
+    45.192,
+    3.569
+   ],
+   "facts": {
+    "population": 10192317.3,
+    "populationYear": 2019
+   },
+   "iso2": "SO",
+   "trivia": [
+    "Somalia hat die längste Küste auf dem afrikanischen Festland.",
+    "In Somalia leben sehr viele Kamele, und Kamelmilch ist ein beliebtes Getränk."
+   ]
+  },
+  {
+   "id": "ESP",
+   "type": "country",
+   "geoId": "ESP",
+   "name": {
+    "de": "Spanien",
+    "en": "Spain"
+   },
+   "alt": [
+    "Spain"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Madrid",
+      "en": "Madrid"
+     },
+     "alt": [],
+     "lat": 40.402,
+     "lon": -3.6853
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 1,
+   "label": [
+    -3.465,
+    40.091
+   ],
+   "facts": {
+    "population": 47076781,
+    "populationYear": 2019
+   },
+   "iso2": "ES",
+   "trivia": [
+    "Bei der Tomatina in Spanien bewerfen sich Tausende Menschen mit Tomaten.",
+    "Der Teide auf Teneriffa ist der höchste Berg Spaniens."
+   ]
+  },
+  {
+   "id": "LKA",
+   "type": "country",
+   "geoId": "LKA",
+   "name": {
+    "de": "Sri Lanka",
+    "en": "Sri Lanka"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Sri Jayewardenepura Kotte",
+      "en": "Sri Jayawardenepura Kotte"
+     },
+     "alt": [
+      "Sri Jayawardenepura Kotte",
+      "Kotte"
+     ],
+     "lat": 6.9,
+     "lon": 79.95
+    }
+   ],
+   "hints": {
+    "Colombo": "Colombo ist Wirtschaftszentrum und Regierungssitz vieler Ämter – offizielle Hauptstadt ist Sri Jayewardenepura Kotte."
+   },
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 3,
+   "label": [
+    80.705,
+    7.581
+   ],
+   "facts": {
+    "population": 21803000,
+    "populationYear": 2019
+   },
+   "iso2": "LK",
+   "trivia": [
+    "Aus Sri Lanka kommt der berühmte „Ceylon-Tee“.",
+    "Auf dem Felsen Sigiriya in Sri Lanka stand früher ein Palast hoch über dem Dschungel."
+   ]
+  },
+  {
+   "id": "KNA",
+   "type": "country",
+   "geoId": "KNA",
+   "name": {
+    "de": "St. Kitts und Nevis",
+    "en": "Saint Kitts and Nevis"
+   },
+   "alt": [
+    "Saint Kitts und Nevis",
+    "Saint Kitts and Nevis"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Basseterre",
+      "en": "Basseterre"
+     },
+     "alt": [],
+     "lat": 17.302,
+     "lon": -62.717
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "mittelamerika"
+   ],
+   "difficulty": 5,
+   "label": [
+    -62.758,
+    17.337
+   ],
+   "facts": {
+    "population": 52834,
+    "populationYear": 2019
+   },
+   "iso2": "KN",
+   "trivia": [
+    "St. Kitts und Nevis ist das kleinste Land Amerikas.",
+    "Auf St. Kitts leben viele Grüne Meerkatzen – Affen, die einst mit Schiffen ankamen."
+   ]
+  },
+  {
+   "id": "LCA",
+   "type": "country",
+   "geoId": "LCA",
+   "name": {
+    "de": "St. Lucia",
+    "en": "Saint Lucia"
+   },
+   "alt": [
+    "Saint Lucia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Castries",
+      "en": "Castries"
+     },
+     "alt": [],
+     "lat": 14.002,
+     "lon": -61
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "mittelamerika"
+   ],
+   "difficulty": 5,
+   "label": [
+    -60.98,
+    13.892
+   ],
+   "facts": {
+    "population": 182790,
+    "populationYear": 2019
+   },
+   "iso2": "LC",
+   "trivia": [
+    "Auf St. Lucia ragen die beiden spitzen Pitons-Berge direkt aus dem Meer.",
+    "Auf St. Lucia kann man mit dem Auto bis an die blubbernden Schwefelquellen eines Vulkans fahren."
+   ]
+  },
+  {
+   "id": "VCT",
+   "type": "country",
+   "geoId": "VCT",
+   "name": {
+    "de": "St. Vincent und die Grenadinen",
+    "en": "Saint Vincent and the Grenadines"
+   },
+   "alt": [
+    "Saint Vincent und die Grenadinen",
+    "Saint Vincent and the Grenadines",
+    "St. Vin. and Gren."
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Kingstown",
+      "en": "Kingstown"
+     },
+     "alt": [],
+     "lat": 13.1483,
+     "lon": -61.2121
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "mittelamerika"
+   ],
+   "difficulty": 5,
+   "label": [
+    -61.336,
+    13.088
+   ],
+   "facts": {
+    "population": 110589,
+    "populationYear": 2019
+   },
+   "iso2": "VC",
+   "trivia": [
+    "Auf der Insel St. Vincent liegt der Vulkan La Soufrière.",
+    "Teile der Filme „Fluch der Karibik“ wurden auf St. Vincent gedreht."
+   ]
+  },
+  {
+   "id": "ZAF",
+   "type": "country",
+   "geoId": "ZAF",
+   "name": {
+    "de": "Südafrika",
+    "en": "South Africa"
+   },
+   "alt": [
+    "South Africa"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Pretoria",
+      "en": "Pretoria"
+     },
+     "alt": [
+      "Tshwane"
+     ],
+     "lat": -25.7479,
+     "lon": 28.2293,
+     "role": "Regierung"
+    },
+    {
+     "name": {
+      "de": "Kapstadt",
+      "en": "Cape Town"
+     },
+     "alt": [
+      "Cape Town"
+     ],
+     "lat": -33.9249,
+     "lon": 18.4241,
+     "role": "Parlament"
+    },
+    {
+     "name": {
+      "de": "Bloemfontein",
+      "en": "Bloemfontein"
+     },
+     "alt": [],
+     "lat": -29.0852,
+     "lon": 26.1596,
+     "role": "Oberstes Berufungsgericht"
+    }
+   ],
+   "hints": {
+    "Johannesburg": "Johannesburg ist die größte Stadt, aber keine der drei Hauptstädte (Pretoria, Kapstadt, Bloemfontein)."
+   },
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 1,
+   "label": [
+    23.666,
+    -29.709
+   ],
+   "facts": {
+    "population": 58558270,
+    "populationYear": 2019
+   },
+   "iso2": "ZA",
+   "trivia": [
+    "Südafrika hat gleich drei Hauptstädte.",
+    "Am Boulders Beach bei Kapstadt leben Pinguine direkt am Strand."
+   ]
+  },
+  {
+   "id": "SDN",
+   "type": "country",
+   "geoId": "SDN",
+   "name": {
+    "de": "Sudan",
+    "en": "Sudan"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Khartum",
+      "en": "Khartoum"
+     },
+     "alt": [
+      "Khartoum"
+     ],
+     "lat": 15.59,
+     "lon": 32.5322
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    29.261,
+    16.331
+   ],
+   "facts": {
+    "population": 42813238,
+    "populationYear": 2019
+   },
+   "iso2": "SD",
+   "trivia": [
+    "Im Sudan stehen mehr Pyramiden als in Ägypten.",
+    "In Khartum fließen der Weiße Nil und der Blaue Nil zusammen."
+   ]
+  },
+  {
+   "id": "KOR",
+   "type": "country",
+   "geoId": "KOR",
+   "name": {
+    "de": "Südkorea",
+    "en": "South Korea"
+   },
+   "alt": [
+    "Republik Korea",
+    "South Korea",
+    "Republic of Korea"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Seoul",
+      "en": "Seoul"
+     },
+     "alt": [],
+     "lat": 37.5683,
+     "lon": 126.9978
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 2,
+   "label": [
+    128.13,
+    36.385
+   ],
+   "facts": {
+    "population": 51709098,
+    "populationYear": 2019
+   },
+   "iso2": "KR",
+   "trivia": [
+    "Das koreanische Alphabet Hangeul wurde vor fast 600 Jahren extra erfunden.",
+    "In Südkorea gehört Kimchi, scharf eingelegter Kohl, zu fast jeder Mahlzeit."
+   ]
+  },
+  {
+   "id": "SSD",
+   "type": "country",
+   "geoId": "SDS",
+   "name": {
+    "de": "Südsudan",
+    "en": "South Sudan"
+   },
+   "alt": [
+    "South Sudan",
+    "S. Sudan"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Juba",
+      "en": "Juba"
+     },
+     "alt": [
+      "Dschuba"
+     ],
+     "lat": 4.8594,
+     "lon": 31.5713
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    30.39,
+    7.23
+   ],
+   "facts": {
+    "population": 11062113,
+    "populationYear": 2019
+   },
+   "iso2": "SS",
+   "trivia": [
+    "Im Südsudan liegt der Sudd, eines der größten Sumpfgebiete der Welt.",
+    "Im Südsudan wandern riesige Herden von Weißohr-Kobs, einer Antilopenart."
+   ]
+  },
+  {
+   "id": "SUR",
+   "type": "country",
+   "geoId": "SUR",
+   "name": {
+    "de": "Suriname",
+    "en": "Suriname"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Paramaribo",
+      "en": "Paramaribo"
+     },
+     "alt": [],
+     "lat": 5.835,
+     "lon": -55.167
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "suedamerika"
+   ],
+   "difficulty": 5,
+   "label": [
+    -55.911,
+    4.144
+   ],
+   "facts": {
+    "population": 581363,
+    "populationYear": 2019
+   },
+   "iso2": "SR",
+   "trivia": [
+    "Suriname ist das kleinste Land Südamerikas.",
+    "Über 90 Prozent von Suriname sind mit Regenwald bedeckt."
+   ]
+  },
+  {
+   "id": "SYR",
+   "type": "country",
+   "geoId": "SYR",
+   "name": {
+    "de": "Syrien",
+    "en": "Syria"
+   },
+   "alt": [
+    "Syria"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Damaskus",
+      "en": "Damascus"
+     },
+     "alt": [
+      "Damascus"
+     ],
+     "lat": 33.502,
+     "lon": 36.2981
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien",
+    "nahost"
+   ],
+   "difficulty": 3,
+   "label": [
+    38.278,
+    35.007
+   ],
+   "facts": {
+    "population": 17070135,
+    "populationYear": 2019
+   },
+   "iso2": "SY",
+   "trivia": [
+    "Damaskus gilt als eine der ältesten dauerhaft bewohnten Städte der Welt.",
+    "Die Aleppo-Seife wird seit Jahrhunderten aus Olivenöl und Lorbeeröl hergestellt."
+   ]
+  },
+  {
+   "id": "TJK",
+   "type": "country",
+   "geoId": "TJK",
+   "name": {
+    "de": "Tadschikistan",
+    "en": "Tajikistan"
+   },
+   "alt": [
+    "Tajikistan"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Duschanbe",
+      "en": "Dushanbe"
+     },
+     "alt": [
+      "Dushanbe"
+     ],
+     "lat": 38.56,
+     "lon": 68.7739
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 3,
+   "label": [
+    72.587,
+    38.2
+   ],
+   "facts": {
+    "population": 9321018,
+    "populationYear": 2019
+   },
+   "iso2": "TJ",
+   "trivia": [
+    "Über 90 Prozent von Tadschikistan bestehen aus Gebirge.",
+    "Im Pamir-Gebirge leben Marco-Polo-Schafe mit riesigen, gedrehten Hörnern."
+   ]
+  },
+  {
+   "id": "TWN",
+   "type": "country",
+   "geoId": "TWN",
+   "name": {
+    "de": "Taiwan",
+    "en": "Taiwan"
+   },
+   "alt": [
+    "Republik China"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Taipeh",
+      "en": "Taipei"
+     },
+     "alt": [
+      "Taipei"
+     ],
+     "lat": 25.033,
+     "lon": 121.5654
+    }
+   ],
+   "status": "disputed",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 3,
+   "label": [
+    120.868,
+    23.652
+   ],
+   "facts": {
+    "population": 23568378,
+    "populationYear": 2020
+   },
+   "note": "Taiwan (Republik China) ist ein eigenständig regierter Staat, wird aber von der Volksrepublik China beansprucht und nur von wenigen Staaten offiziell anerkannt – auch nicht von Deutschland. Kein UN-Mitglied.",
+   "iso2": "TW",
+   "trivia": [
+    "Taiwan ist eine bergige Insel – der Yushan ist fast 4000 Meter hoch.",
+    "Bubble Tea, Tee mit Tapiokaperlen, wurde in Taiwan erfunden."
+   ]
+  },
+  {
+   "id": "TZA",
+   "type": "country",
+   "geoId": "TZA",
+   "name": {
+    "de": "Tansania",
+    "en": "Tanzania"
+   },
+   "alt": [
+    "Tanzania"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Dodoma",
+      "en": "Dodoma"
+     },
+     "alt": [],
+     "lat": -6.163,
+     "lon": 35.7516
+    }
+   ],
+   "hints": {
+    "Daressalam": "Daressalam ist größte Stadt und Wirtschaftszentrum – Hauptstadt ist Dodoma."
+   },
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    34.959,
+    -6.052
+   ],
+   "facts": {
+    "population": 58005463,
+    "populationYear": 2019
+   },
+   "iso2": "TZ",
+   "trivia": [
+    "Der Kilimandscharo in Tansania ist mit 5895 Metern der höchste Berg Afrikas.",
+    "In der Serengeti in Tansania wandern jedes Jahr riesige Herden von Gnus und Zebras."
+   ]
+  },
+  {
+   "id": "THA",
+   "type": "country",
+   "geoId": "THA",
+   "name": {
+    "de": "Thailand",
+    "en": "Thailand"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Bangkok",
+      "en": "Bangkok"
+     },
+     "alt": [],
+     "lat": 13.7519,
+     "lon": 100.5147
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 2,
+   "label": [
+    101.073,
+    15.46
+   ],
+   "facts": {
+    "population": 69625582,
+    "populationYear": 2019
+   },
+   "iso2": "TH",
+   "trivia": [
+    "Thailand hieß früher Siam.",
+    "Der Elefant ist das Nationaltier Thailands."
+   ]
+  },
+  {
+   "id": "TLS",
+   "type": "country",
+   "geoId": "TLS",
+   "name": {
+    "de": "Timor-Leste",
+    "en": "East Timor"
+   },
+   "alt": [
+    "Osttimor",
+    "East Timor"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Dili",
+      "en": "Dili"
+     },
+     "alt": [],
+     "lat": -8.5594,
+     "lon": 125.5795
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 4,
+   "label": [
+    125.855,
+    -8.804
+   ],
+   "facts": {
+    "population": 1293119,
+    "populationYear": 2019
+   },
+   "iso2": "TL",
+   "trivia": [
+    "Timor-Leste teilt sich die Insel Timor mit Indonesien.",
+    "Vor der Insel Atauro in Timor-Leste leben in den Korallenriffen besonders viele Fischarten."
+   ]
+  },
+  {
+   "id": "TGO",
+   "type": "country",
+   "geoId": "TGO",
+   "name": {
+    "de": "Togo",
+    "en": "Togo"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Lomé",
+      "en": "Lomé"
+     },
+     "alt": [
+      "Lome"
+     ],
+     "lat": 6.1339,
+     "lon": 1.2208
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 4,
+   "label": [
+    1.058,
+    8.807
+   ],
+   "facts": {
+    "population": 8082366,
+    "populationYear": 2019
+   },
+   "iso2": "TG",
+   "trivia": [
+    "Togo ist ein schmales Land – seine Küste ist nur etwa 50 Kilometer lang.",
+    "Im Norden Togos bauen die Batammariba Lehmhäuser, die wie kleine Burgen aussehen."
+   ]
+  },
+  {
+   "id": "TON",
+   "type": "country",
+   "geoId": "TON",
+   "name": {
+    "de": "Tonga",
+    "en": "Tonga"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Nukuʻalofa",
+      "en": "Nukuʻalofa"
+     },
+     "alt": [
+      "Nukualofa"
+     ],
+     "lat": -21.1394,
+     "lon": -175.2018
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "ozeanien"
+   ],
+   "difficulty": 5,
+   "label": [
+    -175.163,
+    -21.21
+   ],
+   "facts": {
+    "population": 104494,
+    "populationYear": 2019
+   },
+   "iso2": "TO",
+   "trivia": [
+    "Tonga ist ein Königreich aus rund 170 Inseln im Pazifik.",
+    "In Tonga kann man im Meer mit Buckelwalen schwimmen."
+   ]
+  },
+  {
+   "id": "TTO",
+   "type": "country",
+   "geoId": "TTO",
+   "name": {
+    "de": "Trinidad und Tobago",
+    "en": "Trinidad and Tobago"
+   },
+   "alt": [
+    "Trinidad and Tobago"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Port of Spain",
+      "en": "Port of Spain"
+     },
+     "alt": [
+      "Port-of-Spain"
+     ],
+     "lat": 10.6596,
+     "lon": -61.5019
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "mittelamerika"
+   ],
+   "difficulty": 4,
+   "label": [
+    -60.918,
+    10.999
+   ],
+   "facts": {
+    "population": 1394973,
+    "populationYear": 2019
+   },
+   "iso2": "TT",
+   "trivia": [
+    "Die Steeldrum, eine Trommel aus Ölfässern, wurde in Trinidad und Tobago erfunden.",
+    "In Trinidad gibt es den Pitch Lake, einen natürlichen See aus Asphalt."
+   ]
+  },
+  {
+   "id": "TCD",
+   "type": "country",
+   "geoId": "TCD",
+   "name": {
+    "de": "Tschad",
+    "en": "Chad"
+   },
+   "alt": [
+    "Chad"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "N’Djamena",
+      "en": "N’Djamena"
+     },
+     "alt": [
+      "Ndjamena",
+      "N Djamena"
+     ],
+     "lat": 12.1348,
+     "lon": 15.0557
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    18.645,
+    15.143
+   ],
+   "facts": {
+    "population": 15946876,
+    "populationYear": 2019
+   },
+   "iso2": "TD",
+   "trivia": [
+    "Der Emi Koussi im Tschad ist der höchste Berg der Sahara.",
+    "Im Ennedi-Gebirge im Tschad stehen riesige, vom Wind geformte Felsbögen."
+   ]
+  },
+  {
+   "id": "CZE",
+   "type": "country",
+   "geoId": "CZE",
+   "name": {
+    "de": "Tschechien",
+    "en": "Czech Republic"
+   },
+   "alt": [
+    "Tschechische Republik",
+    "Czech Republic",
+    "Czechia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Prag",
+      "en": "Prague"
+     },
+     "alt": [
+      "Prague"
+     ],
+     "lat": 50.0853,
+     "lon": 14.464
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 1,
+   "label": [
+    15.378,
+    49.882
+   ],
+   "facts": {
+    "population": 10669709,
+    "populationYear": 2019
+   },
+   "iso2": "CZ",
+   "trivia": [
+    "Der Würfelzucker wurde in Tschechien erfunden.",
+    "Die astronomische Uhr in Prag ist über 600 Jahre alt."
+   ]
+  },
+  {
+   "id": "TUN",
+   "type": "country",
+   "geoId": "TUN",
+   "name": {
+    "de": "Tunesien",
+    "en": "Tunisia"
+   },
+   "alt": [
+    "Tunisia"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Tunis",
+      "en": "Tunis"
+     },
+     "alt": [],
+     "lat": 36.8028,
+     "lon": 10.1797
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    9.008,
+    33.687
+   ],
+   "facts": {
+    "population": 11694719,
+    "populationYear": 2019
+   },
+   "iso2": "TN",
+   "trivia": [
+    "In Tunesien wurden Szenen für „Star Wars“ gedreht – Lukes Heimat Tatooine.",
+    "Das Amphitheater von El Djem in Tunesien ist eines der größten römischen Theater."
+   ]
+  },
+  {
+   "id": "TUR",
+   "type": "country",
+   "geoId": "TUR",
+   "name": {
+    "de": "Türkei",
+    "en": "Turkey"
+   },
+   "alt": [
+    "Türkiye",
+    "Turkiye",
+    "Turkey"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Ankara",
+      "en": "Ankara"
+     },
+     "alt": [],
+     "lat": 39.9292,
+     "lon": 32.8624
+    }
+   ],
+   "hints": {
+    "Istanbul": "Istanbul ist die größte Stadt – Hauptstadt ist Ankara."
+   },
+   "status": "un",
+   "regions": [
+    "europa",
+    "asien",
+    "nahost"
+   ],
+   "difficulty": 1,
+   "label": [
+    34.508,
+    39.345
+   ],
+   "facts": {
+    "population": 83429615,
+    "populationYear": 2019
+   },
+   "iso2": "TR",
+   "trivia": [
+    "Istanbul liegt auf zwei Kontinenten: in Europa und in Asien.",
+    "In Kappadokien in der Türkei schweben morgens viele Heißluftballons über Felstürmen."
+   ]
+  },
+  {
+   "id": "TKM",
+   "type": "country",
+   "geoId": "TKM",
+   "name": {
+    "de": "Turkmenistan",
+    "en": "Turkmenistan"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Aschgabat",
+      "en": "Ashgabat"
+     },
+     "alt": [
+      "Aşgabat",
+      "Asgabat",
+      "Ashgabat"
+     ],
+     "lat": 37.9601,
+     "lon": 58.3261
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 3,
+   "label": [
+    58.677,
+    39.855
+   ],
+   "facts": {
+    "population": 5942089,
+    "populationYear": 2019
+   },
+   "iso2": "TM",
+   "trivia": [
+    "Achal-Tekkiner-Pferde aus Turkmenistan haben ein Fell, das wie Metall glänzt.",
+    "Der größte Teil Turkmenistans ist von der Wüste Karakum bedeckt."
+   ]
+  },
+  {
+   "id": "TUV",
+   "type": "country",
+   "geoId": "TUV",
+   "name": {
+    "de": "Tuvalu",
+    "en": "Tuvalu"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Funafuti",
+      "en": "Funafuti"
+     },
+     "alt": [],
+     "lat": -8.5167,
+     "lon": 179.2166
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "ozeanien"
+   ],
+   "difficulty": 5,
+   "label": [
+    179.21,
+    -8.514
+   ],
+   "facts": {
+    "population": 11646,
+    "populationYear": 2019
+   },
+   "iso2": "TV",
+   "trivia": [
+    "Tuvalu ist eines der kleinsten Länder der Welt und besteht aus neun Inseln.",
+    "Tuvalu verdient Geld mit seiner Internet-Endung „.tv“."
+   ]
+  },
+  {
+   "id": "UGA",
+   "type": "country",
+   "geoId": "UGA",
+   "name": {
+    "de": "Uganda",
+    "en": "Uganda"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Kampala",
+      "en": "Kampala"
+     },
+     "alt": [],
+     "lat": 0.3186,
+     "lon": 32.5814
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    32.949,
+    1.973
+   ],
+   "facts": {
+    "population": 44269594,
+    "populationYear": 2019
+   },
+   "iso2": "UG",
+   "trivia": [
+    "Bei Jinja in Uganda fließt der Nil aus dem Victoriasee heraus.",
+    "Im Queen-Elizabeth-Nationalpark in Uganda klettern Löwen auf Bäume."
+   ]
+  },
+  {
+   "id": "UKR",
+   "type": "country",
+   "geoId": "UKR",
+   "name": {
+    "de": "Ukraine",
+    "en": "Ukraine"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Kyjiw",
+      "en": "Kyiv"
+     },
+     "alt": [
+      "Kiew",
+      "Kyiv",
+      "Kiev"
+     ],
+     "lat": 50.4501,
+     "lon": 30.5234
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 2,
+   "label": [
+    32.141,
+    49.725
+   ],
+   "facts": {
+    "population": 44385155,
+    "populationYear": 2019
+   },
+   "iso2": "UA",
+   "trivia": [
+    "In der Ukraine gibt es den „Tunnel der Liebe“, einen grünen Bahntunnel aus Bäumen.",
+    "Die Ukraine hat besonders fruchtbaren, dunklen Boden, die Schwarzerde."
+   ]
+  },
+  {
+   "id": "HUN",
+   "type": "country",
+   "geoId": "HUN",
+   "name": {
+    "de": "Ungarn",
+    "en": "Hungary"
+   },
+   "alt": [
+    "Hungary"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Budapest",
+      "en": "Budapest"
+     },
+     "alt": [],
+     "lat": 47.502,
+     "lon": 19.0814
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 2,
+   "label": [
+    19.448,
+    47.087
+   ],
+   "facts": {
+    "population": 9769949,
+    "populationYear": 2019
+   },
+   "iso2": "HU",
+   "trivia": [
+    "Der Zauberwürfel wurde in Ungarn erfunden.",
+    "Der Plattensee in Ungarn ist der größte See Mitteleuropas."
+   ]
+  },
+  {
+   "id": "URY",
+   "type": "country",
+   "geoId": "URY",
+   "name": {
+    "de": "Uruguay",
+    "en": "Uruguay"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Montevideo",
+      "en": "Montevideo"
+     },
+     "alt": [],
+     "lat": -34.8561,
+     "lon": -56.173
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "suedamerika"
+   ],
+   "difficulty": 3,
+   "label": [
+    -55.967,
+    -32.961
+   ],
+   "facts": {
+    "population": 3461734,
+    "populationYear": 2019
+   },
+   "iso2": "UY",
+   "trivia": [
+    "Uruguay gewann 1930 die allererste Fußball-Weltmeisterschaft.",
+    "In Uruguay trinken viele Menschen Mate-Tee aus einem Becher mit Metallhalm."
+   ]
+  },
+  {
+   "id": "UZB",
+   "type": "country",
+   "geoId": "UZB",
+   "name": {
+    "de": "Usbekistan",
+    "en": "Uzbekistan"
+   },
+   "alt": [
+    "Uzbekistan"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Taschkent",
+      "en": "Tashkent"
+     },
+     "alt": [
+      "Tashkent"
+     ],
+     "lat": 41.3136,
+     "lon": 69.293
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 3,
+   "label": [
+    64.005,
+    41.694
+   ],
+   "facts": {
+    "population": 33580650,
+    "populationYear": 2019
+   },
+   "iso2": "UZ",
+   "trivia": [
+    "Samarkand in Usbekistan war eine wichtige Stadt an der alten Seidenstraße.",
+    "Usbekistan ist nur von Ländern ohne Meer umgeben – wie sonst nur Liechtenstein."
+   ]
+  },
+  {
+   "id": "VUT",
+   "type": "country",
+   "geoId": "VUT",
+   "name": {
+    "de": "Vanuatu",
+    "en": "Vanuatu"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Port Vila",
+      "en": "Port Vila"
+     },
+     "alt": [],
+     "lat": -17.7334,
+     "lon": 168.3166
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "ozeanien"
+   ],
+   "difficulty": 5,
+   "label": [
+    166.909,
+    -15.372
+   ],
+   "facts": {
+    "population": 299882,
+    "populationYear": 2019
+   },
+   "iso2": "VU",
+   "trivia": [
+    "Auf Vanuatu kann man am Rand des Vulkans Yasur in glühende Lava schauen.",
+    "In Vanuatu gibt es einen Briefkasten unter Wasser."
+   ]
+  },
+  {
+   "id": "VAT",
+   "type": "country",
+   "geoId": "VAT",
+   "name": {
+    "de": "Vatikanstadt",
+    "en": "Vatican City"
+   },
+   "alt": [
+    "Vatikan",
+    "Heiliger Stuhl",
+    "Vatican City",
+    "Vatican"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Vatikanstadt",
+      "en": "Vatican City"
+     },
+     "alt": [
+      "Vatican City"
+     ],
+     "lat": 41.9033,
+     "lon": 12.4534
+    }
+   ],
+   "status": "observer",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 3,
+   "label": [
+    12.453,
+    41.903
+   ],
+   "facts": {
+    "population": 825,
+    "populationYear": 2019
+   },
+   "note": "Die Vatikanstadt ist der kleinste Staat der Welt; der Heilige Stuhl ist Beobachter bei den Vereinten Nationen.",
+   "iso2": "VA",
+   "trivia": [
+    "Die Vatikanstadt ist das kleinste Land der Welt.",
+    "Die Schweizergarde mit ihren bunten, gestreiften Uniformen bewacht den Vatikan."
+   ]
+  },
+  {
+   "id": "VEN",
+   "type": "country",
+   "geoId": "VEN",
+   "name": {
+    "de": "Venezuela",
+    "en": "Venezuela"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Caracas",
+      "en": "Caracas"
+     },
+     "alt": [],
+     "lat": 10.5029,
+     "lon": -66.919
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "suedamerika"
+   ],
+   "difficulty": 3,
+   "label": [
+    -64.599,
+    7.182
+   ],
+   "facts": {
+    "population": 28515829,
+    "populationYear": 2019
+   },
+   "iso2": "VE",
+   "trivia": [
+    "Der Salto Ángel in Venezuela ist der höchste Wasserfall der Welt.",
+    "Am Maracaibo-See in Venezuela gibt es in sehr vielen Nächten Gewitter."
+   ]
+  },
+  {
+   "id": "ARE",
+   "type": "country",
+   "geoId": "ARE",
+   "name": {
+    "de": "Vereinigte Arabische Emirate",
+    "en": "United Arab Emirates"
+   },
+   "alt": [
+    "VAE",
+    "Emirate",
+    "United Arab Emirates"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Abu Dhabi",
+      "en": "Abu Dhabi"
+     },
+     "alt": [],
+     "lat": 24.4667,
+     "lon": 54.3666
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "asien",
+    "nahost"
+   ],
+   "difficulty": 2,
+   "label": [
+    54.547,
+    23.466
+   ],
+   "facts": {
+    "population": 9770529,
+    "populationYear": 2019
+   },
+   "iso2": "AE",
+   "trivia": [
+    "In Dubai wurden riesige künstliche Inseln in Form einer Palme gebaut.",
+    "In Abu Dhabi gibt es ein eigenes Krankenhaus nur für Falken."
+   ]
+  },
+  {
+   "id": "USA",
+   "type": "country",
+   "geoId": "USA",
+   "name": {
+    "de": "Vereinigte Staaten",
+    "en": "United States of America"
+   },
+   "alt": [
+    "USA",
+    "Vereinigte Staaten von Amerika",
+    "Amerika",
+    "United States of America",
+    "United States"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Washington, D.C.",
+      "en": "Washington, D.C."
+     },
+     "alt": [
+      "Washington",
+      "Washington DC"
+     ],
+     "lat": 38.9072,
+     "lon": -77.0369
+    }
+   ],
+   "hints": {
+    "New York": "New York ist die größte Stadt – Hauptstadt ist Washington, D.C."
+   },
+   "status": "un",
+   "regions": [
+    "nordamerika",
+    "arktis"
+   ],
+   "difficulty": 1,
+   "label": [
+    -97.483,
+    39.538
+   ],
+   "facts": {
+    "population": 328239523,
+    "populationYear": 2019
+   },
+   "iso2": "US",
+   "trivia": [
+    "Der Yellowstone-Park in den USA war der erste Nationalpark der Welt.",
+    "Der Grand Canyon in den USA ist an manchen Stellen über 1,5 Kilometer tief."
+   ]
+  },
+  {
+   "id": "GBR",
+   "type": "country",
+   "geoId": "GBR",
+   "name": {
+    "de": "Vereinigtes Königreich",
+    "en": "United Kingdom"
+   },
+   "alt": [
+    "Großbritannien",
+    "UK",
+    "Grossbritannien",
+    "United Kingdom"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "London",
+      "en": "London"
+     },
+     "alt": [],
+     "lat": 51.5019,
+     "lon": -0.1187
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa"
+   ],
+   "difficulty": 1,
+   "label": [
+    -2.116,
+    54.403
+   ],
+   "facts": {
+    "population": 66834405,
+    "populationYear": 2019
+   },
+   "iso2": "GB",
+   "trivia": [
+    "Im Vereinigten Königreich fahren Autos auf der linken Straßenseite.",
+    "„Big Ben“ ist eigentlich der Name der großen Glocke im Uhrturm in London."
+   ]
+  },
+  {
+   "id": "VNM",
+   "type": "country",
+   "geoId": "VNM",
+   "name": {
+    "de": "Vietnam",
+    "en": "Vietnam"
+   },
+   "alt": [],
+   "capitals": [
+    {
+     "name": {
+      "de": "Hanoi",
+      "en": "Hanoi"
+     },
+     "alt": [],
+     "lat": 21.0353,
+     "lon": 105.8481
+    }
+   ],
+   "hints": {
+    "Ho-Chi-Minh-Stadt": "Ho-Chi-Minh-Stadt (Saigon) ist die größte Stadt – Hauptstadt ist Hanoi.",
+    "Saigon": "Saigon ist die größte Stadt – Hauptstadt ist Hanoi."
+   },
+   "status": "un",
+   "regions": [
+    "asien"
+   ],
+   "difficulty": 2,
+   "label": [
+    105.387,
+    21.715
+   ],
+   "facts": {
+    "population": 96462106,
+    "populationYear": 2019
+   },
+   "iso2": "VN",
+   "trivia": [
+    "In der Halong-Bucht in Vietnam ragen Tausende Kalkfelsen aus dem Meer.",
+    "Die größte Höhle der Welt, Son Doong, liegt in Vietnam – darin wächst sogar ein Dschungel."
+   ]
+  },
+  {
+   "id": "ESH",
+   "type": "country",
+   "geoId": "SAH",
+   "name": {
+    "de": "Westsahara",
+    "en": "Western Sahara"
+   },
+   "alt": [
+    "Western Sahara",
+    "W. Sahara"
+   ],
+   "capitals": [],
+   "status": "territory",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 5,
+   "label": [
+    -12.63,
+    23.968
+   ],
+   "facts": {
+    "population": 603253,
+    "populationYear": 2017
+   },
+   "note": "Westsahara ist ein Gebiet mit ungeklärtem Status: Marokko verwaltet den größten Teil, die Demokratische Arabische Republik Sahara (POLISARIO) beansprucht es. Keine Hauptstadt-Frage.",
+   "iso2": "EH",
+   "trivia": [
+    "Die Westsahara besteht größtenteils aus flacher Stein- und Sandwüste am Atlantik.",
+    "An der Küste bei Cap Blanc lebt eine Kolonie der seltenen Mittelmeer-Mönchsrobbe."
+   ]
+  },
+  {
+   "id": "CAF",
+   "type": "country",
+   "geoId": "CAF",
+   "name": {
+    "de": "Zentralafrikanische Republik",
+    "en": "Central African Republic"
+   },
+   "alt": [
+    "Central African Republic",
+    "Central African Rep."
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Bangui",
+      "en": "Bangui"
+     },
+     "alt": [],
+     "lat": 4.3666,
+     "lon": 18.5583
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "afrika"
+   ],
+   "difficulty": 3,
+   "label": [
+    20.907,
+    6.99
+   ],
+   "facts": {
+    "population": 4745185,
+    "populationYear": 2019
+   },
+   "iso2": "CF",
+   "trivia": [
+    "Die Zentralafrikanische Republik liegt fast genau in der Mitte Afrikas.",
+    "Im Dzanga-Sangha-Park treffen sich viele Waldelefanten auf einer großen Lichtung."
+   ]
+  },
+  {
+   "id": "CYP",
+   "type": "country",
+   "geoId": "CYP",
+   "name": {
+    "de": "Zypern",
+    "en": "Cyprus"
+   },
+   "alt": [
+    "Republik Zypern",
+    "Cyprus"
+   ],
+   "capitals": [
+    {
+     "name": {
+      "de": "Nikosia",
+      "en": "Nicosia"
+     },
+     "alt": [
+      "Nicosia"
+     ],
+     "lat": 35.1667,
+     "lon": 33.3666
+    }
+   ],
+   "status": "un",
+   "regions": [
+    "europa",
+    "asien"
+   ],
+   "difficulty": 3,
+   "label": [
+    33.084,
+    34.913
+   ],
+   "facts": {
+    "population": 1198575,
+    "populationYear": 2019
+   },
+   "iso2": "CY",
+   "trivia": [
+    "Der Sage nach stieg die Göttin Aphrodite an der Küste Zyperns aus dem Meer.",
+    "Halloumi, ein Grillkäse, der beim Kauen quietscht, kommt aus Zypern."
+   ]
+  }
+ ]
+}

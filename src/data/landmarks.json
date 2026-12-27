@@ -1,0 +1,290 @@
+[
+ {
+  "name": "Eiffelturm",
+  "emoji": "🗼",
+  "kind": "wahrzeichen",
+  "lat": 48.8584,
+  "lon": 2.2945,
+  "land": "Frankreich",
+  "fact": "Bei Sommerhitze dehnt sich das Eisen aus – dann ist der Eiffelturm ein paar Zentimeter größer."
+ },
+ {
+  "name": "Kolosseum",
+  "emoji": "🏛️",
+  "kind": "wahrzeichen",
+  "lat": 41.8902,
+  "lon": 12.4922,
+  "land": "Italien",
+  "fact": "Im Kolosseum in Rom schauten vor fast 2000 Jahren Zehntausende Menschen Spielen zu."
+ },
+ {
+  "name": "Pyramiden von Gizeh",
+  "emoji": "🔺",
+  "kind": "wahrzeichen",
+  "lat": 29.9792,
+  "lon": 31.1342,
+  "land": "Ägypten",
+  "fact": "Die Cheops-Pyramide ist das einzige der sieben antiken Weltwunder, das heute noch steht."
+ },
+ {
+  "name": "Chinesische Mauer (Badaling)",
+  "emoji": "🧱",
+  "kind": "wahrzeichen",
+  "lat": 40.3594,
+  "lon": 116.02,
+  "land": "China",
+  "fact": "Die Chinesische Mauer wurde über viele Jahrhunderte gebaut und ist Tausende Kilometer lang."
+ },
+ {
+  "name": "Taj Mahal",
+  "emoji": "🕌",
+  "kind": "wahrzeichen",
+  "lat": 27.1751,
+  "lon": 78.0421,
+  "land": "Indien",
+  "fact": "Ein Herrscher ließ das Taj Mahal aus weißem Marmor als Grabmal für seine geliebte Frau bauen."
+ },
+ {
+  "name": "Freiheitsstatue",
+  "emoji": "🗽",
+  "kind": "wahrzeichen",
+  "lat": 40.6892,
+  "lon": -74.0445,
+  "land": "Vereinigte Staaten",
+  "fact": "Die Freiheitsstatue war ein Geschenk Frankreichs – ihr Kupfer ist mit der Zeit grün geworden."
+ },
+ {
+  "name": "Machu Picchu",
+  "emoji": "⛰️",
+  "kind": "wahrzeichen",
+  "lat": -13.1631,
+  "lon": -72.545,
+  "land": "Peru",
+  "fact": "Die Inka bauten Machu Picchu aus Steinen, die ohne Mörtel perfekt zusammenpassen."
+ },
+ {
+  "name": "Christusstatue",
+  "emoji": "✝️",
+  "kind": "wahrzeichen",
+  "lat": -22.9519,
+  "lon": -43.2105,
+  "land": "Brasilien",
+  "fact": "Die Christusstatue steht auf dem Berg Corcovado und breitet ihre Arme über Rio de Janeiro aus."
+ },
+ {
+  "name": "Opernhaus Sydney",
+  "emoji": "🎭",
+  "kind": "wahrzeichen",
+  "lat": -33.8568,
+  "lon": 151.2153,
+  "land": "Australien",
+  "fact": "Die Dächer des Opernhauses sehen aus wie Segel und sind mit über einer Million Fliesen bedeckt."
+ },
+ {
+  "name": "Uluru",
+  "emoji": "🪨",
+  "kind": "wahrzeichen",
+  "lat": -25.3444,
+  "lon": 131.0369,
+  "land": "Australien",
+  "fact": "Der Uluru ist ein riesiger roter Felsen, der bei Sonnenuntergang zu glühen scheint."
+ },
+ {
+  "name": "Petra",
+  "emoji": "🏜️",
+  "kind": "wahrzeichen",
+  "lat": 30.3285,
+  "lon": 35.4444,
+  "land": "Jordanien",
+  "fact": "Petra wurde vor über 2000 Jahren direkt in rosarote Felswände gehauen."
+ },
+ {
+  "name": "Angkor Wat",
+  "emoji": "🛕",
+  "kind": "wahrzeichen",
+  "lat": 13.4125,
+  "lon": 103.867,
+  "land": "Kambodscha",
+  "fact": "Angkor Wat ist die größte Tempelanlage der Welt und von einem breiten Wassergraben umgeben."
+ },
+ {
+  "name": "Kilimandscharo",
+  "emoji": "🏔️",
+  "kind": "wahrzeichen",
+  "lat": -3.0758,
+  "lon": 37.3533,
+  "land": "Tansania",
+  "fact": "Obwohl er nahe am Äquator liegt, hat der Kilimandscharo oft Schnee auf dem Gipfel."
+ },
+ {
+  "name": "Mount Everest",
+  "emoji": "🏔️",
+  "kind": "wahrzeichen",
+  "lat": 27.9881,
+  "lon": 86.925,
+  "land": "Nepal/China",
+  "fact": "Der Mount Everest ist mit 8849 Metern der höchste Berg der Erde."
+ },
+ {
+  "name": "Niagarafälle",
+  "emoji": "💦",
+  "kind": "wahrzeichen",
+  "lat": 43.0799,
+  "lon": -79.0747,
+  "land": "Kanada/Vereinigte Staaten",
+  "fact": "Die Niagarafälle bestehen aus drei Wasserfällen an der Grenze von Kanada und den USA."
+ },
+ {
+  "name": "Schloss Neuschwanstein",
+  "emoji": "🏰",
+  "kind": "wahrzeichen",
+  "lat": 47.5576,
+  "lon": 10.7498,
+  "land": "Deutschland",
+  "fact": "Schloss Neuschwanstein war ein Vorbild für das Dornröschenschloss im Disneyland."
+ },
+ {
+  "name": "Victoriafälle",
+  "emoji": "🌊",
+  "kind": "wahrzeichen",
+  "lat": -17.9243,
+  "lon": 25.8572,
+  "land": "Sambia/Simbabwe",
+  "fact": "Die Gischt der Victoriafälle steigt so hoch, dass man sie von weitem wie Rauch sieht."
+ },
+ {
+  "name": "Kaiserpinguine",
+  "emoji": "🐧",
+  "kind": "tier",
+  "lat": -70.62,
+  "lon": -8.13,
+  "land": "Antarktis",
+  "fact": "Kaiserpinguin-Väter wärmen das Ei auf ihren Füßen – mitten im eisigen Winter der Antarktis."
+ },
+ {
+  "name": "Kängurus",
+  "emoji": "🦘",
+  "kind": "tier",
+  "lat": -23.7,
+  "lon": 133.88,
+  "land": "Australien",
+  "fact": "Ein Känguru-Baby ist bei der Geburt nur so groß wie ein Gummibärchen und wächst im Beutel."
+ },
+ {
+  "name": "Große Pandas",
+  "emoji": "🐼",
+  "kind": "tier",
+  "lat": 31.03,
+  "lon": 103.18,
+  "land": "China",
+  "fact": "Große Pandas fressen fast den ganzen Tag Bambus – oft über 12 Kilo am Tag."
+ },
+ {
+  "name": "Eisbären",
+  "emoji": "🐻‍❄️",
+  "kind": "tier",
+  "lat": 58.77,
+  "lon": -94.17,
+  "land": "Kanada",
+  "fact": "Eisbären haben unter ihrem hellen Fell eine schwarze Haut, die Sonnenwärme aufnimmt."
+ },
+ {
+  "name": "Kattas (Lemuren)",
+  "emoji": "🐒",
+  "kind": "tier",
+  "lat": -21.85,
+  "lon": 46.84,
+  "land": "Madagaskar",
+  "fact": "Kattas halten ihren geringelten Schwanz hoch wie eine Fahne, damit die Gruppe zusammenbleibt."
+ },
+ {
+  "name": "Lamas",
+  "emoji": "🦙",
+  "kind": "tier",
+  "lat": -17.5,
+  "lon": -68.5,
+  "land": "Bolivien",
+  "fact": "Lamas spucken, wenn sie sich ärgern – meistens aber nur auf andere Lamas."
+ },
+ {
+  "name": "Elefanten",
+  "emoji": "🐘",
+  "kind": "tier",
+  "lat": -19.3,
+  "lon": 22.9,
+  "land": "Botswana",
+  "fact": "Afrikanische Elefanten sind die größten Landtiere der Welt."
+ },
+ {
+  "name": "Faultiere",
+  "emoji": "🦥",
+  "kind": "tier",
+  "lat": 9.39,
+  "lon": -84.14,
+  "land": "Costa Rica",
+  "fact": "Faultiere bewegen sich so langsam, dass auf ihrem Fell grüne Algen wachsen."
+ },
+ {
+  "name": "Kiwis",
+  "emoji": "🐦",
+  "kind": "tier",
+  "lat": -46.95,
+  "lon": 168.1,
+  "land": "Neuseeland",
+  "fact": "Der Kiwi kann nicht fliegen und erschnüffelt Würmer mit Nasenlöchern an der Schnabelspitze."
+ },
+ {
+  "name": "Koalas",
+  "emoji": "🐨",
+  "kind": "tier",
+  "lat": -31.43,
+  "lon": 152.9,
+  "land": "Australien",
+  "fact": "Koalas fressen fast nur Eukalyptusblätter und schlafen bis zu 20 Stunden am Tag."
+ },
+ {
+  "name": "Blauwal",
+  "emoji": "🐋",
+  "kind": "tier",
+  "lat": 34.0,
+  "lon": -120.0,
+  "land": "Pazifischer Ozean",
+  "fact": "Der Blauwal ist das größte Tier, das je gelebt hat – größer als jeder Dinosaurier."
+ },
+ {
+  "name": "Galápagos-Riesenschildkröten",
+  "emoji": "🐢",
+  "kind": "tier",
+  "lat": -0.68,
+  "lon": -90.4,
+  "land": "Ecuador",
+  "fact": "Galápagos-Riesenschildkröten können über 100 Jahre alt werden."
+ },
+ {
+  "name": "Orang-Utans",
+  "emoji": "🦧",
+  "kind": "tier",
+  "lat": -2.9,
+  "lon": 111.9,
+  "land": "Indonesien (Borneo)",
+  "fact": "Orang-Utan heißt „Waldmensch“. Sie bauen sich jeden Abend ein neues Schlafnest in den Bäumen."
+ },
+ {
+  "name": "Bengal-Tiger",
+  "emoji": "🐅",
+  "kind": "tier",
+  "lat": 21.9,
+  "lon": 88.85,
+  "land": "Indien",
+  "fact": "Die Tiger in den Sundarbans schwimmen durch Flüsse von einer Mangroveninsel zur nächsten."
+ },
+ {
+  "name": "Clownfische",
+  "emoji": "🐠",
+  "kind": "tier",
+  "lat": -18.3,
+  "lon": 147.7,
+  "land": "Australien (Großes Barriereriff)",
+  "fact": "Clownfische wohnen zwischen den Nesselarmen von Seeanemonen, die ihnen nichts tun."
+ }
+]
