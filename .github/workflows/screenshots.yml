@@ -1,5 +1,6 @@
 # ORBIS – Screenshots: erzeugt die Bilder für die README auf GitHub und committet sie nach docs/img
-# Version 1.0 – Änderungshistorie:
+# Version 1.1 – Änderungshistorie:
+# 1.1 (2026-12-28) own runner (label tw-linux) instead of a GitHub machine; the libraries for Chromium are installed there
 # 1.0 (2026-12-27) Erstfassung: Browser-Tests mit Screenshots laufen lassen, tools/screenshots.mjs wählt aus und verkleinert
 #
 # Auslöser: Tag shots/<name> (z. B. shots/v0.4.0). Der Hilfs-Tag wird nach Erfolg gelöscht; bleibt er stehen, ist der Lauf
@@ -14,7 +15,7 @@ concurrency:
   group: screenshots
 jobs:
   shots:
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, linux, tw-linux]
     timeout-minutes: 30
     env:
       NPM_CONFIG_AUDIT: 'false'
@@ -23,6 +24,8 @@ jobs:
     defaults:
       run: { shell: bash }
     steps:
+      - name: Start with an empty folder (the runner keeps it between runs)
+        run: find "$GITHUB_WORKSPACE" -mindepth 1 -delete && rm -rf /tmp/shots
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { ref: main }
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
@@ -34,7 +37,7 @@ jobs:
       - name: Playwright (dieselbe Version wie bei den lokalen Tests)
         run: |
           npm i --no-save playwright@1.63.0
-          npx playwright install --with-deps chromium
+          npx playwright install chromium
       - name: Browser-Tests mit Screenshots
         # einzelne Prüfungen dürfen scheitern, solange die Bilder entstehen (tools/screenshots.mjs prüft, ob alle da sind)
         run: |

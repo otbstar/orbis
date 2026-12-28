@@ -1,5 +1,6 @@
 # ORBIS – Release: baut ORBIS.html auf GitHub und stellt sie als ZIP auf die Release-Seite
-# Version 1.1 – Änderungshistorie:
+# Version 1.2 – Änderungshistorie:
+# 1.2 (2026-12-28) own runner (label tw-linux) instead of a GitHub machine
 # 1.1 (2026-12-27) Beim Nachholen (release/vX.Y.Z) kommt der Release-Text aus dem aktuellen Changelog (englische Texte)
 # 1.0 (2026-12-27) Erstfassung nach dem Muster von temperwall release.yml 1.3
 #                  (Hilfs-Tag, feste Commits, Werkzeug fest vorgegeben, Fehler im Klartext, bis zu 3 Testversuche)
@@ -19,7 +20,7 @@ concurrency:
   group: release-${{ github.ref_name }}
 jobs:
   build:
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, linux, tw-linux]
     timeout-minutes: 20
     env:
       NPM_CONFIG_AUDIT: 'false'
@@ -28,6 +29,8 @@ jobs:
     defaults:
       run: { shell: bash }
     steps:
+      - name: Start with an empty folder (the runner keeps it between runs)
+        run: find "$GITHUB_WORKSPACE" -mindepth 1 -delete
       - name: Paketskript holen
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { path: main, persist-credentials: false }
